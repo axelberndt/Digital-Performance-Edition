@@ -1,7 +1,3 @@
-# macOS
-.DS_Store
-
-
 # Audio
 *.wav
 *.mp3
@@ -11,3 +7,10 @@
 *.ogg
 Aida Stucki – Schoeck Violin Concerto op. 21 (1964)/recordings/.DS_Store
 Aida Stucki – Schoeck Violin Concerto op. 21 (1964)/MPM Toolbox/audio/.DS_Store
+
+
+# macOS
+.DS_Store
+
+# mpr.user files (retrieve latest work settings)
+*.mpr.user
