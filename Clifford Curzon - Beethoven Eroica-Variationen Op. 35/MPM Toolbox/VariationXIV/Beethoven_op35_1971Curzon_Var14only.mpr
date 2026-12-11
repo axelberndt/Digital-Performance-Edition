@@ -698,7 +698,7 @@
     </score>
     <audios>
         <audio file="./audio/DECCASXL6523_Curzon_Var14.mp3">
-            <spectrogram windowFunction="Hamming{length=4096}" hopSize="128" minFrequency="8.175799" maxFrequency="12543.854" binsPerSemitone="1" normalize="true" file="./audio/DECCASXL6523_Curzon_Var14.png"/>
+            <spectrogram windowFunction="Hamming{length=4096}" hopSize="128" minFrequency="8.175799" maxFrequency="12543.854" binsPerSemitone="1" normalize="true" palette="INFERNO" lowestDecibel="-120.0" highestDecibel="0.0" midRemap="0.5" file="./audio/DECCASXL6523_Curzon_Var14.png"/>
             <alignment>
                 <part midi.port="0" midi.channel="0" number="1" name="right hand" id="g1tm618u">
                     <note ref="nbwxzb1" midi.pitch="75.0" milliseconds.date="828.0190259247195" milliseconds.date.end="2595.120101236623" velocity="100.0" fixed="true"/>
@@ -961,4 +961,32 @@
     <svgs>
         <svg file="svg/Add_64978-0013_mit_desc.svg" page="./score/Add_64978-0013.jpg"/>
     </svgs>
+    <annotations visible="true">
+        <score xmlns="http://www.music-encoding.org/ns/mei">
+            <recording xml:id="recording-4fad043d-86cf-4348-9853-370fd844bac9">
+                <when xml:id="time-f754bf15-1dc6-41b3-9047-f69006c2d89f" absolute="10542.964297890992ms" abstype="smil"/>
+            </recording>
+            <annot xml:id="annotation-022fdcaf-3b9a-4bb1-9ecc-5f2148625ca7" startid="#dj2lh4p" endid="#nwqgcz5" plist="#time-f754bf15-1dc6-41b3-9047-f69006c2d89f #dj2lh4p #nwqgcz5">
+                <title>Annotation</title>
+                <p>Strong deviation of predicted and recorded dynamic levels</p>
+                <date type="created" isodate="2026-12-10T15:02:14.776Z"/>
+                <date type="updated" isodate="2026-12-10T15:09:05.295Z"/>
+            </annot>
+            <annot xml:id="annotation-cfabcc86-4cd3-48c0-b4dc-e10cfe4a25e8">
+                <title>Annotation</title>
+                <p/>
+                <date type="created" isodate="2026-12-10T15:05:14.613Z"/>
+                <date type="updated" isodate="2026-12-10T15:05:37.070Z"/>
+            </annot>
+            <annot xml:id="annotation-7c3b5ed3-cf79-437c-86d6-89539c490daf" tstamp="1m+0" tstamp2="28m+0" startid="#mpmToolbox_59ddd107-600d-41db-8403-7e0b21947507" endid="#mpmToolbox_59ddd107-600d-41db-8403-7e0b21947507" plist="#mpmToolbox_59ddd107-600d-41db-8403-7e0b21947507">
+                <title>Note on Tempo </title>
+                <p>Tempo curve shows a three-part organisation of the sonic interpretation, correlating with the score's indication of dynamics.</p>
+                <date type="created" isodate="2026-12-10T15:06:02.930Z"/>
+                <date type="updated" isodate="2026-12-10T15:08:39.959Z"/>
+            </annot>
+        </score>
+        <placement id="annotation-022fdcaf-3b9a-4bb1-9ecc-5f2148625ca7" tab="analytics" x="0.10023866348448687" y="0.5071942446043165" w="0.33770883054892603" h="0.2787769784172662"/>
+        <placement id="annotation-cfabcc86-4cd3-48c0-b4dc-e10cfe4a25e8" tab="audio" source="./audio/DECCASXL6523_Curzon_Var14.mp3" pane="spectrogram" x="12804.3537414966" y="0.0" w="0.3" h="0.2"/>
+        <placement id="annotation-7c3b5ed3-cf79-437c-86d6-89539c490daf" tab="audio" source="./audio/DECCASXL6523_Curzon_Var14.mp3" pane="tempomap" x="45164.763995873946" y="0.14222222222222222" w="0.33769063180827885" h="0.7555555555555555"/>
+    </annotations>
 </mpmToolboxProject>
