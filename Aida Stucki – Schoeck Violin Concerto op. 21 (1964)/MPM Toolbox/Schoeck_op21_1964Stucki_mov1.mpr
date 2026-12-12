@@ -1193,9 +1193,9 @@
             <articulation ref="s1vtq899_meico_d6d6c6e6-b02d-432f-8cb9-0e7398ceb41d_mpmToolbox-copy_735c64e5-f715-42e6-b44c-63e2a6315d5a" x="2513.0" y="2216.0"/>
             <note ref="nn0nanm" x="602.0" y="2374.0"/>
             <articulation ref="snvz2cv_meico_ef023031-cf1a-4da8-8097-6c49580e03e0_mpmToolbox-copy_19f50e87-a5e8-4b10-bb1c-c204c837cea1" x="636.0" y="2283.0"/>
+            <note ref="n4wtb7v" x="694.0" y="2365.0"/>
             <dynamics ref="h1raurdd_mpmToolbox-copy_0e82ba10-96e7-4ba3-acce-41feff7d5331" x="685.0" y="2424.0"/>
             <articulation ref="snvz2cv_meico_f4d8a3be-ef3e-4c08-ac45-3b73cf22a6d8_mpmToolbox-copy_3ed99c77-5f44-441a-94c9-c387b3f0c44c" x="694.0" y="2276.0"/>
-            <note ref="n4wtb7v" x="694.0" y="2365.0"/>
             <note ref="n1sanao6" x="755.0" y="2355.0"/>
             <articulation ref="snvz2cv_meico_adc8e505-c546-41f4-9165-309d3e66e824_mpmToolbox-copy_96eca763-79fd-4823-8369-f4ed6c172ab3" x="762.0" y="2279.0"/>
             <note ref="n6bt3t0" x="825.0" y="2346.0"/>
@@ -1332,14 +1332,14 @@
             <note ref="n1casn4h" x="1192.0" y="2927.0"/>
             <tempo ref="tq47gnf_mpmToolbox-copy_56429e4a-287d-43c7-9a98-7652a6037067" x="1182.0" y="2806.0"/>
             <dynamics ref="rf0mgl_mpmToolbox-copy_7db5f62b-c3e8-4463-8413-94f45c546771" x="1241.0" y="2963.0"/>
-            <articulation ref="mpmToolbox_aaf2eda7-211d-4df6-9887-58def9848b67" x="1300.0" y="2942.0"/>
             <note ref="nnsa2gv" x="1281.0" y="2913.0"/>
+            <articulation ref="mpmToolbox_aaf2eda7-211d-4df6-9887-58def9848b67" x="1300.0" y="2942.0"/>
             <note ref="ngfwbhh" x="1368.0" y="2909.0"/>
             <articulation ref="mpmToolbox_7de963a7-5a0b-4876-87c4-ee80124f8ac7" x="1343.0" y="2944.0"/>
             <note ref="n1ripn7m" x="1492.0" y="2910.0"/>
             <dynamics ref="mpmToolbox_b717f637-c728-449b-8719-c6c0bc9746cd" x="1404.0" y="2980.0"/>
-            <articulation ref="s7ycn84_meico_b6834f04-a169-4f02-b4d4-6d011be4f9b9_mpmToolbox-copy_81b6e7ab-ddb6-41be-a03c-d600c3145244" x="1619.0" y="2854.0"/>
             <note ref="n1ojlmzo" x="1589.0" y="2886.0"/>
+            <articulation ref="s7ycn84_meico_b6834f04-a169-4f02-b4d4-6d011be4f9b9_mpmToolbox-copy_81b6e7ab-ddb6-41be-a03c-d600c3145244" x="1619.0" y="2854.0"/>
             <dynamics ref="mwhozdm_mpmToolbox-copy_342b9287-2ef3-4c9c-8b3c-8cb65baf3f63" x="1642.0" y="2999.0"/>
             <note ref="nxj8x9j" x="1698.0" y="2909.0"/>
             <articulation ref="s7ycn84_meico_9bfac860-f859-4756-bd70-efa6144f6bd4_mpmToolbox-copy_c4132bce-82de-4eba-a79f-e76146f7e3d4" x="1676.0" y="2864.0"/>
@@ -1449,207 +1449,210 @@
         <page file="score/IMG_7344.JPG" width.pixels="2806" height.pixels="3646">
             <note ref="n3ves8c" x="541.0" y="403.0"/>
             <dynamics ref="d1ynau6c_mpmToolbox-copy_9feafc25-2993-490a-94ef-88f074aa31d7" x="539.0" y="596.0"/>
-            <articulation ref="anos9zj_mpmToolbox-copy_b6281c63-d041-4f3c-a6d1-49dd6ac11d5d" x="569.0" y="375.0"/>
-            <articulation ref="sidcdxz_meico_9600aa75-2105-4c27-b17e-5e568e9251b0_mpmToolbox-copy_9a8f1210-db6f-4f0a-b830-c6ed8dfb5ede" x="569.0" y="431.0"/>
+            <articulation ref="anos9zj_mpmToolbox-copy_b6281c63-d041-4f3c-a6d1-49dd6ac11d5d" x="540.0" y="374.0"/>
+            <articulation ref="sidcdxz_meico_9600aa75-2105-4c27-b17e-5e568e9251b0_mpmToolbox-copy_9a8f1210-db6f-4f0a-b830-c6ed8dfb5ede" x="507.0" y="391.0"/>
+            <ornament ref="mpmToolbox_1c6db337-09ce-4fe0-85a7-889e4310e187" x="495.0" y="481.0"/>
             <note ref="nk2eia4" x="634.0" y="432.0"/>
-            <articulation ref="srpti5k_meico_7eabddf3-804e-463d-9c66-790bd22bceb8_mpmToolbox-copy_662a983f-4026-45d8-9be5-27018926ab41" x="662.0" y="404.0"/>
+            <articulation ref="srpti5k_meico_7eabddf3-804e-463d-9c66-790bd22bceb8_mpmToolbox-copy_662a983f-4026-45d8-9be5-27018926ab41" x="674.0" y="408.0"/>
             <note ref="n72ugzq" x="732.0" y="455.0"/>
-            <articulation ref="srpti5k_meico_f1f41741-b726-419f-8c07-3b18c5055168_mpmToolbox-copy_25a9f806-b6af-43bc-bbd0-25294ad80e43" x="760.0" y="427.0"/>
+            <articulation ref="srpti5k_meico_f1f41741-b726-419f-8c07-3b18c5055168_mpmToolbox-copy_25a9f806-b6af-43bc-bbd0-25294ad80e43" x="717.0" y="421.0"/>
             <note ref="n1ljnm5n" x="827.0" y="537.0"/>
             <note ref="ntklg41" x="825.0" y="481.0"/>
             <note ref="n2dme04" x="936.0" y="495.0"/>
             <note ref="ne3h9pq" x="940.0" y="552.0"/>
-            <articulation ref="sywbzig_meico_24ab20a8-5ec3-48e8-a666-0deb932ee8b8_mpmToolbox-copy_2c9f8fd1-5fc2-4388-bbc8-9303763888c9" x="964.0" y="467.0"/>
+            <articulation ref="sywbzig_meico_24ab20a8-5ec3-48e8-a666-0deb932ee8b8_mpmToolbox-copy_2c9f8fd1-5fc2-4388-bbc8-9303763888c9" x="969.0" y="477.0"/>
             <note ref="nf1wa0" x="1005.0" y="532.0"/>
-            <articulation ref="sywbzig_meico_2d190235-28d8-4dc6-89a4-7cf4f8b8535e_mpmToolbox-copy_f84c7108-2928-42bd-817b-4fe24b699baf" x="1033.0" y="504.0"/>
+            <articulation ref="sywbzig_meico_2d190235-28d8-4dc6-89a4-7cf4f8b8535e_mpmToolbox-copy_f84c7108-2928-42bd-817b-4fe24b699baf" x="999.0" y="491.0"/>
             <note ref="n15m7gi2" x="1139.0" y="511.0"/>
             <note ref="nmf60wx" x="1139.0" y="535.0"/>
             <note ref="n19nahoz" x="1235.0" y="524.0"/>
             <note ref="nn8r3bc" x="1234.0" y="547.0"/>
-            <articulation ref="swbqfja_meico_c33b2b2f-dbea-4c26-85dd-1ccfb2dbcf64_mpmToolbox-copy_25156fdf-49fc-4a94-a75b-5562bc915031" x="1262.0" y="575.0"/>
+            <articulation ref="swbqfja_meico_c33b2b2f-dbea-4c26-85dd-1ccfb2dbcf64_mpmToolbox-copy_25156fdf-49fc-4a94-a75b-5562bc915031" x="1252.0" y="600.0"/>
             <note ref="nzmcbhe" x="1317.0" y="582.0"/>
-            <articulation ref="swbqfja_meico_95551834-3bcd-4d2a-95ec-fc5cfef71cc2_mpmToolbox-copy_9929b408-ff0a-443b-ad80-51ac3cde32d6" x="1345.0" y="554.0"/>
-            <note ref="nkbpes3" x="1435.0" y="425.0"/>
+            <articulation ref="swbqfja_meico_95551834-3bcd-4d2a-95ec-fc5cfef71cc2_mpmToolbox-copy_9929b408-ff0a-443b-ad80-51ac3cde32d6" x="1283.0" y="612.0"/>
             <note ref="n18lscxd" x="1437.0" y="484.0"/>
-            <articulation ref="s191diwh_meico_34a73c9b-20ee-4b97-9bd5-2100431613f9_mpmToolbox-copy_4c9757ce-6536-4268-ba5d-f724a9d25e75" x="1463.0" y="397.0"/>
-            <articulation ref="s1tnb4zf_meico_ddf8e339-69ab-4ace-8253-5e68d5b57653_mpmToolbox-copy_1bbf0682-964d-40fb-b94d-56074187810a" x="1465.0" y="456.0"/>
+            <articulation ref="s191diwh_meico_34a73c9b-20ee-4b97-9bd5-2100431613f9_mpmToolbox-copy_4c9757ce-6536-4268-ba5d-f724a9d25e75" x="1412.0" y="408.0"/>
+            <articulation ref="s1tnb4zf_meico_ddf8e339-69ab-4ace-8253-5e68d5b57653_mpmToolbox-copy_1bbf0682-964d-40fb-b94d-56074187810a" x="1423.0" y="573.0"/>
+            <note ref="nkbpes3" x="1435.0" y="425.0"/>
+            <ornament ref="mpmToolbox_bbee3ffa-12c5-4a44-82fa-6f8d589f1e6a" x="1396.0" y="470.0"/>
+            <ornament ref="mpmToolbox_36ce3c5d-8598-460f-87cc-8a9109e51e80" x="1398.0" y="527.0"/>
             <note ref="n1e5uyv2" x="1512.0" y="439.0"/>
             <note ref="n1r4pt8b" x="1513.0" y="496.0"/>
             <note ref="nw687ow" x="1582.0" y="448.0"/>
             <note ref="nk0s78r" x="1580.0" y="509.0"/>
-            <articulation ref="a1i99tau_mpmToolbox-copy_60fc3822-d5db-4b74-93c0-67d7b1a496ad" x="1610.0" y="420.0"/>
-            <articulation ref="s159irzv_meico_84ee3cce-641c-4b69-9a1d-4d1873442db8_mpmToolbox-copy_63f1f535-c551-49f0-828e-d29f7244675a" x="1554.0" y="476.0"/>
+            <articulation ref="s159irzv_meico_84ee3cce-641c-4b69-9a1d-4d1873442db8_mpmToolbox-copy_63f1f535-c551-49f0-828e-d29f7244675a" x="1616.0" y="376.0"/>
+            <articulation ref="a1i99tau_mpmToolbox-copy_60fc3822-d5db-4b74-93c0-67d7b1a496ad" x="1580.0" y="396.0"/>
             <note ref="n1sv1vaq" x="1642.0" y="473.0"/>
-            <articulation ref="s159irzv_meico_feec4330-da68-4cf8-9d3a-29d4ae38941c_mpmToolbox-copy_85de1b7a-20fa-4db1-b73e-3833f19532fb" x="1614.0" y="501.0"/>
+            <articulation ref="s159irzv_meico_feec4330-da68-4cf8-9d3a-29d4ae38941c_mpmToolbox-copy_85de1b7a-20fa-4db1-b73e-3833f19532fb" x="1646.0" y="389.0"/>
             <note ref="n1062v2x" x="1683.0" y="461.0"/>
             <note ref="n1wuyjdv" x="1684.0" y="518.0"/>
-            <articulation ref="a1ojidvi_mpmToolbox-copy_f4822045-3937-4425-abf0-2c22445e03ae" x="1711.0" y="433.0"/>
+            <articulation ref="a1ojidvi_mpmToolbox-copy_f4822045-3937-4425-abf0-2c22445e03ae" x="1681.0" y="404.0"/>
             <note ref="n1xnkidj" x="1731.0" y="471.0"/>
             <note ref="n1mv80ud" x="1729.0" y="529.0"/>
-            <articulation ref="aoopccp_mpmToolbox-copy_e53c54a4-0e48-46df-930f-8ee054dd7d53" x="1759.0" y="443.0"/>
-            <articulation ref="sn8261h_meico_4f9efa27-e1cc-486f-b08f-ee54a998f8dd_mpmToolbox-copy_7ff8af5d-7f43-460f-a219-49b11a6516ca" x="1787.0" y="415.0"/>
+            <articulation ref="aoopccp_mpmToolbox-copy_e53c54a4-0e48-46df-930f-8ee054dd7d53" x="1727.0" y="410.0"/>
+            <articulation ref="sn8261h_meico_4f9efa27-e1cc-486f-b08f-ee54a998f8dd_mpmToolbox-copy_7ff8af5d-7f43-460f-a219-49b11a6516ca" x="1758.0" y="399.0"/>
             <note ref="nti8y7f" x="1773.0" y="481.0"/>
-            <articulation ref="sn8261h_meico_87d060f3-2dfc-4f3d-b9a8-e9810284235a_mpmToolbox-copy_e88c0852-b9a2-4c6b-b1c7-947e01725b2c" x="1801.0" y="453.0"/>
+            <articulation ref="sn8261h_meico_87d060f3-2dfc-4f3d-b9a8-e9810284235a_mpmToolbox-copy_e88c0852-b9a2-4c6b-b1c7-947e01725b2c" x="1775.0" y="406.0"/>
             <note ref="n1ey9p9z" x="1832.0" y="482.0"/>
             <note ref="n1mzbjna" x="1832.0" y="539.0"/>
-            <articulation ref="afe7q2n_mpmToolbox-copy_fad4be49-3eeb-4479-9ed1-97a8c9c575b6" x="1860.0" y="454.0"/>
+            <articulation ref="afe7q2n_mpmToolbox-copy_fad4be49-3eeb-4479-9ed1-97a8c9c575b6" x="1834.0" y="415.0"/>
             <note ref="n1nefpit" x="1922.0" y="456.0"/>
             <note ref="n1bvdxmi" x="1920.0" y="515.0"/>
             <note ref="npqmvza" x="1990.0" y="467.0"/>
             <note ref="n1q11r92" x="1991.0" y="525.0"/>
             <note ref="n11k4cf7" x="2066.0" y="478.0"/>
             <note ref="n1wrx2r4" x="2067.0" y="536.0"/>
-            <articulation ref="aklykwq_mpmToolbox-copy_c63c0889-02fd-43ad-8db7-7b3ef497d575" x="2094.0" y="450.0"/>
-            <articulation ref="smn1fsz_meico_2753bdce-583a-4363-8d02-545c96695629_mpmToolbox-copy_e770aa57-78aa-440a-8dc4-257a69ae65ad" x="2038.0" y="506.0"/>
+            <articulation ref="aklykwq_mpmToolbox-copy_c63c0889-02fd-43ad-8db7-7b3ef497d575" x="2062.0" y="427.0"/>
+            <articulation ref="smn1fsz_meico_2753bdce-583a-4363-8d02-545c96695629_mpmToolbox-copy_e770aa57-78aa-440a-8dc4-257a69ae65ad" x="2096.0" y="411.0"/>
             <note ref="n13d8vqb" x="2125.0" y="503.0"/>
-            <articulation ref="smn1fsz_meico_bebbaded-fc8f-4be7-9f31-11664e2f979b_mpmToolbox-copy_9db5ed31-a9b6-4d80-8982-0349d303da65" x="2181.0" y="447.0"/>
+            <articulation ref="smn1fsz_meico_bebbaded-fc8f-4be7-9f31-11664e2f979b_mpmToolbox-copy_9db5ed31-a9b6-4d80-8982-0349d303da65" x="2119.0" y="416.0"/>
             <note ref="n1w94gf9" x="2182.0" y="488.0"/>
             <note ref="nbq3o02" x="2180.0" y="546.0"/>
-            <articulation ref="a1htug4f_mpmToolbox-copy_2a750463-84ac-4981-ac56-7d9e08b862bf" x="2238.0" y="432.0"/>
+            <articulation ref="a1htug4f_mpmToolbox-copy_2a750463-84ac-4981-ac56-7d9e08b862bf" x="2187.0" y="430.0"/>
             <note ref="ngvp7mg" x="2227.0" y="502.0"/>
             <note ref="nirnomx" x="2226.0" y="558.0"/>
-            <articulation ref="ahbsxci_mpmToolbox-copy_5a09f2f1-a8d9-4ec5-98c9-7fbdd10b1288" x="2255.0" y="474.0"/>
-            <articulation ref="slg6odl_meico_ece87560-202d-4234-a978-2af106b94165_mpmToolbox-copy_22bd723c-49cb-4a91-ae84-e9d10848880e" x="2255.0" y="530.0"/>
+            <articulation ref="ahbsxci_mpmToolbox-copy_5a09f2f1-a8d9-4ec5-98c9-7fbdd10b1288" x="2226.0" y="446.0"/>
+            <articulation ref="slg6odl_meico_ece87560-202d-4234-a978-2af106b94165_mpmToolbox-copy_22bd723c-49cb-4a91-ae84-e9d10848880e" x="2254.0" y="428.0"/>
             <note ref="n1pacr4d" x="2288.0" y="523.0"/>
-            <articulation ref="slg6odl_meico_720322f0-3392-464f-9ae9-fdf1e16463a0_mpmToolbox-copy_41a345d0-8103-4199-94b3-3f4c355ed790" x="2288.0" y="467.0"/>
+            <articulation ref="slg6odl_meico_720322f0-3392-464f-9ae9-fdf1e16463a0_mpmToolbox-copy_41a345d0-8103-4199-94b3-3f4c355ed790" x="2283.0" y="436.0"/>
             <note ref="nh0ktic" x="2339.0" y="511.0"/>
             <note ref="n1f9w69y" x="2339.0" y="567.0"/>
-            <articulation ref="a74tayt_mpmToolbox-copy_41f957cd-3404-49c5-9c44-15618e978b0d" x="2367.0" y="483.0"/>
+            <articulation ref="a74tayt_mpmToolbox-copy_41f957cd-3404-49c5-9c44-15618e978b0d" x="2343.0" y="448.0"/>
             <note ref="nemttw8" x="570.0" y="807.0"/>
             <note ref="n1gjbko6" x="565.0" y="726.0"/>
-            <articulation ref="a1o7kt9e_mpmToolbox-copy_17f13522-6d9f-43f4-9e56-7f84d8e169b1" x="598.0" y="779.0"/>
-            <articulation ref="s1j4euja_meico_c9af6472-9a96-471c-b3da-05a46bafc6f8_mpmToolbox-copy_8a3c60fa-62c6-4627-a116-b5d78986d69e" x="598.0" y="835.0"/>
-            <articulation ref="a1o7kt9e_meico_29b58eca-28a6-4920-a666-9e2674d0c792_mpmToolbox-copy_c633e8c0-f9da-4113-a6dd-61e99c1783e1" x="593.0" y="698.0"/>
-            <articulation ref="s1j4euja_meico_c3a04f62-f3f1-4b39-a14d-85ba69687e41_mpmToolbox-copy_ecad0146-1457-4512-9da2-31dbc73a5291" x="537.0" y="754.0"/>
+            <articulation ref="a1o7kt9e_mpmToolbox-copy_17f13522-6d9f-43f4-9e56-7f84d8e169b1" x="565.0" y="702.0"/>
+            <articulation ref="a1o7kt9e_meico_29b58eca-28a6-4920-a666-9e2674d0c792_mpmToolbox-copy_c633e8c0-f9da-4113-a6dd-61e99c1783e1" x="565.0" y="688.0"/>
+            <articulation ref="s1j4euja_meico_c9af6472-9a96-471c-b3da-05a46bafc6f8_mpmToolbox-copy_8a3c60fa-62c6-4627-a116-b5d78986d69e" x="595.0" y="704.0"/>
+            <articulation ref="s1j4euja_meico_c3a04f62-f3f1-4b39-a14d-85ba69687e41_mpmToolbox-copy_ecad0146-1457-4512-9da2-31dbc73a5291" x="595.0" y="692.0"/>
             <note ref="n1bbdncz" x="640.0" y="821.0"/>
             <note ref="n1qta8h0" x="639.0" y="743.0"/>
-            <articulation ref="s1j4euja_meico_68d42d4d-1e0b-4ede-b13c-a9520d47932a_mpmToolbox-copy_d318c0e1-4bbc-4ff5-8a30-c29d4ff2487e" x="668.0" y="793.0"/>
-            <articulation ref="s1j4euja_meico_d3defd76-4991-4f59-89e6-71e33d3a7bad_mpmToolbox-copy_003413f1-4bd5-4958-b7f0-3ec31d9b8887" x="667.0" y="715.0"/>
+            <articulation ref="s1j4euja_meico_68d42d4d-1e0b-4ede-b13c-a9520d47932a_mpmToolbox-copy_d318c0e1-4bbc-4ff5-8a30-c29d4ff2487e" x="626.0" y="712.0"/>
+            <articulation ref="s1j4euja_meico_d3defd76-4991-4f59-89e6-71e33d3a7bad_mpmToolbox-copy_003413f1-4bd5-4958-b7f0-3ec31d9b8887" x="626.0" y="698.0"/>
             <note ref="n4k66di" x="702.0" y="823.0"/>
             <note ref="nebefur" x="701.0" y="745.0"/>
-            <articulation ref="s1hnxhod_meico_ed58d19f-524b-4734-804b-894218b6752e_mpmToolbox-copy_c6b4a56f-e00a-4995-9298-d44d37a87cda" x="730.0" y="795.0"/>
-            <articulation ref="s1hnxhod_meico_b87b36b4-3419-49e6-b55e-c56d62344477_mpmToolbox-copy_b4de671d-89e2-4c0a-8e75-40e25ed8e6c1" x="729.0" y="717.0"/>
+            <articulation ref="s1hnxhod_meico_b87b36b4-3419-49e6-b55e-c56d62344477_mpmToolbox-copy_b4de671d-89e2-4c0a-8e75-40e25ed8e6c1" x="723.0" y="694.0"/>
+            <articulation ref="s1hnxhod_meico_ed58d19f-524b-4734-804b-894218b6752e_mpmToolbox-copy_c6b4a56f-e00a-4995-9298-d44d37a87cda" x="723.0" y="712.0"/>
             <note ref="n1v08tuc" x="794.0" y="825.0"/>
             <note ref="n1kidnlj" x="792.0" y="747.0"/>
-            <articulation ref="s1hnxhod_meico_b6c04d6f-17cd-42de-a422-87bad32406e7_mpmToolbox-copy_1a05b47d-5774-4f15-99a5-ee6eb0853976" x="822.0" y="797.0"/>
-            <articulation ref="s1hnxhod_meico_04be7780-e9cd-4099-aabd-d28cfd767f85_mpmToolbox-copy_a48dc749-1b04-4532-b792-5fca5c05ce7f" x="820.0" y="719.0"/>
+            <articulation ref="s1hnxhod_meico_b6c04d6f-17cd-42de-a422-87bad32406e7_mpmToolbox-copy_1a05b47d-5774-4f15-99a5-ee6eb0853976" x="763.0" y="712.0"/>
+            <articulation ref="s1hnxhod_meico_04be7780-e9cd-4099-aabd-d28cfd767f85_mpmToolbox-copy_a48dc749-1b04-4532-b792-5fca5c05ce7f" x="763.0" y="694.0"/>
             <note ref="n1x1b9yz" x="861.0" y="826.0"/>
             <note ref="n4zuy22" x="858.0" y="749.0"/>
-            <articulation ref="s7lmnkf_meico_e85cc66a-2721-45fe-bc19-c0c31bc91b73_mpmToolbox-copy_b77f271f-a19c-42a8-b97c-0c975892aa69" x="889.0" y="798.0"/>
-            <articulation ref="s7lmnkf_meico_42254c54-8b2f-40e0-9637-50ea274175da_mpmToolbox-copy_bf657ac2-fcd4-4e0e-9d49-4d7cafcaa653" x="886.0" y="721.0"/>
+            <articulation ref="s7lmnkf_meico_e85cc66a-2721-45fe-bc19-c0c31bc91b73_mpmToolbox-copy_b77f271f-a19c-42a8-b97c-0c975892aa69" x="886.0" y="727.0"/>
+            <articulation ref="s7lmnkf_meico_42254c54-8b2f-40e0-9637-50ea274175da_mpmToolbox-copy_bf657ac2-fcd4-4e0e-9d49-4d7cafcaa653" x="886.0" y="712.0"/>
             <note ref="n17ono31" x="932.0" y="838.0"/>
             <note ref="n1iphxye" x="930.0" y="762.0"/>
-            <articulation ref="s7lmnkf_meico_efbc4bf0-c138-4ea0-94a7-2664f2f80353_mpmToolbox-copy_f48de24f-ce65-49ff-aa69-b2e94072d9cc" x="960.0" y="810.0"/>
-            <articulation ref="s7lmnkf_meico_e23f5e53-c27a-4a36-87c1-6e25445b2a60_mpmToolbox-copy_822395f9-1fe0-4af4-9d84-a7c713fdec27" x="958.0" y="734.0"/>
+            <articulation ref="s7lmnkf_meico_e23f5e53-c27a-4a36-87c1-6e25445b2a60_mpmToolbox-copy_822395f9-1fe0-4af4-9d84-a7c713fdec27" x="916.0" y="711.0"/>
+            <articulation ref="s7lmnkf_meico_efbc4bf0-c138-4ea0-94a7-2664f2f80353_mpmToolbox-copy_f48de24f-ce65-49ff-aa69-b2e94072d9cc" x="916.0" y="727.0"/>
             <note ref="nuz7nek" x="1046.0" y="819.0"/>
             <note ref="n1l36t5r" x="1041.0" y="740.0"/>
-            <articulation ref="a1ml7h83_mpmToolbox-copy_3e0af7eb-595d-48df-b747-3bef9df3d596" x="1074.0" y="791.0"/>
-            <articulation ref="s1h4vl3z_meico_59c9a338-cb4b-41f7-ad75-8bcccb1102fa_mpmToolbox-copy_a98801ee-cc8e-4e15-8a9b-b83795969a5a" x="1074.0" y="847.0"/>
-            <articulation ref="a1ml7h83_meico_14f69156-76a6-4d9c-a933-61168739647d_mpmToolbox-copy_37c0ff98-c8bb-419d-a9ad-a9752a8817ff" x="1069.0" y="712.0"/>
-            <articulation ref="s1h4vl3z_meico_4097c669-5e0b-40ea-b41a-2545765241c8_mpmToolbox-copy_8d74e52b-046c-4e20-bce5-932770d7bf7d" x="1013.0" y="768.0"/>
+            <articulation ref="a1ml7h83_mpmToolbox-copy_3e0af7eb-595d-48df-b747-3bef9df3d596" x="1043.0" y="716.0"/>
+            <articulation ref="a1ml7h83_meico_14f69156-76a6-4d9c-a933-61168739647d_mpmToolbox-copy_37c0ff98-c8bb-419d-a9ad-a9752a8817ff" x="1043.0" y="701.0"/>
+            <articulation ref="s1h4vl3z_meico_59c9a338-cb4b-41f7-ad75-8bcccb1102fa_mpmToolbox-copy_a98801ee-cc8e-4e15-8a9b-b83795969a5a" x="1075.0" y="706.0"/>
+            <articulation ref="s1h4vl3z_meico_4097c669-5e0b-40ea-b41a-2545765241c8_mpmToolbox-copy_8d74e52b-046c-4e20-bce5-932770d7bf7d" x="1075.0" y="694.0"/>
             <note ref="n6sneef" x="1123.0" y="832.0"/>
             <note ref="n2k55pz" x="1124.0" y="755.0"/>
-            <articulation ref="s1h4vl3z_meico_765eeba6-b03b-4563-b175-dc451434fd88_mpmToolbox-copy_e20e29a0-561f-4da1-a407-77d318cec601" x="1151.0" y="804.0"/>
-            <articulation ref="s1h4vl3z_meico_0443f110-f7a0-4158-81b3-7b5c366c2daa_mpmToolbox-copy_a6f1bbf3-f33c-4a41-9dfa-a4e84b0ae2b6" x="1152.0" y="727.0"/>
+            <articulation ref="s1h4vl3z_meico_0443f110-f7a0-4158-81b3-7b5c366c2daa_mpmToolbox-copy_a6f1bbf3-f33c-4a41-9dfa-a4e84b0ae2b6" x="1110.0" y="698.0"/>
+            <articulation ref="s1h4vl3z_meico_765eeba6-b03b-4563-b175-dc451434fd88_mpmToolbox-copy_e20e29a0-561f-4da1-a407-77d318cec601" x="1110.0" y="710.0"/>
             <note ref="ny4hq7i" x="1192.0" y="832.0"/>
             <note ref="n177b57i" x="1190.0" y="755.0"/>
-            <articulation ref="s1fvckgy_meico_54a83f45-a2ce-45ff-a813-e82753f2b1f8_mpmToolbox-copy_dc150957-848e-4bb2-b9c9-411d636c756b" x="1220.0" y="804.0"/>
-            <articulation ref="s1fvckgy_meico_2cc44e5b-42d0-4b7e-be23-5209cc69bfbc_mpmToolbox-copy_6bcbc2d9-e15c-4812-bf76-b3d735c9c8df" x="1218.0" y="727.0"/>
+            <articulation ref="s1fvckgy_meico_2cc44e5b-42d0-4b7e-be23-5209cc69bfbc_mpmToolbox-copy_6bcbc2d9-e15c-4812-bf76-b3d735c9c8df" x="1218.0" y="711.0"/>
+            <articulation ref="s1fvckgy_meico_54a83f45-a2ce-45ff-a813-e82753f2b1f8_mpmToolbox-copy_dc150957-848e-4bb2-b9c9-411d636c756b" x="1218.0" y="725.0"/>
             <note ref="n1t8no3d" x="1272.0" y="833.0"/>
             <note ref="n5opa1o" x="1271.0" y="756.0"/>
-            <articulation ref="s1fvckgy_meico_f0afb7b4-e373-430e-ac67-cb4dca553cfa_mpmToolbox-copy_2be3754c-b6cb-4807-9232-d77a9ca5dae2" x="1300.0" y="805.0"/>
-            <articulation ref="s1fvckgy_meico_648a7b3e-0cde-4d3f-b28e-c701041b78e5_mpmToolbox-copy_9c044675-1d94-4266-ab05-627cb981a4c7" x="1299.0" y="728.0"/>
+            <articulation ref="s1fvckgy_meico_648a7b3e-0cde-4d3f-b28e-c701041b78e5_mpmToolbox-copy_9c044675-1d94-4266-ab05-627cb981a4c7" x="1249.0" y="711.0"/>
+            <articulation ref="s1fvckgy_meico_f0afb7b4-e373-430e-ac67-cb4dca553cfa_mpmToolbox-copy_2be3754c-b6cb-4807-9232-d77a9ca5dae2" x="1249.0" y="725.0"/>
             <note ref="nojie6i" x="1342.0" y="834.0"/>
             <note ref="n1bxe12k" x="1340.0" y="757.0"/>
-            <articulation ref="s1e34o9v_meico_28d4d3c6-4662-4577-b54b-3f8ded262cf5_mpmToolbox-copy_f629de6a-dd59-4d3f-acda-4969e42f2e0d" x="1370.0" y="806.0"/>
-            <articulation ref="s1e34o9v_meico_a0775cfc-201b-49e3-a05f-27ee6b012fc7_mpmToolbox-copy_4872d8b8-741b-4697-895f-f22e0cbc8c7e" x="1368.0" y="729.0"/>
+            <articulation ref="s1e34o9v_meico_a0775cfc-201b-49e3-a05f-27ee6b012fc7_mpmToolbox-copy_4872d8b8-741b-4697-895f-f22e0cbc8c7e" x="1365.0" y="721.0"/>
+            <articulation ref="s1e34o9v_meico_28d4d3c6-4662-4577-b54b-3f8ded262cf5_mpmToolbox-copy_f629de6a-dd59-4d3f-acda-4969e42f2e0d" x="1365.0" y="733.0"/>
             <note ref="n1tsjeim" x="1403.0" y="844.0"/>
             <note ref="n43mxum" x="1401.0" y="768.0"/>
-            <articulation ref="s1e34o9v_meico_fc93ce7c-e2e8-463f-8534-a5a935ad0b90_mpmToolbox-copy_2f5f2390-d486-47ef-ade2-4469249628fa" x="1431.0" y="816.0"/>
-            <articulation ref="s1e34o9v_meico_7b6f8472-7592-43b7-abfb-4b148fb2a86f_mpmToolbox-copy_c7d232ca-d2ab-41d1-b2fd-2b61a6bf955a" x="1429.0" y="740.0"/>
+            <articulation ref="s1e34o9v_meico_fc93ce7c-e2e8-463f-8534-a5a935ad0b90_mpmToolbox-copy_2f5f2390-d486-47ef-ade2-4469249628fa" x="1394.0" y="733.0"/>
+            <articulation ref="s1e34o9v_meico_7b6f8472-7592-43b7-abfb-4b148fb2a86f_mpmToolbox-copy_c7d232ca-d2ab-41d1-b2fd-2b61a6bf955a" x="1394.0" y="721.0"/>
             <note ref="nxgk5fh" x="1514.0" y="855.0"/>
             <note ref="nql1b7z" x="1514.0" y="779.0"/>
-            <articulation ref="a1h479dj_mpmToolbox-copy_c016066c-c2e9-47df-bcd1-a45bf5a2fa8f" x="1542.0" y="827.0"/>
-            <articulation ref="siqmb7s_meico_f822c0de-8bbd-48f9-a08a-7730d8210bc0_mpmToolbox-copy_64f8f747-8f36-4a03-908b-9344aa750b4c" x="1542.0" y="883.0"/>
-            <articulation ref="a1h479dj_meico_1e091c9b-8ead-44b9-bbca-b5528a77e098_mpmToolbox-copy_82c48dcc-4de0-4d7a-9a63-ef4527937a6d" x="1542.0" y="751.0"/>
-            <articulation ref="siqmb7s_meico_dd65a8f3-3864-48d8-aabb-d76572da3bec_mpmToolbox-copy_77f32261-8514-4406-8579-6fa9e58e1f53" x="1486.0" y="807.0"/>
+            <articulation ref="siqmb7s_meico_f822c0de-8bbd-48f9-a08a-7730d8210bc0_mpmToolbox-copy_64f8f747-8f36-4a03-908b-9344aa750b4c" x="1543.0" y="901.0"/>
+            <articulation ref="siqmb7s_meico_dd65a8f3-3864-48d8-aabb-d76572da3bec_mpmToolbox-copy_77f32261-8514-4406-8579-6fa9e58e1f53" x="1543.0" y="885.0"/>
+            <articulation ref="a1h479dj_meico_1e091c9b-8ead-44b9-bbca-b5528a77e098_mpmToolbox-copy_82c48dcc-4de0-4d7a-9a63-ef4527937a6d" x="1512.0" y="883.0"/>
+            <articulation ref="a1h479dj_mpmToolbox-copy_c016066c-c2e9-47df-bcd1-a45bf5a2fa8f" x="1512.0" y="895.0"/>
             <note ref="ndqxf3f" x="1580.0" y="867.0"/>
             <note ref="n3p2p16" x="1580.0" y="790.0"/>
-            <articulation ref="siqmb7s_meico_4ae5bd20-fca5-460b-a786-b0fbf9d3b4cc_mpmToolbox-copy_e6765a72-e801-4cbf-954e-98856b7535de" x="1608.0" y="839.0"/>
-            <articulation ref="siqmb7s_meico_159304ef-1927-48b6-8230-78ab1b1a9375_mpmToolbox-copy_379c7e76-b2c4-4670-ba30-1be6ba124c15" x="1608.0" y="762.0"/>
+            <articulation ref="siqmb7s_meico_159304ef-1927-48b6-8230-78ab1b1a9375_mpmToolbox-copy_379c7e76-b2c4-4670-ba30-1be6ba124c15" x="1576.0" y="896.0"/>
+            <articulation ref="siqmb7s_meico_4ae5bd20-fca5-460b-a786-b0fbf9d3b4cc_mpmToolbox-copy_e6765a72-e801-4cbf-954e-98856b7535de" x="1576.0" y="907.0"/>
             <note ref="nfqgdk0" x="1647.0" y="867.0"/>
             <note ref="nagwq" x="1647.0" y="790.0"/>
-            <articulation ref="s1roigdc_meico_7a61d8e7-0412-4bbc-ba21-5953ba342776_mpmToolbox-copy_649ecc5a-5295-4cb0-9aa0-3cc2df414d05" x="1675.0" y="839.0"/>
-            <articulation ref="s1roigdc_meico_98316ecb-615c-4331-b47f-93f82ad2b7b1_mpmToolbox-copy_da199fc8-3051-4fea-ae2d-7e543cabb079" x="1675.0" y="762.0"/>
+            <articulation ref="s1roigdc_meico_98316ecb-615c-4331-b47f-93f82ad2b7b1_mpmToolbox-copy_da199fc8-3051-4fea-ae2d-7e543cabb079" x="1667.0" y="893.0"/>
+            <articulation ref="s1roigdc_meico_7a61d8e7-0412-4bbc-ba21-5953ba342776_mpmToolbox-copy_649ecc5a-5295-4cb0-9aa0-3cc2df414d05" x="1667.0" y="903.0"/>
             <note ref="n2k5j6u" x="1729.0" y="867.0"/>
             <note ref="n1x7ad7m" x="1729.0" y="790.0"/>
-            <articulation ref="s1roigdc_meico_51c73fb5-ff44-4b46-b079-c418dc7cef7a_mpmToolbox-copy_752c0da5-a3ba-47f8-8261-ae918d5a1535" x="1757.0" y="839.0"/>
-            <articulation ref="s1roigdc_meico_7524e96c-ff3d-44da-b736-69e57d4f2a87_mpmToolbox-copy_6cee9858-dbd0-46cd-9ae3-2890097bd237" x="1757.0" y="762.0"/>
+            <articulation ref="s1roigdc_meico_7524e96c-ff3d-44da-b736-69e57d4f2a87_mpmToolbox-copy_6cee9858-dbd0-46cd-9ae3-2890097bd237" x="1703.0" y="894.0"/>
+            <articulation ref="s1roigdc_meico_51c73fb5-ff44-4b46-b079-c418dc7cef7a_mpmToolbox-copy_752c0da5-a3ba-47f8-8261-ae918d5a1535" x="1703.0" y="903.0"/>
             <note ref="nb18hxe" x="1790.0" y="867.0"/>
             <note ref="n11z2hq5" x="1791.0" y="790.0"/>
-            <articulation ref="s5cnbbw_meico_69d631d4-40c4-44ef-bb83-4174b376e187_mpmToolbox-copy_f34c0332-7ec0-4526-81f3-080be5988819" x="1818.0" y="839.0"/>
-            <articulation ref="s5cnbbw_meico_eaca3649-bc97-4ab5-bef1-b9aae89fd6e9_mpmToolbox-copy_768ca38a-9523-4a47-afb6-6bf72c4cb9a1" x="1819.0" y="762.0"/>
+            <articulation ref="s5cnbbw_meico_eaca3649-bc97-4ab5-bef1-b9aae89fd6e9_mpmToolbox-copy_768ca38a-9523-4a47-afb6-6bf72c4cb9a1" x="1805.0" y="894.0"/>
+            <articulation ref="s5cnbbw_meico_69d631d4-40c4-44ef-bb83-4174b376e187_mpmToolbox-copy_f34c0332-7ec0-4526-81f3-080be5988819" x="1805.0" y="902.0"/>
             <note ref="nuto9a1" x="1858.0" y="876.0"/>
             <note ref="n1a83tof" x="1862.0" y="799.0"/>
-            <articulation ref="s5cnbbw_meico_f0ac5a0d-05d2-4e56-a603-db1835ed51f7_mpmToolbox-copy_eb5c1c2f-ec95-4fd4-ab38-2de126662deb" x="1886.0" y="848.0"/>
-            <articulation ref="s5cnbbw_meico_6c9aeba5-8abe-48ae-8313-f2c034e20fe2_mpmToolbox-copy_9b6f26d2-0065-44e0-9acf-369237a127b6" x="1890.0" y="771.0"/>
+            <articulation ref="s5cnbbw_meico_6c9aeba5-8abe-48ae-8313-f2c034e20fe2_mpmToolbox-copy_9b6f26d2-0065-44e0-9acf-369237a127b6" x="1836.0" y="894.0"/>
+            <articulation ref="s5cnbbw_meico_f0ac5a0d-05d2-4e56-a603-db1835ed51f7_mpmToolbox-copy_eb5c1c2f-ec95-4fd4-ab38-2de126662deb" x="1836.0" y="902.0"/>
             <note ref="nfyuzts" x="1977.0" y="854.0"/>
             <note ref="n5bfvbt" x="1978.0" y="777.0"/>
-            <articulation ref="aaxf8wn_mpmToolbox-copy_0d635666-b489-4745-9bdd-6eae96171b6f" x="2005.0" y="826.0"/>
-            <articulation ref="s7d2pbv_meico_2010b847-8018-4aae-a8c4-6e1d09013b97_mpmToolbox-copy_9628412d-c141-49c2-a2af-dfbb06c55475" x="2005.0" y="882.0"/>
-            <articulation ref="aaxf8wn_meico_a25ee725-8a29-46df-b6a4-672869788f36_mpmToolbox-copy_252965d2-7e40-4210-a482-eb74cb832865" x="2006.0" y="749.0"/>
-            <articulation ref="s7d2pbv_meico_a49eb8ab-6e9d-4082-8f37-4df28834b696_mpmToolbox-copy_a0f52394-a712-4b27-91ef-a009a6483826" x="1950.0" y="805.0"/>
+            <articulation ref="aaxf8wn_meico_a25ee725-8a29-46df-b6a4-672869788f36_mpmToolbox-copy_252965d2-7e40-4210-a482-eb74cb832865" x="1976.0" y="881.0"/>
+            <articulation ref="aaxf8wn_mpmToolbox-copy_0d635666-b489-4745-9bdd-6eae96171b6f" x="1976.0" y="893.0"/>
+            <articulation ref="s7d2pbv_meico_2010b847-8018-4aae-a8c4-6e1d09013b97_mpmToolbox-copy_9628412d-c141-49c2-a2af-dfbb06c55475" x="2006.0" y="906.0"/>
+            <articulation ref="s7d2pbv_meico_a49eb8ab-6e9d-4082-8f37-4df28834b696_mpmToolbox-copy_a0f52394-a712-4b27-91ef-a009a6483826" x="2006.0" y="890.0"/>
             <note ref="nagmz2v" x="2059.0" y="866.0"/>
             <note ref="ni8q9dn" x="2060.0" y="788.0"/>
-            <articulation ref="s7d2pbv_meico_715208dd-8e7b-4957-9a5c-7b9d2f59dd66_mpmToolbox-copy_c67a5be2-96be-43ae-9ae9-2a71842f42c4" x="2087.0" y="838.0"/>
-            <articulation ref="s7d2pbv_meico_2f7cef6b-f0ff-464c-8a80-3623499beb20_mpmToolbox-copy_501fdd3b-3213-4769-9326-5a84debcd674" x="2088.0" y="760.0"/>
+            <articulation ref="s7d2pbv_meico_715208dd-8e7b-4957-9a5c-7b9d2f59dd66_mpmToolbox-copy_c67a5be2-96be-43ae-9ae9-2a71842f42c4" x="2040.0" y="906.0"/>
+            <articulation ref="s7d2pbv_meico_2f7cef6b-f0ff-464c-8a80-3623499beb20_mpmToolbox-copy_501fdd3b-3213-4769-9326-5a84debcd674" x="2040.0" y="894.0"/>
             <note ref="ndzsvl7" x="2123.0" y="865.0"/>
             <note ref="n1xdt7t8" x="2123.0" y="788.0"/>
-            <articulation ref="s1hplnc0_meico_cd930dec-9666-43e4-9bf0-e616e9b33efe_mpmToolbox-copy_b20ce8ce-ece5-4475-9017-aa2d48fbf5b4" x="2151.0" y="837.0"/>
-            <articulation ref="s1hplnc0_meico_5505a06b-fcfe-40c9-8432-951fc972a882_mpmToolbox-copy_652dbc69-c102-4b18-98a0-42c671f682ee" x="2151.0" y="760.0"/>
+            <articulation ref="s1hplnc0_meico_cd930dec-9666-43e4-9bf0-e616e9b33efe_mpmToolbox-copy_b20ce8ce-ece5-4475-9017-aa2d48fbf5b4" x="2147.0" y="903.0"/>
+            <articulation ref="s1hplnc0_meico_5505a06b-fcfe-40c9-8432-951fc972a882_mpmToolbox-copy_652dbc69-c102-4b18-98a0-42c671f682ee" x="2147.0" y="890.0"/>
             <note ref="n1oygnj9" x="2205.0" y="865.0"/>
             <note ref="nlhgwse" x="2207.0" y="787.0"/>
-            <articulation ref="s1hplnc0_meico_a23a031b-3d79-4c5a-b2ef-929a092d5912_mpmToolbox-copy_aa3c5282-2d71-4274-9172-183eaf25a195" x="2233.0" y="837.0"/>
-            <articulation ref="s1hplnc0_meico_8025d302-abb3-4834-9115-3ffbd99171b8_mpmToolbox-copy_c6280936-c6e2-454a-87cf-c54e9113b81e" x="2235.0" y="759.0"/>
+            <articulation ref="s1hplnc0_meico_a23a031b-3d79-4c5a-b2ef-929a092d5912_mpmToolbox-copy_aa3c5282-2d71-4274-9172-183eaf25a195" x="2179.0" y="903.0"/>
+            <articulation ref="s1hplnc0_meico_8025d302-abb3-4834-9115-3ffbd99171b8_mpmToolbox-copy_c6280936-c6e2-454a-87cf-c54e9113b81e" x="2179.0" y="890.0"/>
             <note ref="n1ah0o26" x="2274.0" y="864.0"/>
             <note ref="n1y3n0wn" x="2276.0" y="787.0"/>
-            <articulation ref="s1l96bpo_meico_71fab1c1-afd1-48e5-97e8-8b6f1dfa8f18_mpmToolbox-copy_e38b51d1-32cb-49dd-b81f-0f9eef806763" x="2302.0" y="836.0"/>
-            <articulation ref="s1l96bpo_meico_49d9a976-ed54-4bcb-901c-52c52b148a32_mpmToolbox-copy_0f0bf88d-ad3c-46d5-b074-dcdc3f075cff" x="2304.0" y="759.0"/>
-            <note ref="n1yixkoz" x="2343.0" y="875.0"/>
+            <articulation ref="s1l96bpo_meico_71fab1c1-afd1-48e5-97e8-8b6f1dfa8f18_mpmToolbox-copy_e38b51d1-32cb-49dd-b81f-0f9eef806763" x="2286.0" y="910.0"/>
+            <articulation ref="s1l96bpo_meico_49d9a976-ed54-4bcb-901c-52c52b148a32_mpmToolbox-copy_0f0bf88d-ad3c-46d5-b074-dcdc3f075cff" x="2286.0" y="894.0"/>
             <note ref="n1crukn1" x="2347.0" y="797.0"/>
-            <articulation ref="s1l96bpo_meico_c226dd95-bce1-49ce-b81b-f31859d65f24_mpmToolbox-copy_f8d8e5cc-824f-48d1-8dff-e449ccbf4f37" x="2371.0" y="847.0"/>
-            <articulation ref="s1l96bpo_meico_830b69b9-fbf1-41e5-b610-f35fb3dab8b2_mpmToolbox-copy_b64b317f-d110-4c63-aa5f-39f0c8512769" x="2375.0" y="769.0"/>
+            <articulation ref="s1l96bpo_meico_c226dd95-bce1-49ce-b81b-f31859d65f24_mpmToolbox-copy_f8d8e5cc-824f-48d1-8dff-e449ccbf4f37" x="2316.0" y="910.0"/>
+            <articulation ref="s1l96bpo_meico_830b69b9-fbf1-41e5-b610-f35fb3dab8b2_mpmToolbox-copy_b64b317f-d110-4c63-aa5f-39f0c8512769" x="2316.0" y="894.0"/>
+            <note ref="n1yixkoz" x="2344.0" y="874.0"/>
             <note ref="no9hf4o" x="536.0" y="1054.0"/>
             <note ref="npzn21m" x="541.0" y="1119.0"/>
             <tempo ref="j1jhb90d_mpmToolbox-copy_5a950f37-98d5-4ae2-999d-de6473829102" x="529.0" y="962.0"/>
-            <articulation ref="m1w5x3yl_meico_80e11b37-4430-4940-bef2-45c5bbbd0385_mpmToolbox-copy_c1c3f33b-a4c2-4a83-9d45-ca971319e237" x="564.0" y="1026.0"/>
+            <articulation ref="m1w5x3yl_meico_80e11b37-4430-4940-bef2-45c5bbbd0385_mpmToolbox-copy_c1c3f33b-a4c2-4a83-9d45-ca971319e237" x="563.0" y="976.0"/>
             <note ref="n127w6dv" x="595.0" y="1067.0"/>
-            <articulation ref="m1w5x3yl_meico_8c9c5933-ea3a-4f20-8f9d-21b75eab210e_mpmToolbox-copy_60c10e28-69fe-40c9-8d69-f77222b0db12" x="623.0" y="1039.0"/>
+            <articulation ref="m1w5x3yl_meico_8c9c5933-ea3a-4f20-8f9d-21b75eab210e_mpmToolbox-copy_60c10e28-69fe-40c9-8d69-f77222b0db12" x="593.0" y="978.0"/>
             <note ref="n1vc371c" x="652.0" y="1067.0"/>
             <dynamics ref="mpmToolbox_ffc60643-917f-4356-b4b2-98833786d7c6" x="680.0" y="1148.0"/>
-            <articulation ref="o2xe96m_meico_c650d472-640d-41ae-9c54-f584b37818b7_mpmToolbox-copy_e6e75fda-250d-452e-9bcb-69585e726add" x="680.0" y="1039.0"/>
+            <articulation ref="o2xe96m_meico_c650d472-640d-41ae-9c54-f584b37818b7_mpmToolbox-copy_e6e75fda-250d-452e-9bcb-69585e726add" x="685.0" y="982.0"/>
             <note ref="n13hszmj" x="726.0" y="1070.0"/>
-            <articulation ref="o2xe96m_meico_ec165d8e-5579-41ba-8ea6-6f1f872b3cd8_mpmToolbox-copy_a2f6122d-2887-4378-bf99-d2736ee60280" x="754.0" y="1042.0"/>
+            <articulation ref="o2xe96m_meico_ec165d8e-5579-41ba-8ea6-6f1f872b3cd8_mpmToolbox-copy_a2f6122d-2887-4378-bf99-d2736ee60280" x="718.0" y="982.0"/>
             <note ref="nek7jeh" x="781.0" y="1069.0"/>
             <note ref="n1fsihfl" x="782.0" y="1103.0"/>
-            <articulation ref="nengmqi_meico_5824af8b-db14-4ff3-a396-d1421ef3ebbd_mpmToolbox-copy_77d0cb06-4501-46d5-b412-287d8d269d6c" x="809.0" y="1041.0"/>
+            <articulation ref="nengmqi_meico_5824af8b-db14-4ff3-a396-d1421ef3ebbd_mpmToolbox-copy_77d0cb06-4501-46d5-b412-287d8d269d6c" x="811.0" y="984.0"/>
             <note ref="n1c535m7" x="839.0" y="1081.0"/>
-            <articulation ref="nengmqi_meico_c2e7c958-3759-4d37-b6e1-183dd805e61b_mpmToolbox-copy_492ec2c4-c4f3-4e83-aa4b-929436bce52c" x="867.0" y="1053.0"/>
+            <articulation ref="nengmqi_meico_c2e7c958-3759-4d37-b6e1-183dd805e61b_mpmToolbox-copy_492ec2c4-c4f3-4e83-aa4b-929436bce52c" x="841.0" y="984.0"/>
             <note ref="n1secwvz" x="947.0" y="1061.0"/>
             <note ref="nure1my" x="950.0" y="1126.0"/>
-            <articulation ref="e1sml7ip_meico_01be60ab-71f9-4c0a-b542-21e4fd662267_mpmToolbox-copy_179e7002-e3b0-4258-9c4a-fe9251c3579f" x="975.0" y="1033.0"/>
+            <articulation ref="e1sml7ip_meico_01be60ab-71f9-4c0a-b542-21e4fd662267_mpmToolbox-copy_179e7002-e3b0-4258-9c4a-fe9251c3579f" x="979.0" y="985.0"/>
             <note ref="nc9htbv" x="1020.0" y="1074.0"/>
-            <articulation ref="e1sml7ip_meico_ca8cdc25-2911-4486-8d3a-6ed849eaa5b9_mpmToolbox-copy_11c48a42-cfeb-46d1-b621-973ca2a1bc6f" x="1048.0" y="1046.0"/>
+            <articulation ref="e1sml7ip_meico_ca8cdc25-2911-4486-8d3a-6ed849eaa5b9_mpmToolbox-copy_11c48a42-cfeb-46d1-b621-973ca2a1bc6f" x="1011.0" y="987.0"/>
             <note ref="n3tq4eu" x="1083.0" y="1075.0"/>
-            <articulation ref="f34xsxp_meico_77303ffc-ecb0-4254-b6ea-9fc1cba1c931_mpmToolbox-copy_9ce27a9d-07fb-46d1-b6f6-e5ba884df46c" x="1111.0" y="1047.0"/>
+            <articulation ref="f34xsxp_meico_77303ffc-ecb0-4254-b6ea-9fc1cba1c931_mpmToolbox-copy_9ce27a9d-07fb-46d1-b6f6-e5ba884df46c" x="1114.0" y="989.0"/>
             <note ref="nobjs9j" x="1156.0" y="1076.0"/>
-            <articulation ref="f34xsxp_meico_0d66337a-41c2-410a-a354-932b8ce1e290_mpmToolbox-copy_24f0e55b-fcbf-4242-a371-d6f09867d770" x="1184.0" y="1048.0"/>
+            <articulation ref="f34xsxp_meico_0d66337a-41c2-410a-a354-932b8ce1e290_mpmToolbox-copy_24f0e55b-fcbf-4242-a371-d6f09867d770" x="1144.0" y="989.0"/>
             <note ref="n1st0ldp" x="1210.0" y="1087.0"/>
-            <articulation ref="u1n3ws4f_mpmToolbox-copy_8209408b-38d4-412c-9f07-8d5304ed5d87" x="1238.0" y="1059.0"/>
-            <articulation ref="glyti5g_meico_15d711cd-7aea-4671-82aa-593a8b30858c_mpmToolbox-copy_7fc86609-16ef-4d40-a06b-d132218bee3e" x="1238.0" y="1115.0"/>
+            <articulation ref="u1n3ws4f_mpmToolbox-copy_8209408b-38d4-412c-9f07-8d5304ed5d87" x="1211.0" y="1115.0"/>
+            <articulation ref="glyti5g_meico_15d711cd-7aea-4671-82aa-593a8b30858c_mpmToolbox-copy_7fc86609-16ef-4d40-a06b-d132218bee3e" x="1240.0" y="994.0"/>
             <note ref="n15lazar" x="1276.0" y="1088.0"/>
-            <articulation ref="x138nnkm_mpmToolbox-copy_f519c166-1bc5-482f-9650-ada21f44a2de" x="1304.0" y="1060.0"/>
-            <articulation ref="glyti5g_meico_37d49f83-c2c9-499a-97cf-9df97a0378d9_mpmToolbox-copy_a76f8054-95c1-4167-9a8f-83ae1911f735" x="1304.0" y="1116.0"/>
+            <articulation ref="x138nnkm_mpmToolbox-copy_f519c166-1bc5-482f-9650-ada21f44a2de" x="1271.0" y="994.0"/>
+            <articulation ref="glyti5g_meico_37d49f83-c2c9-499a-97cf-9df97a0378d9_mpmToolbox-copy_a76f8054-95c1-4167-9a8f-83ae1911f735" x="1278.0" y="1116.0"/>
             <note ref="np2gr9c" x="1390.0" y="1121.0"/>
             <note ref="n1c4rw0f" x="1390.0" y="1099.0"/>
             <dynamics ref="mpmToolbox_ed420460-93e7-49fd-ad91-d6f802484420" x="1360.0" y="1149.0"/>
@@ -1670,21 +1673,21 @@
             <note ref="n18p93fb" x="574.0" y="1226.0"/>
             <note ref="nwhtt21" x="634.0" y="1238.0"/>
             <note ref="n1gd35ft" x="673.0" y="1201.0"/>
-            <articulation ref="a9epupi_mpmToolbox-copy_ec1b4c9e-f8ed-4019-b911-77f0c77b0ae9" x="645.0" y="1173.0"/>
+            <articulation ref="a9epupi_mpmToolbox-copy_ec1b4c9e-f8ed-4019-b911-77f0c77b0ae9" x="673.0" y="1177.0"/>
             <note ref="n1szvjk8" x="723.0" y="1222.0"/>
-            <articulation ref="aafp3or_mpmToolbox-copy_4740a293-985e-410e-bac0-cbc00ec1c3be" x="751.0" y="1194.0"/>
+            <articulation ref="aafp3or_mpmToolbox-copy_4740a293-985e-410e-bac0-cbc00ec1c3be" x="723.0" y="1196.0"/>
             <note ref="nhgxyn8" x="773.0" y="1232.0"/>
-            <articulation ref="adudwga_mpmToolbox-copy_0683beff-486b-414b-985b-8e90d907f56e" x="801.0" y="1204.0"/>
+            <articulation ref="adudwga_mpmToolbox-copy_0683beff-486b-414b-985b-8e90d907f56e" x="773.0" y="1206.0"/>
             <note ref="nlq76wo" x="822.0" y="1242.0"/>
-            <articulation ref="a10phg8c_mpmToolbox-copy_67bc011d-0b82-49fa-81a2-84e29a35d5cd" x="850.0" y="1214.0"/>
+            <articulation ref="a10phg8c_mpmToolbox-copy_67bc011d-0b82-49fa-81a2-84e29a35d5cd" x="823.0" y="1217.0"/>
             <note ref="n1ts1a6q" x="872.0" y="1271.0"/>
-            <articulation ref="a1zow2d_mpmToolbox-copy_0ea36b59-7e60-4fc1-9ca7-6ca4a427032a" x="900.0" y="1243.0"/>
+            <articulation ref="a1zow2d_mpmToolbox-copy_0ea36b59-7e60-4fc1-9ca7-6ca4a427032a" x="871.0" y="1246.0"/>
             <note ref="n1iadfo8" x="916.0" y="1343.0"/>
-            <articulation ref="ah9byxn_mpmToolbox-copy_7e790188-e92d-4ecd-bfe9-b88c881f30cc" x="944.0" y="1371.0"/>
+            <articulation ref="ah9byxn_mpmToolbox-copy_7e790188-e92d-4ecd-bfe9-b88c881f30cc" x="915.0" y="1317.0"/>
             <note ref="n1qyatin" x="958.0" y="1292.0"/>
-            <articulation ref="a198dtkv_mpmToolbox-copy_422930b3-c341-42e3-ae86-58c5f49f4e12" x="986.0" y="1264.0"/>
+            <articulation ref="a198dtkv_mpmToolbox-copy_422930b3-c341-42e3-ae86-58c5f49f4e12" x="956.0" y="1266.0"/>
             <note ref="n10tb4li" x="1022.0" y="1269.0"/>
-            <articulation ref="a1mm501q_mpmToolbox-copy_3f2a03e6-040e-45b1-9563-4afa78839afa" x="1050.0" y="1241.0"/>
+            <articulation ref="a1mm501q_mpmToolbox-copy_3f2a03e6-040e-45b1-9563-4afa78839afa" x="1022.0" y="1243.0"/>
             <note ref="n1n9uqvd" x="1042.0" y="1429.0"/>
             <note ref="n1r3gr2p" x="1087.0" y="1418.0"/>
             <note ref="njr8pkt" x="1127.0" y="1397.0"/>
@@ -1697,445 +1700,430 @@
             <note ref="n183bx0i" x="1397.0" y="1277.0"/>
             <note ref="nbo935p" x="1432.0" y="1255.0"/>
             <note ref="n1h32dex" x="1510.0" y="1255.0"/>
-            <articulation ref="s117x3jx_meico_60bc9801-3586-43ab-89c6-4179577f3d53_mpmToolbox-copy_f97bf264-758d-4823-b1c3-9dbf5301253c" x="1538.0" y="1227.0"/>
+            <ornament ref="mpmToolbox_97f4ed87-28fd-4ea7-a5bc-104785de0dea" x="1508.0" y="1217.0"/>
+            <articulation ref="mpmToolbox_cdc54635-67fe-43ae-97ff-da8173b0b33d" x="1541.0" y="1291.0"/>
             <note ref="n164w1jp" x="1637.0" y="1202.0"/>
-            <articulation ref="s117x3jx_meico_780d4410-c5ce-40ae-aced-e8d68c5e3c45_mpmToolbox-copy_0a0b38c3-8eea-40c6-8e55-405036604d0b" x="1665.0" y="1174.0"/>
             <note ref="nmryjl" x="1681.0" y="1225.0"/>
-            <articulation ref="s117x3jx_meico_23e5c1b5-61fc-4751-99f2-da5289721f15_mpmToolbox-copy_9f9186b8-6652-4fe9-be97-d86b8e802b0d" x="1709.0" y="1197.0"/>
             <note ref="n4fy1q5" x="1741.0" y="1247.0"/>
-            <articulation ref="s117x3jx_meico_662cbb38-71f6-4a3b-a58e-31ae689d6d13_mpmToolbox-copy_daeee3cb-4dfc-4b75-8c20-f1f06d721ac3" x="1769.0" y="1219.0"/>
+            <articulation ref="mpmToolbox_07654943-c670-4562-89b1-e94232202a41" x="1763.0" y="1223.0"/>
             <note ref="njqko5j" x="1783.0" y="1257.0"/>
-            <articulation ref="s117x3jx_meico_7296e6b8-373f-4fe6-9398-794d14d5ddde_mpmToolbox-copy_e769cbb9-ea3f-4d6a-89bf-fc023bbfd5e6" x="1811.0" y="1229.0"/>
+            <articulation ref="mpmToolbox_dd4e0273-067f-4700-a67d-4e914d99c7ce" x="1797.0" y="1223.0"/>
             <note ref="n2pgpe3" x="1857.0" y="1265.0"/>
             <dynamics ref="mpmToolbox_0b048698-f72f-4633-97df-6385b5bbf33c" x="1860.0" y="1228.0"/>
-            <articulation ref="s1lczj2m_meico_f5271cf6-a06e-44ce-b715-553a6db285ed_mpmToolbox-copy_38c660dd-7bc6-44ca-b376-d6874bf7983b" x="1885.0" y="1293.0"/>
+            <articulation ref="s1lczj2m_meico_f5271cf6-a06e-44ce-b715-553a6db285ed_mpmToolbox-copy_38c660dd-7bc6-44ca-b376-d6874bf7983b" x="1828.0" y="1232.0"/>
             <note ref="nbx28g6" x="1914.0" y="1330.0"/>
-            <articulation ref="s117x3jx_meico_773588db-82e2-45ba-a42b-a50b05f55b37_mpmToolbox-copy_f36a30f8-b162-44c3-8e2d-ff12d1db4f3a" x="1942.0" y="1358.0"/>
+            <articulation ref="s117x3jx_meico_773588db-82e2-45ba-a42b-a50b05f55b37_mpmToolbox-copy_f36a30f8-b162-44c3-8e2d-ff12d1db4f3a" x="1928.0" y="1287.0"/>
             <note ref="n1cild1p" x="1950.0" y="1320.0"/>
-            <articulation ref="s117x3jx_meico_eb823008-6697-4f44-b46b-913c0ba49e08_mpmToolbox-copy_a37213b7-34c4-451a-a50f-8afda860b56e" x="1978.0" y="1348.0"/>
+            <articulation ref="s117x3jx_meico_eb823008-6697-4f44-b46b-913c0ba49e08_mpmToolbox-copy_a37213b7-34c4-451a-a50f-8afda860b56e" x="1963.0" y="1274.0"/>
             <note ref="n1nk7v8l" x="1993.0" y="1299.0"/>
-            <articulation ref="s117x3jx_meico_3694f8d5-3882-49fc-b53e-b48e259dedcb_mpmToolbox-copy_49e406e7-94e9-4688-9188-ac5531665d0e" x="2021.0" y="1327.0"/>
+            <articulation ref="s117x3jx_meico_3694f8d5-3882-49fc-b53e-b48e259dedcb_mpmToolbox-copy_49e406e7-94e9-4688-9188-ac5531665d0e" x="1997.0" y="1260.0"/>
             <note ref="n1x1tqqu" x="2047.0" y="1288.0"/>
-            <articulation ref="s117x3jx_meico_2746194a-7c60-4648-a138-4d2624211211_mpmToolbox-copy_847f4ba7-1237-42f4-a5f4-2c8e04234b5c" x="2075.0" y="1260.0"/>
+            <articulation ref="s117x3jx_meico_2746194a-7c60-4648-a138-4d2624211211_mpmToolbox-copy_847f4ba7-1237-42f4-a5f4-2c8e04234b5c" x="2044.0" y="1253.0"/>
             <note ref="n6koajs" x="2103.0" y="1288.0"/>
-            <articulation ref="s117x3jx_meico_4cd9b916-accb-446e-9d6e-f2a327b60561_mpmToolbox-copy_409ef1bb-5257-4392-85a8-41d6c908373f" x="2131.0" y="1316.0"/>
+            <articulation ref="s117x3jx_meico_4cd9b916-accb-446e-9d6e-f2a327b60561_mpmToolbox-copy_409ef1bb-5257-4392-85a8-41d6c908373f" x="2077.0" y="1252.0"/>
             <note ref="n7lvf18" x="2136.0" y="1277.0"/>
-            <articulation ref="s1jybxes_meico_1853fa20-98dc-4471-9350-205be5534de7_mpmToolbox-copy_c6b621a2-5b1d-41ea-a95c-555a8e7d4b4b" x="2164.0" y="1249.0"/>
+            <articulation ref="s1jybxes_meico_1853fa20-98dc-4471-9350-205be5534de7_mpmToolbox-copy_c6b621a2-5b1d-41ea-a95c-555a8e7d4b4b" x="2112.0" y="1254.0"/>
             <note ref="n1lmjx0b" x="2179.0" y="1394.0"/>
-            <articulation ref="s117x3jx_meico_c6e6b133-a40b-43e8-a1a2-b7e722cb85fe_mpmToolbox-copy_6c88e624-a110-4dbf-9e3c-4ef68d042253" x="2207.0" y="1422.0"/>
+            <articulation ref="s117x3jx_meico_c6e6b133-a40b-43e8-a1a2-b7e722cb85fe_mpmToolbox-copy_6c88e624-a110-4dbf-9e3c-4ef68d042253" x="2214.0" y="1406.0"/>
             <note ref="niarxp9" x="2220.0" y="1372.0"/>
-            <articulation ref="s117x3jx_meico_80f32391-17b6-4a37-9eb0-b6dd4276088c_mpmToolbox-copy_f442e9d7-ab51-4d3c-96cb-6a55ab04f9a2" x="2248.0" y="1400.0"/>
+            <articulation ref="s117x3jx_meico_80f32391-17b6-4a37-9eb0-b6dd4276088c_mpmToolbox-copy_f442e9d7-ab51-4d3c-96cb-6a55ab04f9a2" x="2247.0" y="1409.0"/>
             <note ref="nglud3e" x="2259.0" y="1351.0"/>
-            <articulation ref="s117x3jx_meico_b82b5b61-0fa8-404e-aa65-1abc602a88c7_mpmToolbox-copy_1051b414-c3b8-4697-aff3-3053e51882ba" x="2287.0" y="1323.0"/>
+            <articulation ref="s117x3jx_meico_b82b5b61-0fa8-404e-aa65-1abc602a88c7_mpmToolbox-copy_1051b414-c3b8-4697-aff3-3053e51882ba" x="2281.0" y="1407.0"/>
             <note ref="nb5znba" x="2318.0" y="1351.0"/>
-            <articulation ref="s117x3jx_meico_38d0bc5b-2e0c-4e17-9875-7adaa4ab509c_mpmToolbox-copy_508e60ac-c80e-44ed-9f97-c5154f52706f" x="2346.0" y="1379.0"/>
+            <articulation ref="s117x3jx_meico_38d0bc5b-2e0c-4e17-9875-7adaa4ab509c_mpmToolbox-copy_508e60ac-c80e-44ed-9f97-c5154f52706f" x="2313.0" y="1396.0"/>
             <note ref="n1rehzft" x="2358.0" y="1342.0"/>
-            <articulation ref="sh5ulzr_meico_b9731025-6bf4-489b-91fa-7cf1ede30988_mpmToolbox-copy_ec5df5e0-0e7f-4ba6-b5f9-d5f1773bae38" x="2386.0" y="1314.0"/>
+            <articulation ref="sh5ulzr_meico_b9731025-6bf4-489b-91fa-7cf1ede30988_mpmToolbox-copy_ec5df5e0-0e7f-4ba6-b5f9-d5f1773bae38" x="2346.0" y="1375.0"/>
             <note ref="n1665wpe" x="544.0" y="1615.0"/>
-            <articulation ref="s117x3jx_meico_a1fce13c-3480-4b2c-8af1-6b1b8c5c7b9a_mpmToolbox-copy_de41430e-67ed-462f-9e55-0630bda51bf6" x="572.0" y="1587.0"/>
+            <articulation ref="s117x3jx_meico_a1fce13c-3480-4b2c-8af1-6b1b8c5c7b9a_mpmToolbox-copy_de41430e-67ed-462f-9e55-0630bda51bf6" x="566.0" y="1651.0"/>
+            <ornament ref="mpmToolbox_ffbb7abe-43dd-4bec-a9a4-948d1184d285" x="541.0" y="1575.0"/>
             <note ref="n8pxif9" x="663.0" y="1567.0"/>
-            <articulation ref="a1xfczfr_mpmToolbox-copy_16926257-b4b6-42df-977d-f04df98fb64e" x="691.0" y="1539.0"/>
-            <articulation ref="s117x3jx_meico_73e7d3c4-71b2-406d-b007-b9d0d50bb25b_mpmToolbox-copy_1f5040bf-a663-4759-b775-5a5349445f77" x="635.0" y="1595.0"/>
+            <articulation ref="a1xfczfr_mpmToolbox-copy_16926257-b4b6-42df-977d-f04df98fb64e" x="664.0" y="1541.0"/>
+            <articulation ref="s117x3jx_meico_73e7d3c4-71b2-406d-b007-b9d0d50bb25b_mpmToolbox-copy_1f5040bf-a663-4759-b775-5a5349445f77" x="697.0" y="1534.0"/>
             <note ref="n1h238nq" x="704.0" y="1586.0"/>
-            <articulation ref="s117x3jx_meico_877019be-6b63-41eb-a4d6-8971b7653bb8_mpmToolbox-copy_22c384c3-085a-42cb-94c7-16f66deb6c8f" x="732.0" y="1558.0"/>
+            <articulation ref="s117x3jx_meico_877019be-6b63-41eb-a4d6-8971b7653bb8_mpmToolbox-copy_22c384c3-085a-42cb-94c7-16f66deb6c8f" x="734.0" y="1538.0"/>
             <note ref="nigq45y" x="766.0" y="1608.0"/>
-            <articulation ref="s117x3jx_meico_d86d5eaf-b068-40b5-af89-a337bba2a549_mpmToolbox-copy_726e2847-3542-4188-86a8-a0e0d6a084d3" x="794.0" y="1580.0"/>
+            <articulation ref="s117x3jx_meico_d86d5eaf-b068-40b5-af89-a337bba2a549_mpmToolbox-copy_726e2847-3542-4188-86a8-a0e0d6a084d3" x="771.0" y="1546.0"/>
             <note ref="n1m3zd64" x="807.0" y="1619.0"/>
-            <articulation ref="s117x3jx_meico_9af4128e-7703-48cb-ab45-71834510d255_mpmToolbox-copy_fcbb7cf4-325c-4ff0-bdea-67b31b019423" x="835.0" y="1591.0"/>
+            <articulation ref="s117x3jx_meico_9af4128e-7703-48cb-ab45-71834510d255_mpmToolbox-copy_fcbb7cf4-325c-4ff0-bdea-67b31b019423" x="809.0" y="1561.0"/>
             <note ref="n7ytg8q" x="877.0" y="1630.0"/>
-            <articulation ref="s4t97h9_meico_505d8fba-a26b-436e-a901-149b723c4b39_mpmToolbox-copy_c7d4f584-68c1-4607-9402-47b3a2417cd9" x="905.0" y="1602.0"/>
+            <articulation ref="s4t97h9_meico_505d8fba-a26b-436e-a901-149b723c4b39_mpmToolbox-copy_c7d4f584-68c1-4607-9402-47b3a2417cd9" x="848.0" y="1581.0"/>
             <note ref="n104dxid" x="935.0" y="1694.0"/>
-            <articulation ref="s117x3jx_meico_059a956c-1428-473e-9ba4-7a5b1550bf20_mpmToolbox-copy_2bf26bd6-4105-435c-b81c-f2c1cbed9d21" x="963.0" y="1722.0"/>
+            <articulation ref="s117x3jx_meico_059a956c-1428-473e-9ba4-7a5b1550bf20_mpmToolbox-copy_2bf26bd6-4105-435c-b81c-f2c1cbed9d21" x="964.0" y="1569.0"/>
             <note ref="ndw0pb4" x="970.0" y="1683.0"/>
-            <articulation ref="s117x3jx_meico_2f251933-8f94-42db-a56a-6e2fe54b36d6_mpmToolbox-copy_c0266ce1-69b3-43ba-80b7-33ad9b19c571" x="998.0" y="1711.0"/>
+            <articulation ref="s117x3jx_meico_2f251933-8f94-42db-a56a-6e2fe54b36d6_mpmToolbox-copy_c0266ce1-69b3-43ba-80b7-33ad9b19c571" x="993.0" y="1566.0"/>
             <note ref="n1912zbq" x="1003.0" y="1662.0"/>
-            <articulation ref="s117x3jx_meico_daafd613-4ccd-4062-b2cf-11cc95dee33d_mpmToolbox-copy_b5c2f699-7aed-43b7-b589-017b494e8a77" x="1031.0" y="1690.0"/>
+            <articulation ref="s117x3jx_meico_daafd613-4ccd-4062-b2cf-11cc95dee33d_mpmToolbox-copy_b5c2f699-7aed-43b7-b589-017b494e8a77" x="1024.0" y="1564.0"/>
             <note ref="n103c8wq" x="1054.0" y="1652.0"/>
-            <articulation ref="s117x3jx_meico_fb923051-428b-4190-9e99-a54b7c47db3b_mpmToolbox-copy_7218f022-0a34-4105-bdf1-925c9f123bd6" x="1082.0" y="1624.0"/>
+            <articulation ref="s117x3jx_meico_fb923051-428b-4190-9e99-a54b7c47db3b_mpmToolbox-copy_7218f022-0a34-4105-bdf1-925c9f123bd6" x="1059.0" y="1564.0"/>
             <note ref="nq9mlnu" x="1111.0" y="1653.0"/>
-            <articulation ref="s117x3jx_meico_99119a85-94a5-411b-80c4-bf437eb34075_mpmToolbox-copy_c9ee833f-f4b7-46bd-98fe-0c2e8b1f687a" x="1139.0" y="1681.0"/>
+            <articulation ref="s117x3jx_meico_99119a85-94a5-411b-80c4-bf437eb34075_mpmToolbox-copy_c9ee833f-f4b7-46bd-98fe-0c2e8b1f687a" x="1100.0" y="1570.0"/>
             <note ref="n226zbi" x="1157.0" y="1643.0"/>
-            <articulation ref="sqoaoul_meico_d35a97df-6a43-49e5-ae6b-828267e6092c_mpmToolbox-copy_a2141b09-5836-4069-8c21-f5fdbe44b587" x="1185.0" y="1671.0"/>
+            <articulation ref="sqoaoul_meico_d35a97df-6a43-49e5-ae6b-828267e6092c_mpmToolbox-copy_a2141b09-5836-4069-8c21-f5fdbe44b587" x="1142.0" y="1588.0"/>
             <note ref="n5tk80e" x="1209.0" y="1623.0"/>
             <tempo ref="n1ld24s_mpmToolbox-copy_a0fb05a4-fe99-4edc-bbd7-72273b765c56" x="1207.0" y="1535.0"/>
-            <articulation ref="s117x3jx_meico_920d3aac-4f7b-4b52-bbf8-057647064065_mpmToolbox-copy_43ff0f5c-4097-4e54-a07e-821cc19fd84b" x="1237.0" y="1651.0"/>
+            <articulation ref="s117x3jx_meico_920d3aac-4f7b-4b52-bbf8-057647064065_mpmToolbox-copy_43ff0f5c-4097-4e54-a07e-821cc19fd84b" x="1223.0" y="1578.0"/>
             <note ref="n1wkixwc" x="1246.0" y="1613.0"/>
-            <articulation ref="s117x3jx_meico_9018d69e-4fe3-4342-9691-aab0663e054d_mpmToolbox-copy_55440b5b-7ed7-42f9-a50a-1298be047d45" x="1274.0" y="1641.0"/>
+            <articulation ref="s117x3jx_meico_9018d69e-4fe3-4342-9691-aab0663e054d_mpmToolbox-copy_55440b5b-7ed7-42f9-a50a-1298be047d45" x="1253.0" y="1558.0"/>
             <note ref="n48auib" x="1281.0" y="1593.0"/>
-            <articulation ref="s117x3jx_meico_df575427-329b-494b-baf6-b472f04009f8_mpmToolbox-copy_6fe76c3b-c926-4224-9734-495e34428a04" x="1309.0" y="1621.0"/>
+            <articulation ref="s117x3jx_meico_df575427-329b-494b-baf6-b472f04009f8_mpmToolbox-copy_6fe76c3b-c926-4224-9734-495e34428a04" x="1285.0" y="1546.0"/>
             <note ref="nqc5hj3" x="1331.0" y="1583.0"/>
-            <articulation ref="s117x3jx_meico_544383f4-d14a-493e-9f9c-74c3efba66dc_mpmToolbox-copy_2df9c31b-bec0-4211-8cf2-166e6c13e9e3" x="1359.0" y="1555.0"/>
+            <articulation ref="s117x3jx_meico_544383f4-d14a-493e-9f9c-74c3efba66dc_mpmToolbox-copy_2df9c31b-bec0-4211-8cf2-166e6c13e9e3" x="1327.0" y="1541.0"/>
             <note ref="n1gks44p" x="1384.0" y="1583.0"/>
-            <articulation ref="s11aqglp_meico_a2c7ef7b-f243-4e74-bb32-fb48a583a5d3_mpmToolbox-copy_c1fff8b5-cfcc-4ef0-93f7-e6ea4af646ef" x="1412.0" y="1555.0"/>
+            <articulation ref="s11aqglp_meico_a2c7ef7b-f243-4e74-bb32-fb48a583a5d3_mpmToolbox-copy_c1fff8b5-cfcc-4ef0-93f7-e6ea4af646ef" x="1367.0" y="1554.0"/>
             <note ref="na9bmt9" x="1450.0" y="1575.0"/>
             <tempo ref="s1s1of7d_mpmToolbox-copy_8b7e58bb-9d58-4ceb-bc81-c663c67d867d" x="1453.0" y="1487.0"/>
+            <ornament ref="mpmToolbox_a3f3fd77-0ee3-4c2a-9675-1746552f1d8b" x="1448.0" y="1525.0"/>
             <articulation ref="s117x3jx_meico_b8e39116-f9ce-4ddd-b408-622ccf4bc79f_mpmToolbox-copy_d00e33e4-f7f3-4272-ade6-4b5d86979cd8" x="1478.0" y="1547.0"/>
             <note ref="njan9t4" x="1539.0" y="1564.0"/>
-            <articulation ref="s1nsnagx_meico_83b5106e-f5d0-480b-8e04-13bd17986a7a_mpmToolbox-copy_c368e00f-f6b4-4515-98c0-4a39922d9d67" x="1567.0" y="1536.0"/>
+            <ornament ref="mpmToolbox_0561c8ab-af4a-420c-a3e3-a3d6c727f98b" x="1540.0" y="1526.0"/>
+            <articulation ref="s1nsnagx_meico_83b5106e-f5d0-480b-8e04-13bd17986a7a_mpmToolbox-copy_c368e00f-f6b4-4515-98c0-4a39922d9d67" x="1508.0" y="1543.0"/>
             <note ref="n10c7hg1" x="1599.0" y="1558.0"/>
-            <articulation ref="s117x3jx_meico_c8b6f613-972a-4fa8-8079-ebca91f3e25a_mpmToolbox-copy_8d221aea-03c0-4c9f-b5d5-9012bdbffcb3" x="1627.0" y="1586.0"/>
+            <articulation ref="s117x3jx_meico_c8b6f613-972a-4fa8-8079-ebca91f3e25a_mpmToolbox-copy_8d221aea-03c0-4c9f-b5d5-9012bdbffcb3" x="1600.0" y="1525.0"/>
             <note ref="n112f8nz" x="1653.0" y="1541.0"/>
-            <articulation ref="s1y4emtg_meico_a19f91a4-ca45-4c40-8bdb-e38f2fcf9b61_mpmToolbox-copy_32e02238-3971-46e7-be47-22b2953881d5" x="1681.0" y="1513.0"/>
+            <articulation ref="s1y4emtg_meico_a19f91a4-ca45-4c40-8bdb-e38f2fcf9b61_mpmToolbox-copy_32e02238-3971-46e7-be47-22b2953881d5" x="1633.0" y="1513.0"/>
             <note ref="n1pjqw1h" x="1710.0" y="1532.0"/>
-            <articulation ref="s117x3jx_meico_8aa28c86-80a0-4a0b-bc4d-32d56b40adb5_mpmToolbox-copy_cac40f91-3fed-4fec-8b30-8be7adc8b11a" x="1738.0" y="1560.0"/>
+            <articulation ref="s117x3jx_meico_8aa28c86-80a0-4a0b-bc4d-32d56b40adb5_mpmToolbox-copy_cac40f91-3fed-4fec-8b30-8be7adc8b11a" x="1700.0" y="1488.0"/>
             <note ref="n9mr2r8" x="1751.0" y="1511.0"/>
-            <articulation ref="a4sqakg_mpmToolbox-copy_2911d9d0-05b9-4bd9-a3a9-86c94e365565" x="1779.0" y="1483.0"/>
-            <articulation ref="sm4hmt8_meico_2c9e27f0-5920-46ae-bd54-568b5144d07f_mpmToolbox-copy_dcc5a159-a89f-454b-abab-5ddc51bfe042" x="1779.0" y="1539.0"/>
+            <articulation ref="a4sqakg_mpmToolbox-copy_2911d9d0-05b9-4bd9-a3a9-86c94e365565" x="1749.0" y="1487.0"/>
+            <articulation ref="sm4hmt8_meico_2c9e27f0-5920-46ae-bd54-568b5144d07f_mpmToolbox-copy_dcc5a159-a89f-454b-abab-5ddc51bfe042" x="1723.0" y="1473.0"/>
             <note ref="nw0d51g" x="2005.0" y="1506.0"/>
             <tempo ref="tjpw3vd_mpmToolbox-copy_63786e21-94cd-4c95-8ce8-12a1d90759cf" x="1980.0" y="1462.0"/>
             <dynamics ref="d1o94ymf_mpmToolbox-copy_0f780145-4407-418a-96f8-27b63d21c9cb" x="2009.0" y="1684.0"/>
-            <articulation ref="s117x3jx_meico_fa2260c9-27d6-4d61-bdd7-cc8a031a068e_mpmToolbox-copy_6244eb04-6543-4360-8bed-3d853489194d" x="2033.0" y="1478.0"/>
+            <articulation ref="s117x3jx_meico_fa2260c9-27d6-4d61-bdd7-cc8a031a068e_mpmToolbox-copy_6244eb04-6543-4360-8bed-3d853489194d" x="2043.0" y="1493.0"/>
             <note ref="n1dp18cc" x="2072.0" y="1517.0"/>
-            <articulation ref="s117x3jx_meico_753da3c2-4108-4e54-82fb-5696401a6c6c_mpmToolbox-copy_09b5e552-53ff-4ca0-a77c-4309f0fcd00d" x="2100.0" y="1489.0"/>
+            <articulation ref="s117x3jx_meico_753da3c2-4108-4e54-82fb-5696401a6c6c_mpmToolbox-copy_09b5e552-53ff-4ca0-a77c-4309f0fcd00d" x="2077.0" y="1491.0"/>
             <note ref="nre8u36" x="2141.0" y="1526.0"/>
-            <articulation ref="sodybx0_meico_47ae227a-83b8-4058-922b-d863e0fdd3a9_mpmToolbox-copy_3320562d-6056-479d-8304-4ab8500dba1f" x="2169.0" y="1498.0"/>
+            <articulation ref="sodybx0_meico_47ae227a-83b8-4058-922b-d863e0fdd3a9_mpmToolbox-copy_3320562d-6056-479d-8304-4ab8500dba1f" x="2111.0" y="1499.0"/>
             <note ref="n1gpefnj" x="2252.0" y="1537.0"/>
-            <articulation ref="s117x3jx_meico_e9e5cc63-c7cd-49e2-93a5-150b74f603fa_mpmToolbox-copy_b95fee7b-229f-4727-a3c9-b9e6225f7aa6" x="2280.0" y="1509.0"/>
+            <articulation ref="s117x3jx_meico_e9e5cc63-c7cd-49e2-93a5-150b74f603fa_mpmToolbox-copy_b95fee7b-229f-4727-a3c9-b9e6225f7aa6" x="2283.0" y="1511.0"/>
             <note ref="n1qx5fu2" x="2351.0" y="1549.0"/>
-            <articulation ref="s6543a5_meico_4ba94a7e-bfd6-4f38-9181-3edd353f58c5_mpmToolbox-copy_a3c9d869-1703-4848-a9c6-1465c4c0656d" x="2379.0" y="1521.0"/>
+            <articulation ref="s6543a5_meico_4ba94a7e-bfd6-4f38-9181-3edd353f58c5_mpmToolbox-copy_a3c9d869-1703-4848-a9c6-1465c4c0656d" x="2322.0" y="1513.0"/>
             <note ref="nln517b" x="494.0" y="1770.0"/>
             <articulation ref="s117x3jx_meico_c1e6015f-24bf-4426-b767-1bfbfa55fe80_mpmToolbox-copy_5d3192eb-ac4f-4fa5-990a-4271d2dc9240" x="522.0" y="1742.0"/>
             <note ref="nf0qdef" x="561.0" y="1780.0"/>
-            <articulation ref="s117x3jx_meico_268d44e7-d7e9-4fb2-9519-0a2fc6195d7b_mpmToolbox-copy_8027f593-4d6d-456a-9730-6fdbb9373dd1" x="589.0" y="1752.0"/>
+            <articulation ref="s117x3jx_meico_268d44e7-d7e9-4fb2-9519-0a2fc6195d7b_mpmToolbox-copy_8027f593-4d6d-456a-9730-6fdbb9373dd1" x="566.0" y="1738.0"/>
             <note ref="n1f0dt6y" x="630.0" y="1793.0"/>
-            <articulation ref="s1r6s18l_meico_11280e79-26d6-41cd-a57a-7fe217c63abf_mpmToolbox-copy_3f5e0cfd-4668-41b2-9aa6-820b778dc4c2" x="658.0" y="1765.0"/>
+            <articulation ref="s1r6s18l_meico_11280e79-26d6-41cd-a57a-7fe217c63abf_mpmToolbox-copy_3f5e0cfd-4668-41b2-9aa6-820b778dc4c2" x="609.0" y="1755.0"/>
             <note ref="n12f0ysj" x="764.0" y="1803.0"/>
-            <articulation ref="s117x3jx_meico_abe80019-fcfa-4ba9-a32b-cd8b874c6b29_mpmToolbox-copy_ad64632c-f9bf-4c41-9800-0076c6f01ba9" x="792.0" y="1775.0"/>
+            <articulation ref="s117x3jx_meico_abe80019-fcfa-4ba9-a32b-cd8b874c6b29_mpmToolbox-copy_ad64632c-f9bf-4c41-9800-0076c6f01ba9" x="798.0" y="1775.0"/>
             <note ref="n1ahend5" x="874.0" y="1814.0"/>
-            <articulation ref="s1pqnxgu_meico_3ecab16d-6d27-418f-a3e3-97e2d37dbb85_mpmToolbox-copy_15c88414-44ff-4c41-91d3-ead2862c5198" x="902.0" y="1786.0"/>
+            <articulation ref="s1pqnxgu_meico_3ecab16d-6d27-418f-a3e3-97e2d37dbb85_mpmToolbox-copy_15c88414-44ff-4c41-91d3-ead2862c5198" x="839.0" y="1778.0"/>
             <note ref="neazuo2" x="1015.0" y="1815.0"/>
             <dynamics ref="hc11rr5_mpmToolbox-copy_dab968ea-e931-48a7-a4b6-e38d5be84656" x="1019.0" y="1903.0"/>
-            <articulation ref="s117x3jx_meico_f4a80a18-6299-40d3-915d-45b391c30654_mpmToolbox-copy_92e0be82-6694-4bb4-bbc9-5468a5f0e10d" x="1043.0" y="1787.0"/>
+            <articulation ref="s117x3jx_meico_f4a80a18-6299-40d3-915d-45b391c30654_mpmToolbox-copy_92e0be82-6694-4bb4-bbc9-5468a5f0e10d" x="1051.0" y="1787.0"/>
             <note ref="nbpoows" x="1167.0" y="1825.0"/>
-            <articulation ref="sl9ep05_meico_6dc067fe-cf96-44c6-b633-d1fa0c8ed554_mpmToolbox-copy_ea3dfb33-6b2d-49fb-afd2-c2a2fceb1e16" x="1195.0" y="1797.0"/>
+            <articulation ref="sl9ep05_meico_6dc067fe-cf96-44c6-b633-d1fa0c8ed554_mpmToolbox-copy_ea3dfb33-6b2d-49fb-afd2-c2a2fceb1e16" x="1119.0" y="1790.0"/>
             <dynamics ref="mpmToolbox_ded76831-76bf-4759-8891-be2bc1af7790" x="1182.0" y="1905.0"/>
             <note ref="n64z5kz" x="1300.0" y="1795.0"/>
-            <articulation ref="s117x3jx_meico_1895af87-4a72-4936-81a3-1ddee27f04ec_mpmToolbox-copy_a3876b70-899b-48d9-9401-4cdda4b7f39b" x="1328.0" y="1767.0"/>
+            <articulation ref="s117x3jx_meico_1895af87-4a72-4936-81a3-1ddee27f04ec_mpmToolbox-copy_a3876b70-899b-48d9-9401-4cdda4b7f39b" x="1343.0" y="1775.0"/>
             <note ref="nv2i6nl" x="1385.0" y="1818.0"/>
-            <articulation ref="s117x3jx_meico_9856e0bd-1bac-4959-bf83-012acc2d6772_mpmToolbox-copy_ba016927-2c08-486e-8654-69aeea4ef214" x="1413.0" y="1790.0"/>
+            <articulation ref="s117x3jx_meico_9856e0bd-1bac-4959-bf83-012acc2d6772_mpmToolbox-copy_ba016927-2c08-486e-8654-69aeea4ef214" x="1409.0" y="1776.0"/>
             <note ref="nwcj6dd" x="1495.0" y="1839.0"/>
-            <articulation ref="s117x3jx_meico_147aa7f6-8f4f-4aff-9c5e-d47c5a0d1b57_mpmToolbox-copy_f1071cdd-8679-4820-83bd-68dc440dca75" x="1523.0" y="1811.0"/>
+            <articulation ref="s117x3jx_meico_147aa7f6-8f4f-4aff-9c5e-d47c5a0d1b57_mpmToolbox-copy_f1071cdd-8679-4820-83bd-68dc440dca75" x="1472.0" y="1791.0"/>
             <note ref="n19j5mnm" x="1570.0" y="1860.0"/>
-            <articulation ref="szy51jd_meico_554a242d-ad25-468c-8d91-d069b452f514_mpmToolbox-copy_f02bfee8-0639-4cc8-906d-fcde6c530fc5" x="1598.0" y="1832.0"/>
+            <articulation ref="szy51jd_meico_554a242d-ad25-468c-8d91-d069b452f514_mpmToolbox-copy_f02bfee8-0639-4cc8-906d-fcde6c530fc5" x="1536.0" y="1821.0"/>
             <note ref="ntrwat0" x="1712.0" y="1810.0"/>
             <dynamics ref="hb8ga6a_mpmToolbox-copy_fb7a3b92-323e-445b-959c-57d01000b688" x="1718.0" y="1910.0"/>
-            <articulation ref="s117x3jx_meico_7a5eb3b3-d655-48a1-b479-33b1493c29ba_mpmToolbox-copy_2fb05aeb-89bd-4acf-9e9c-ae5cb5fc695f" x="1740.0" y="1782.0"/>
+            <articulation ref="s117x3jx_meico_7a5eb3b3-d655-48a1-b479-33b1493c29ba_mpmToolbox-copy_2fb05aeb-89bd-4acf-9e9c-ae5cb5fc695f" x="1760.0" y="1770.0"/>
             <note ref="n1maqzpq" x="1953.0" y="1814.0"/>
-            <articulation ref="s1z02cjf_meico_d08a41a3-c47c-42b0-b1ee-ba6410f5088d_mpmToolbox-copy_8061eea5-f2cc-4c97-9fa9-100d3fb30076" x="1981.0" y="1786.0"/>
+            <articulation ref="s1z02cjf_meico_d08a41a3-c47c-42b0-b1ee-ba6410f5088d_mpmToolbox-copy_8061eea5-f2cc-4c97-9fa9-100d3fb30076" x="1897.0" y="1776.0"/>
             <dynamics ref="mpmToolbox_545b1186-54e3-4f27-b727-4828a00f7f83" x="1984.0" y="1919.0"/>
             <note ref="n1b06n9s" x="2082.0" y="1816.0"/>
-            <articulation ref="s117x3jx_meico_cb470063-a7f5-4a0c-96f5-f80d47be8ab0_mpmToolbox-copy_6f67f044-fb8d-4269-a701-49b0ae6c314c" x="2110.0" y="1788.0"/>
+            <articulation ref="s117x3jx_meico_cb470063-a7f5-4a0c-96f5-f80d47be8ab0_mpmToolbox-copy_6f67f044-fb8d-4269-a701-49b0ae6c314c" x="2125.0" y="1786.0"/>
             <dynamics ref="p3z5kls_mpmToolbox-copy_c5bbe31b-b0da-4b33-b0bd-49ad803221a5" x="2088.0" y="1921.0"/>
             <note ref="nd9oej8" x="2251.0" y="1808.0"/>
             <tempo ref="c31g582_mpmToolbox-copy_9d60e24f-814a-4044-aa80-c1c7a9c1758b" x="2210.0" y="1752.0"/>
-            <articulation ref="swgohdp_meico_6ec3394d-f750-4fbb-bece-a9ef8223b6bb_mpmToolbox-copy_9b65560a-12c4-4587-99c8-d61a82fcd917" x="2279.0" y="1780.0"/>
+            <articulation ref="swgohdp_meico_6ec3394d-f750-4fbb-bece-a9ef8223b6bb_mpmToolbox-copy_9b65560a-12c4-4587-99c8-d61a82fcd917" x="2216.0" y="1787.0"/>
             <note ref="n1hftuku" x="534.0" y="2016.0"/>
             <tempo ref="j1u3tx05_mpmToolbox-copy_2f308339-82c7-4a70-baed-311ceaf2c1c9" x="538.0" y="1966.0"/>
             <dynamics ref="d1qqamfn_mpmToolbox-copy_2506e5e0-d6fd-4ba4-a265-c22cf4d68202" x="502.0" y="2167.0"/>
-            <articulation ref="s117x3jx_meico_7664b36d-1864-4c94-97d0-01ac828fb567_mpmToolbox-copy_85a5145f-1ef6-4d4d-862c-4e7dcf8b4798" x="562.0" y="2044.0"/>
+            <articulation ref="s117x3jx_meico_7664b36d-1864-4c94-97d0-01ac828fb567_mpmToolbox-copy_85a5145f-1ef6-4d4d-862c-4e7dcf8b4798" x="565.0" y="1995.0"/>
             <note ref="n17gtwxk" x="622.0" y="2038.0"/>
-            <articulation ref="s117x3jx_meico_442c45ff-c776-4d19-9024-4c5ac2c595a1_mpmToolbox-copy_fa054ad0-516e-4f13-93e2-f673e6fb9c3f" x="650.0" y="2010.0"/>
+            <articulation ref="s117x3jx_meico_442c45ff-c776-4d19-9024-4c5ac2c595a1_mpmToolbox-copy_fa054ad0-516e-4f13-93e2-f673e6fb9c3f" x="608.0" y="1996.0"/>
             <note ref="n1l24sxw" x="683.0" y="2058.0"/>
-            <articulation ref="s1nmlvmv_meico_a311a87e-ce15-4cb5-9d8a-52d1ba921a15_mpmToolbox-copy_dfb32839-1e0d-476a-925f-19edf69deadf" x="711.0" y="2030.0"/>
+            <articulation ref="s1nmlvmv_meico_a311a87e-ce15-4cb5-9d8a-52d1ba921a15_mpmToolbox-copy_dfb32839-1e0d-476a-925f-19edf69deadf" x="661.0" y="2013.0"/>
             <note ref="n12takqr" x="791.0" y="2057.0"/>
-            <articulation ref="s117x3jx_meico_3a052c54-f3fd-4b26-b51d-4f333a7a32e9_mpmToolbox-copy_581f0b88-3edc-4fa0-b0d9-1bef580259e7" x="819.0" y="2029.0"/>
+            <articulation ref="s117x3jx_meico_3a052c54-f3fd-4b26-b51d-4f333a7a32e9_mpmToolbox-copy_581f0b88-3edc-4fa0-b0d9-1bef580259e7" x="803.0" y="2023.0"/>
             <note ref="nnczfs2" x="881.0" y="2025.0"/>
-            <articulation ref="shw14j2_meico_a1fecc9b-99c5-4099-977e-32d2e9cb210e_mpmToolbox-copy_f44494e8-d6c8-43ff-974f-2c137a13c247" x="909.0" y="1997.0"/>
+            <articulation ref="shw14j2_meico_a1fecc9b-99c5-4099-977e-32d2e9cb210e_mpmToolbox-copy_f44494e8-d6c8-43ff-974f-2c137a13c247" x="845.0" y="2006.0"/>
             <note ref="n8w85hk" x="961.0" y="2025.0"/>
-            <articulation ref="s117x3jx_meico_2d98a6cc-a3c8-4863-be86-401a5a100f75_mpmToolbox-copy_1fd7ce4e-7724-400a-9668-0548d0d4a2ab" x="989.0" y="1997.0"/>
+            <articulation ref="s117x3jx_meico_2d98a6cc-a3c8-4863-be86-401a5a100f75_mpmToolbox-copy_1fd7ce4e-7724-400a-9668-0548d0d4a2ab" x="992.0" y="1989.0"/>
             <note ref="ne3lyam" x="1074.0" y="1999.0"/>
-            <articulation ref="s117x3jx_meico_a5c79c4d-5e6e-4a38-9509-bf8f2317c431_mpmToolbox-copy_4f0c1dc2-a307-4c6c-91e6-ee9dcfeb42f6" x="1102.0" y="1971.0"/>
+            <articulation ref="s117x3jx_meico_a5c79c4d-5e6e-4a38-9509-bf8f2317c431_mpmToolbox-copy_4f0c1dc2-a307-4c6c-91e6-ee9dcfeb42f6" x="1042.0" y="1974.0"/>
             <note ref="npqeixf" x="1136.0" y="2010.0"/>
-            <articulation ref="s1l3zag1_meico_ec2ea25f-bc53-4eee-abd7-13564f1dc1c4_mpmToolbox-copy_36b7a7a5-8874-45e9-b552-24e55eeee7aa" x="1164.0" y="1982.0"/>
+            <articulation ref="s1l3zag1_meico_ec2ea25f-bc53-4eee-abd7-13564f1dc1c4_mpmToolbox-copy_36b7a7a5-8874-45e9-b552-24e55eeee7aa" x="1104.0" y="1982.0"/>
             <note ref="n1340otr" x="1213.0" y="2021.0"/>
-            <articulation ref="s117x3jx_meico_c128adcc-d8e9-433a-89b0-2a4c35875964_mpmToolbox-copy_ead2520d-8418-46b6-ba37-3c715a164627" x="1241.0" y="1993.0"/>
+            <articulation ref="s117x3jx_meico_c128adcc-d8e9-433a-89b0-2a4c35875964_mpmToolbox-copy_ead2520d-8418-46b6-ba37-3c715a164627" x="1241.0" y="1994.0"/>
             <note ref="n1yo6x6t" x="1260.0" y="2033.0"/>
-            <articulation ref="s117x3jx_meico_37942026-3e7d-4e19-a72a-aef46fcbb2a1_mpmToolbox-copy_8cbea400-160c-4620-98a6-acf3f45fca44" x="1288.0" y="2005.0"/>
+            <articulation ref="s117x3jx_meico_37942026-3e7d-4e19-a72a-aef46fcbb2a1_mpmToolbox-copy_8cbea400-160c-4620-98a6-acf3f45fca44" x="1280.0" y="1995.0"/>
             <note ref="n12fenup" x="1308.0" y="2044.0"/>
-            <articulation ref="s117x3jx_meico_19636824-a17c-4182-92ec-d3ef3db8fed0_mpmToolbox-copy_a23ea156-3f1e-4db3-ae61-be427527487f" x="1336.0" y="2016.0"/>
+            <articulation ref="s117x3jx_meico_19636824-a17c-4182-92ec-d3ef3db8fed0_mpmToolbox-copy_a23ea156-3f1e-4db3-ae61-be427527487f" x="1316.0" y="2004.0"/>
             <note ref="n1cy1f0x" x="1352.0" y="2055.0"/>
-            <articulation ref="sz7hv7o_meico_ca753c9d-d41b-4cd9-bccb-8eec54d6eb4b_mpmToolbox-copy_d6d3b62a-fe27-495e-9b3e-786762bb0574" x="1380.0" y="2027.0"/>
+            <articulation ref="sz7hv7o_meico_ca753c9d-d41b-4cd9-bccb-8eec54d6eb4b_mpmToolbox-copy_d6d3b62a-fe27-495e-9b3e-786762bb0574" x="1349.0" y="2027.0"/>
             <note ref="nw5hygn" x="1450.0" y="1982.0"/>
-            <articulation ref="s117x3jx_meico_131aecc5-12d3-4437-98bd-b1afb82faa99_mpmToolbox-copy_6b638af9-5cf5-4581-a1df-586f655f5e50" x="1478.0" y="1954.0"/>
             <note ref="n1eyfkgn" x="1560.0" y="2026.0"/>
-            <articulation ref="s117x3jx_meico_f104e710-f7a9-4e03-b327-823ad6ed7c42_mpmToolbox-copy_18449d09-4f9a-4244-88ef-7a8da7b8d80c" x="1588.0" y="1998.0"/>
+            <articulation ref="s117x3jx_meico_f104e710-f7a9-4e03-b327-823ad6ed7c42_mpmToolbox-copy_18449d09-4f9a-4244-88ef-7a8da7b8d80c" x="1595.0" y="1994.0"/>
             <note ref="n15nf76r" x="1674.0" y="2006.0"/>
-            <articulation ref="s117x3jx_meico_ab1bca29-f7b9-4faf-a151-55c67103795c_mpmToolbox-copy_918d7628-5177-4f62-a09d-c2a76f2a8485" x="1702.0" y="1978.0"/>
+            <articulation ref="s117x3jx_meico_ab1bca29-f7b9-4faf-a151-55c67103795c_mpmToolbox-copy_918d7628-5177-4f62-a09d-c2a76f2a8485" x="1661.0" y="1979.0"/>
             <note ref="ntdjbed" x="1746.0" y="2018.0"/>
-            <articulation ref="s1709lt1_meico_804fc442-cc9a-4faf-b063-33a23dc1eca7_mpmToolbox-copy_4a986a39-ef5b-4294-b552-62182e7a37ce" x="1774.0" y="1990.0"/>
+            <articulation ref="s1709lt1_meico_804fc442-cc9a-4faf-b063-33a23dc1eca7_mpmToolbox-copy_4a986a39-ef5b-4294-b552-62182e7a37ce" x="1711.0" y="1990.0"/>
             <note ref="n1hiw85h" x="1824.0" y="2029.0"/>
-            <articulation ref="s117x3jx_meico_5079236a-028d-4b4e-b477-8cba1c13ebf0_mpmToolbox-copy_b165ff30-33c4-4222-a894-7bd2e4cedf47" x="1852.0" y="2001.0"/>
+            <articulation ref="s117x3jx_meico_5079236a-028d-4b4e-b477-8cba1c13ebf0_mpmToolbox-copy_b165ff30-33c4-4222-a894-7bd2e4cedf47" x="1841.0" y="1998.0"/>
             <note ref="nwj4wq5" x="1867.0" y="2040.0"/>
-            <articulation ref="s117x3jx_meico_0b412645-d2e0-4dd0-988b-4688ff3d0639_mpmToolbox-copy_5498939a-cf97-4422-b709-eaf3927ab738" x="1895.0" y="2012.0"/>
+            <articulation ref="s117x3jx_meico_0b412645-d2e0-4dd0-988b-4688ff3d0639_mpmToolbox-copy_5498939a-cf97-4422-b709-eaf3927ab738" x="1879.0" y="1998.0"/>
             <note ref="n12n9ldg" x="1903.0" y="2052.0"/>
-            <articulation ref="s117x3jx_meico_362cb282-d5b3-4d27-b16e-60833a13846a_mpmToolbox-copy_bc24a5a9-9e76-4281-9688-075c773e3b53" x="1931.0" y="2024.0"/>
+            <articulation ref="s117x3jx_meico_362cb282-d5b3-4d27-b16e-60833a13846a_mpmToolbox-copy_bc24a5a9-9e76-4281-9688-075c773e3b53" x="1916.0" y="2008.0"/>
             <note ref="n19jmxj9" x="1961.0" y="2063.0"/>
-            <articulation ref="s56v53l_meico_11b1282f-dc13-48af-8f64-c43e60e57b3f_mpmToolbox-copy_3654b40a-f1d9-4825-b24e-7069d59a8491" x="1989.0" y="2035.0"/>
+            <articulation ref="s56v53l_meico_11b1282f-dc13-48af-8f64-c43e60e57b3f_mpmToolbox-copy_3654b40a-f1d9-4825-b24e-7069d59a8491" x="1951.0" y="2028.0"/>
             <note ref="n7j4p1c" x="2046.0" y="2041.0"/>
-            <articulation ref="s117x3jx_meico_4e232e74-7cb6-4734-b3ca-64479e54b65a_mpmToolbox-copy_a96752b9-5448-4fac-89cb-7dfa19b78952" x="2074.0" y="2013.0"/>
+            <articulation ref="s117x3jx_meico_4e232e74-7cb6-4734-b3ca-64479e54b65a_mpmToolbox-copy_a96752b9-5448-4fac-89cb-7dfa19b78952" x="2074.0" y="2018.0"/>
             <note ref="n1i5nygj" x="2115.0" y="2056.0"/>
-            <articulation ref="s1jcnet6_meico_082d4f87-8aea-4f8a-a443-35a1131ebcf5_mpmToolbox-copy_17b18ebf-e8de-4caa-892b-436d80f66942" x="2143.0" y="2028.0"/>
+            <articulation ref="s1jcnet6_meico_082d4f87-8aea-4f8a-a443-35a1131ebcf5_mpmToolbox-copy_17b18ebf-e8de-4caa-892b-436d80f66942" x="2104.0" y="2027.0"/>
             <note ref="nolt34d" x="2203.0" y="2069.0"/>
-            <articulation ref="s117x3jx_meico_5876069e-f103-4069-8683-2ad56e0f17c2_mpmToolbox-copy_f0aee0ef-4f49-4515-87b3-0fb8e40c2c69" x="2231.0" y="2041.0"/>
+            <articulation ref="s117x3jx_meico_5876069e-f103-4069-8683-2ad56e0f17c2_mpmToolbox-copy_f0aee0ef-4f49-4515-87b3-0fb8e40c2c69" x="2228.0" y="2041.0"/>
             <note ref="n1o02gmr" x="2243.0" y="2081.0"/>
-            <articulation ref="s117x3jx_meico_7b58da8b-f81c-4c30-9840-606cbab114f0_mpmToolbox-copy_62b5edb2-7403-4adb-bb9f-45d3f822b32c" x="2271.0" y="2053.0"/>
+            <articulation ref="s117x3jx_meico_7b58da8b-f81c-4c30-9840-606cbab114f0_mpmToolbox-copy_62b5edb2-7403-4adb-bb9f-45d3f822b32c" x="2264.0" y="2042.0"/>
             <note ref="n17f5g3w" x="2295.0" y="2092.0"/>
-            <articulation ref="s117x3jx_meico_6d911112-d415-47d3-a213-7e032e69f6ca_mpmToolbox-copy_1291b163-e55f-496e-a3f6-ebf2430d56dd" x="2323.0" y="2064.0"/>
+            <articulation ref="s117x3jx_meico_6d911112-d415-47d3-a213-7e032e69f6ca_mpmToolbox-copy_1291b163-e55f-496e-a3f6-ebf2430d56dd" x="2300.0" y="2052.0"/>
             <note ref="n1oyylkf" x="2344.0" y="2103.0"/>
-            <articulation ref="s8b1dlv_meico_d7b4e2ff-5a47-4dde-984f-120f60cf009c_mpmToolbox-copy_2d9a8ca3-a0a4-4edf-b588-31d7bdfeaa05" x="2372.0" y="2075.0"/>
+            <articulation ref="s8b1dlv_meico_d7b4e2ff-5a47-4dde-984f-120f60cf009c_mpmToolbox-copy_2d9a8ca3-a0a4-4edf-b588-31d7bdfeaa05" x="2335.0" y="2072.0"/>
             <note ref="n1natopb" x="494.0" y="2310.0"/>
-            <articulation ref="s117x3jx_meico_5baab5b2-e988-4cc5-b5f2-e837223214b8_mpmToolbox-copy_e429e4de-3c1e-40dd-9c16-b1993bff1c12" x="522.0" y="2282.0"/>
             <note ref="n1fom71k" x="609.0" y="2311.0"/>
-            <articulation ref="s117x3jx_meico_ab2b0d90-acd2-472c-804b-3036c4ef1bf2_mpmToolbox-copy_4eca43b3-b289-4c55-8067-7906c6befa85" x="637.0" y="2283.0"/>
+            <articulation ref="s117x3jx_meico_ab2b0d90-acd2-472c-804b-3036c4ef1bf2_mpmToolbox-copy_4eca43b3-b289-4c55-8067-7906c6befa85" x="641.0" y="2272.0"/>
             <note ref="nj5zqyh" x="739.0" y="2285.0"/>
-            <articulation ref="s117x3jx_meico_4d1db056-921c-432a-9738-4f593975fb98_mpmToolbox-copy_d9bcfadf-65c9-41ae-887f-778a3c01148a" x="767.0" y="2257.0"/>
+            <articulation ref="s117x3jx_meico_4d1db056-921c-432a-9738-4f593975fb98_mpmToolbox-copy_d9bcfadf-65c9-41ae-887f-778a3c01148a" x="719.0" y="2252.0"/>
             <note ref="n19rnkri" x="818.0" y="2298.0"/>
-            <articulation ref="s1rt38av_meico_93419bc7-53bd-4e43-a52e-671aec24d9d6_mpmToolbox-copy_1ad7b5ad-7ca8-4eeb-ac17-7860ec169765" x="846.0" y="2270.0"/>
+            <articulation ref="s1rt38av_meico_93419bc7-53bd-4e43-a52e-671aec24d9d6_mpmToolbox-copy_1ad7b5ad-7ca8-4eeb-ac17-7860ec169765" x="780.0" y="2267.0"/>
             <note ref="nt6ibgl" x="920.0" y="2307.0"/>
-            <articulation ref="s117x3jx_meico_425e930e-e996-4f99-8aa0-d238ebb900e7_mpmToolbox-copy_9bd68339-56de-44d9-90da-0d9acd917ccd" x="948.0" y="2279.0"/>
+            <articulation ref="s117x3jx_meico_425e930e-e996-4f99-8aa0-d238ebb900e7_mpmToolbox-copy_9bd68339-56de-44d9-90da-0d9acd917ccd" x="946.0" y="2275.0"/>
             <note ref="nibhvpl" x="974.0" y="2316.0"/>
-            <articulation ref="s117x3jx_meico_bb6b7180-287f-4dcc-955f-46c228a9a708_mpmToolbox-copy_25a6292e-ee2b-4d39-8416-bdc890a12df1" x="1002.0" y="2288.0"/>
+            <articulation ref="s117x3jx_meico_bb6b7180-287f-4dcc-955f-46c228a9a708_mpmToolbox-copy_25a6292e-ee2b-4d39-8416-bdc890a12df1" x="986.0" y="2268.0"/>
             <note ref="n924q5h" x="1035.0" y="2325.0"/>
-            <articulation ref="s117x3jx_meico_dd10025b-5f00-4cc3-bcd2-f2ff2a06d79d_mpmToolbox-copy_4e682e76-45e3-4d02-bb62-194d3cd29dfb" x="1063.0" y="2297.0"/>
+            <articulation ref="s117x3jx_meico_dd10025b-5f00-4cc3-bcd2-f2ff2a06d79d_mpmToolbox-copy_4e682e76-45e3-4d02-bb62-194d3cd29dfb" x="1035.0" y="2269.0"/>
             <note ref="nphihub" x="1087.0" y="2333.0"/>
-            <articulation ref="sgogxak_meico_17ef0be6-e2fb-44cc-83a9-06435a1f3d6b_mpmToolbox-copy_97f45cf5-8fc6-4c7b-9259-1869b2822e12" x="1115.0" y="2305.0"/>
+            <articulation ref="sgogxak_meico_17ef0be6-e2fb-44cc-83a9-06435a1f3d6b_mpmToolbox-copy_97f45cf5-8fc6-4c7b-9259-1869b2822e12" x="1072.0" y="2291.0"/>
             <note ref="nkn1py4" x="1197.0" y="2301.0"/>
             <dynamics ref="h5898d6_mpmToolbox-copy_76a62073-bf28-453c-8425-c0b90ac057be" x="1191.0" y="2404.0"/>
-            <articulation ref="s117x3jx_meico_f224f940-ffed-44e0-9a45-7c2f12f5dc30_mpmToolbox-copy_e9fd5221-842a-4188-945b-c4ce32f93e5f" x="1225.0" y="2273.0"/>
             <tempo ref="ie8qtfo_mpmToolbox-copy_156b7645-e152-414d-90bf-60bcb9637391" x="1276.0" y="2271.0"/>
             <note ref="n1k23tsx" x="1298.0" y="2332.0"/>
-            <articulation ref="s117x3jx_meico_dfd16f2f-492b-4482-8983-843fadf82829_mpmToolbox-copy_1a4a6fc0-5e3c-4c06-801b-7df7ede61196" x="1326.0" y="2304.0"/>
+            <articulation ref="s117x3jx_meico_dfd16f2f-492b-4482-8983-843fadf82829_mpmToolbox-copy_1a4a6fc0-5e3c-4c06-801b-7df7ede61196" x="1326.0" y="2298.0"/>
             <note ref="nk3pdir" x="1395.0" y="2333.0"/>
-            <articulation ref="s1dz0wu3_meico_990ab8e0-018d-4bef-b972-1c0efb223b10_mpmToolbox-copy_73ae0ad9-20bb-4fc4-8bc4-ab4517327602" x="1423.0" y="2305.0"/>
+            <articulation ref="s1dz0wu3_meico_990ab8e0-018d-4bef-b972-1c0efb223b10_mpmToolbox-copy_73ae0ad9-20bb-4fc4-8bc4-ab4517327602" x="1369.0" y="2298.0"/>
             <dynamics ref="mpmToolbox_972ec70d-4e8e-4782-bdc5-b46d87660bc5" x="1401.0" y="2407.0"/>
             <note ref="nyknzau" x="1676.0" y="2403.0"/>
             <dynamics ref="d94s2t9_mpmToolbox-copy_40724254-911d-438e-b470-a3e9161fd41a" x="1640.0" y="2425.0"/>
-            <articulation ref="s117x3jx_meico_e2cf6add-2edf-46c9-a6e9-bf2840551ac7_mpmToolbox-copy_595550a0-702c-4c35-9c7f-b827a500d1eb" x="1704.0" y="2375.0"/>
+            <articulation ref="s117x3jx_meico_e2cf6add-2edf-46c9-a6e9-bf2840551ac7_mpmToolbox-copy_595550a0-702c-4c35-9c7f-b827a500d1eb" x="1693.0" y="2320.0"/>
             <note ref="n1hr022q" x="1744.0" y="2393.0"/>
             <dynamics ref="ifk9yww_mpmToolbox-copy_3dc41844-4d1b-4e77-af56-9117f9f52684" x="1709.0" y="2432.0"/>
-            <articulation ref="s117x3jx_meico_4262189f-c8df-4267-b9df-4ff99d1a0d9c_mpmToolbox-copy_0d4173e9-1c6d-4a35-bc5a-f116b120a77b" x="1772.0" y="2421.0"/>
+            <articulation ref="s117x3jx_meico_4262189f-c8df-4267-b9df-4ff99d1a0d9c_mpmToolbox-copy_0d4173e9-1c6d-4a35-bc5a-f116b120a77b" x="1745.0" y="2298.0"/>
             <note ref="nxmbzny" x="1798.0" y="2384.0"/>
-            <articulation ref="s117x3jx_meico_677641ca-1412-4fbf-a58f-ecac2b421e28_mpmToolbox-copy_3a8027c6-ca0d-4b22-9c82-352aac56a551" x="1826.0" y="2412.0"/>
+            <articulation ref="s117x3jx_meico_677641ca-1412-4fbf-a58f-ecac2b421e28_mpmToolbox-copy_3a8027c6-ca0d-4b22-9c82-352aac56a551" x="1795.0" y="2286.0"/>
             <note ref="n1yopyqo" x="1846.0" y="2364.0"/>
-            <articulation ref="s117x3jx_meico_fcb284e3-1550-4bad-93d4-4e2da97e64ba_mpmToolbox-copy_f9769086-e922-447d-9aaa-4d7e6e2e2ec2" x="1874.0" y="2392.0"/>
+            <articulation ref="s117x3jx_meico_fcb284e3-1550-4bad-93d4-4e2da97e64ba_mpmToolbox-copy_f9769086-e922-447d-9aaa-4d7e6e2e2ec2" x="1847.0" y="2277.0"/>
             <note ref="nxj9ttg" x="1898.0" y="2344.0"/>
-            <articulation ref="s117x3jx_meico_5378419d-de9b-46c1-9910-70f828c4edaf_mpmToolbox-copy_79c476da-6a42-4efe-bd70-8b624c741bbe" x="1926.0" y="2316.0"/>
+            <articulation ref="s117x3jx_meico_5378419d-de9b-46c1-9910-70f828c4edaf_mpmToolbox-copy_79c476da-6a42-4efe-bd70-8b624c741bbe" x="1903.0" y="2274.0"/>
             <note ref="n114pmvx" x="1961.0" y="2335.0"/>
-            <articulation ref="s117x3jx_meico_c7a8397f-a84c-4097-a3f5-6cab6d725e4a_mpmToolbox-copy_553be5a3-3c39-410a-8085-3d8c598588aa" x="1989.0" y="2307.0"/>
+            <articulation ref="s117x3jx_meico_c7a8397f-a84c-4097-a3f5-6cab6d725e4a_mpmToolbox-copy_553be5a3-3c39-410a-8085-3d8c598588aa" x="1960.0" y="2276.0"/>
             <note ref="n124q5t1" x="2032.0" y="2326.0"/>
-            <articulation ref="s117x3jx_meico_733c7605-91e5-49a1-ac35-645823a46947_mpmToolbox-copy_ae774d02-fd60-4f6d-9c00-954b6861678f" x="2060.0" y="2354.0"/>
+            <articulation ref="s117x3jx_meico_733c7605-91e5-49a1-ac35-645823a46947_mpmToolbox-copy_ae774d02-fd60-4f6d-9c00-954b6861678f" x="2014.0" y="2282.0"/>
             <note ref="n1ognvkf" x="2085.0" y="2317.0"/>
-            <articulation ref="s1u77aec_meico_0d004e94-4d45-40e5-a94c-fc955f8580ff_mpmToolbox-copy_d4296801-5ab8-4ebb-84d9-1a28e9d59021" x="2113.0" y="2345.0"/>
+            <articulation ref="s1u77aec_meico_0d004e94-4d45-40e5-a94c-fc955f8580ff_mpmToolbox-copy_d4296801-5ab8-4ebb-84d9-1a28e9d59021" x="2064.0" y="2292.0"/>
             <note ref="nsh4vk" x="2137.0" y="2308.0"/>
-            <articulation ref="s117x3jx_meico_9e341801-ab96-4a79-a3c0-6e5b724651d6_mpmToolbox-copy_8c986be1-9bb6-4127-8df0-6ee17ac8c3c4" x="2165.0" y="2280.0"/>
+            <articulation ref="s117x3jx_meico_9e341801-ab96-4a79-a3c0-6e5b724651d6_mpmToolbox-copy_8c986be1-9bb6-4127-8df0-6ee17ac8c3c4" x="2146.0" y="2257.0"/>
             <note ref="n2uwa6v" x="2203.0" y="2280.0"/>
-            <articulation ref="s117x3jx_meico_47f743b2-de8a-4584-a62f-72e504dfb20d_mpmToolbox-copy_a0b1827f-998f-44db-8e83-6c92517f31f7" x="2231.0" y="2252.0"/>
+            <articulation ref="s117x3jx_meico_47f743b2-de8a-4584-a62f-72e504dfb20d_mpmToolbox-copy_a0b1827f-998f-44db-8e83-6c92517f31f7" x="2195.0" y="2236.0"/>
             <note ref="n1ae07zv" x="2270.0" y="2260.0"/>
-            <articulation ref="sqh996z_meico_76f6057a-c24a-448b-9f5c-291cee4ee8df_mpmToolbox-copy_62150aeb-6052-45b4-9fbd-e7fd0392cf12" x="2298.0" y="2232.0"/>
+            <articulation ref="sqh996z_meico_76f6057a-c24a-448b-9f5c-291cee4ee8df_mpmToolbox-copy_62150aeb-6052-45b4-9fbd-e7fd0392cf12" x="2246.0" y="2231.0"/>
             <dynamics ref="mpmToolbox_b7d96e37-15cc-44d2-b427-8e1ebca6c989" x="2281.0" y="2425.0"/>
             <note ref="nskwtd1" x="536.0" y="2542.0"/>
-            <articulation ref="s117x3jx_meico_34968ed8-3482-4965-8c29-434fff868022_mpmToolbox-copy_9fa6aac5-f46c-4a73-87fe-0fe2fbbb2f81" x="564.0" y="2514.0"/>
             <note ref="nhwr2lc" x="803.0" y="2631.0"/>
             <dynamics ref="d7kp7e0_mpmToolbox-copy_8682f135-b0ec-4c39-ad47-bc078bfbecc7" x="759.0" y="2675.0"/>
             <dynamics ref="h1tat3pe_mpmToolbox-copy_5d6c159c-a55d-4e8d-be79-3a1f2d53c59c" x="821.0" y="2680.0"/>
-            <articulation ref="s117x3jx_meico_e55f2fcc-ad3c-4e69-a650-5fda3aef87c4_mpmToolbox-copy_d0bdc9af-8bf8-42a4-b11b-cb4b2df1367c" x="775.0" y="2603.0"/>
+            <articulation ref="s117x3jx_meico_e55f2fcc-ad3c-4e69-a650-5fda3aef87c4_mpmToolbox-copy_d0bdc9af-8bf8-42a4-b11b-cb4b2df1367c" x="824.0" y="2544.0"/>
             <note ref="nfvw19g" x="850.0" y="2610.0"/>
-            <articulation ref="s117x3jx_meico_54108e0b-02b3-4ecd-92c3-6d63d915dfa5_mpmToolbox-copy_e5327852-2cf5-410c-ad74-33ea5b248a6a" x="878.0" y="2582.0"/>
+            <articulation ref="s117x3jx_meico_54108e0b-02b3-4ecd-92c3-6d63d915dfa5_mpmToolbox-copy_e5327852-2cf5-410c-ad74-33ea5b248a6a" x="863.0" y="2531.0"/>
             <note ref="n1ldwcb2" x="915.0" y="2590.0"/>
-            <articulation ref="s117x3jx_meico_c47f9bae-e029-4988-a39d-c3d8fb47722f_mpmToolbox-copy_ffb85f5d-063e-41ba-9195-8fead91bbc43" x="943.0" y="2618.0"/>
+            <articulation ref="mpmToolbox_840dedde-06ef-44cb-9483-38cd6521b7fd" x="904.0" y="2525.0"/>
             <note ref="ncv0dr0" x="959.0" y="2580.0"/>
-            <articulation ref="s117x3jx_meico_b0f1e63a-5e28-4545-8c3c-c929773f129a_mpmToolbox-copy_56d5e6b4-80c2-4c5e-af5b-2c1b5e8f3dc4" x="987.0" y="2608.0"/>
+            <articulation ref="s117x3jx_meico_b0f1e63a-5e28-4545-8c3c-c929773f129a_mpmToolbox-copy_56d5e6b4-80c2-4c5e-af5b-2c1b5e8f3dc4" x="943.0" y="2523.0"/>
             <note ref="n1fpo0zt" x="999.0" y="2558.0"/>
-            <articulation ref="s117x3jx_meico_0a97f829-16ba-47bc-bdf1-c9e0a2b4e9ec_mpmToolbox-copy_53c51ce4-2e4e-4a83-9b8c-ce83d5ec6ee9" x="1027.0" y="2586.0"/>
+            <articulation ref="s117x3jx_meico_0a97f829-16ba-47bc-bdf1-c9e0a2b4e9ec_mpmToolbox-copy_53c51ce4-2e4e-4a83-9b8c-ce83d5ec6ee9" x="978.0" y="2523.0"/>
             <note ref="nel9ltu" x="1044.0" y="2547.0"/>
-            <articulation ref="s15qk3qp_meico_07f19939-1fda-4d7a-a6bf-104685b78350_mpmToolbox-copy_b9c2764c-4bf3-4fca-8247-ba9a018c43e5" x="1072.0" y="2575.0"/>
+            <articulation ref="s15qk3qp_meico_07f19939-1fda-4d7a-a6bf-104685b78350_mpmToolbox-copy_b9c2764c-4bf3-4fca-8247-ba9a018c43e5" x="1012.0" y="2528.0"/>
             <note ref="nk1yfjh" x="1091.0" y="2496.0"/>
-            <articulation ref="s117x3jx_meico_575c9d7c-1a79-4e14-9ecd-c005872a0b46_mpmToolbox-copy_eda71ecb-37ef-40fc-98eb-e70b9676e7e3" x="1119.0" y="2468.0"/>
+            <articulation ref="s117x3jx_meico_575c9d7c-1a79-4e14-9ecd-c005872a0b46_mpmToolbox-copy_eda71ecb-37ef-40fc-98eb-e70b9676e7e3" x="1116.0" y="2472.0"/>
             <note ref="n1nqd3ny" x="1155.0" y="2515.0"/>
-            <articulation ref="sb6ov3g_meico_ad79ca7b-e66d-42c1-bef1-83583e5691e7_mpmToolbox-copy_1646b212-aac0-445e-ab31-658256e57348" x="1183.0" y="2487.0"/>
+            <articulation ref="sb6ov3g_meico_ad79ca7b-e66d-42c1-bef1-83583e5691e7_mpmToolbox-copy_1646b212-aac0-445e-ab31-658256e57348" x="1148.0" y="2486.0"/>
             <note ref="nlg7kfw" x="1243.0" y="2462.0"/>
-            <articulation ref="aadkvcs_mpmToolbox-copy_d76270bb-79ba-4f9b-822a-57742e11f907" x="1271.0" y="2434.0"/>
-            <articulation ref="s117x3jx_meico_9a91a037-56ef-41d3-a1c6-7fac3a240e61_mpmToolbox-copy_4f286594-ba20-414d-b860-81c40460c5ee" x="1271.0" y="2490.0"/>
+            <articulation ref="aadkvcs_mpmToolbox-copy_d76270bb-79ba-4f9b-822a-57742e11f907" x="1240.0" y="2435.0"/>
             <dynamics ref="mpmToolbox_96b7cf34-acb7-4aa4-9cd0-bc5c1fde40ed" x="1166.0" y="2660.0"/>
             <note ref="n1pzd1hx" x="1313.0" y="2504.0"/>
-            <articulation ref="a7dhn01_mpmToolbox-copy_5f8ad2b6-2899-4363-b5a5-4e9992433688" x="1341.0" y="2476.0"/>
-            <articulation ref="s117x3jx_meico_84ca1bd4-46f8-464b-a454-43df2c2b39bc_mpmToolbox-copy_7a64081c-456c-449c-bad8-7cb040d8bdc2" x="1341.0" y="2532.0"/>
+            <articulation ref="s117x3jx_meico_84ca1bd4-46f8-464b-a454-43df2c2b39bc_mpmToolbox-copy_7a64081c-456c-449c-bad8-7cb040d8bdc2" x="1311.0" y="2468.0"/>
+            <articulation ref="a7dhn01_mpmToolbox-copy_5f8ad2b6-2899-4363-b5a5-4e9992433688" x="1345.0" y="2476.0"/>
             <note ref="n1uur47q" x="1404.0" y="2514.0"/>
-            <articulation ref="s16pwve4_meico_362a71b7-a76e-47b9-91d9-a2c23fb1d6fd_mpmToolbox-copy_070c43b7-db9c-4de8-8a23-751cd4d35c4f" x="1432.0" y="2486.0"/>
+            <articulation ref="s16pwve4_meico_362a71b7-a76e-47b9-91d9-a2c23fb1d6fd_mpmToolbox-copy_070c43b7-db9c-4de8-8a23-751cd4d35c4f" x="1381.0" y="2480.0"/>
             <note ref="n1habsub" x="1487.0" y="2528.0"/>
             <tempo ref="j393trz_mpmToolbox-copy_86b59ca0-29e2-4f40-a15d-5f713b6b7a35" x="1472.0" y="2494.0"/>
             <dynamics ref="dha52jx_mpmToolbox-copy_0c811bff-6993-4119-9e15-80a55ea34abd" x="1464.0" y="2672.0"/>
-            <articulation ref="s117x3jx_meico_fa83021d-d42f-4262-9c90-301740de8d66_mpmToolbox-copy_8c7eb833-fef9-4c20-8a1d-2cabb74d2f5f" x="1515.0" y="2500.0"/>
             <note ref="n5ri47a" x="1535.0" y="2583.0"/>
-            <articulation ref="s117x3jx_meico_ecb05aea-21ab-4967-be33-4b4006540f8c_mpmToolbox-copy_a070f157-f62e-4ecf-9e22-309db508e798" x="1563.0" y="2555.0"/>
             <note ref="nlh7vy7" x="1595.0" y="2571.0"/>
-            <articulation ref="s117x3jx_meico_20c3940a-07d9-425e-90b6-8d3a205ff59c_mpmToolbox-copy_519c74a4-2d08-4861-9400-a83a85d14e19" x="1623.0" y="2599.0"/>
             <note ref="n112jqth" x="1640.0" y="2563.0"/>
-            <articulation ref="s117x3jx_meico_4ad4c545-da25-4893-b84a-5fc879e82c40_mpmToolbox-copy_35d8c647-2e4a-437d-bc7d-8b097cfde9c4" x="1668.0" y="2535.0"/>
             <note ref="nwwx4yn" x="1706.0" y="2542.0"/>
-            <articulation ref="s117x3jx_meico_da917acf-dd82-4033-9a1b-00ad8ef43cbd_mpmToolbox-copy_b1a0e851-0468-41f0-977e-6a695c3f6ab7" x="1734.0" y="2570.0"/>
             <note ref="n1iqa2zs" x="1751.0" y="2532.0"/>
-            <articulation ref="s117x3jx_meico_267036db-aad4-4112-9fc8-0b4e24bced74_mpmToolbox-copy_3b0cfe70-2f63-46c2-940d-eeb2fc100110" x="1779.0" y="2560.0"/>
             <note ref="n1lfjyje" x="1793.0" y="2514.0"/>
-            <articulation ref="a1h75kar_mpmToolbox-copy_7572594c-0d5f-44ce-9cd7-00bfd8a9c98e" x="1821.0" y="2486.0"/>
-            <articulation ref="s117x3jx_meico_046d5ce8-7035-4b5e-972a-94d0c1ada0ac_mpmToolbox-copy_f080584f-3dd8-4643-96a1-943c1b0afb1a" x="1821.0" y="2542.0"/>
-            <note ref="n1gb112m" x="1850.0" y="2526.0"/>
-            <articulation ref="a1qda759_mpmToolbox-copy_dc37706f-ebaf-4a84-a0fd-a71985d072a8" x="1878.0" y="2498.0"/>
-            <articulation ref="s117x3jx_meico_776a98ea-37a3-4e64-aac5-d291d4bd43a4_mpmToolbox-copy_4b8a8064-d79f-4636-ab92-4bc3bcc298a5" x="1878.0" y="2554.0"/>
-            <note ref="n18q8g4r" x="1913.0" y="2528.0"/>
-            <articulation ref="a1owwi75_mpmToolbox-copy_3430d831-b9e8-4773-956d-351840136264" x="1941.0" y="2500.0"/>
-            <articulation ref="s1mv8xaj_meico_fbe95701-3be5-407b-bcd3-5e494815f1bf_mpmToolbox-copy_920d8997-8795-499d-a8ac-1ce455e39df2" x="1941.0" y="2556.0"/>
+            <articulation ref="a1h75kar_mpmToolbox-copy_7572594c-0d5f-44ce-9cd7-00bfd8a9c98e" x="1793.0" y="2490.0"/>
+            <articulation ref="s117x3jx_meico_046d5ce8-7035-4b5e-972a-94d0c1ada0ac_mpmToolbox-copy_f080584f-3dd8-4643-96a1-943c1b0afb1a" x="1823.0" y="2474.0"/>
+            <articulation ref="a1qda759_mpmToolbox-copy_dc37706f-ebaf-4a84-a0fd-a71985d072a8" x="1852.0" y="2501.0"/>
+            <articulation ref="s117x3jx_meico_776a98ea-37a3-4e64-aac5-d291d4bd43a4_mpmToolbox-copy_4b8a8064-d79f-4636-ab92-4bc3bcc298a5" x="1853.0" y="2470.0"/>
+            <note ref="n1gb112m" x="1850.0" y="2525.0"/>
+            <articulation ref="a1owwi75_mpmToolbox-copy_3430d831-b9e8-4773-956d-351840136264" x="1917.0" y="2501.0"/>
+            <note ref="n18q8g4r" x="1913.0" y="2527.0"/>
+            <articulation ref="s1mv8xaj_meico_fbe95701-3be5-407b-bcd3-5e494815f1bf_mpmToolbox-copy_920d8997-8795-499d-a8ac-1ce455e39df2" x="1886.0" y="2475.0"/>
             <note ref="np8d487" x="2010.0" y="2539.0"/>
             <tempo ref="mpmToolbox_632b8bb3-9760-4d2b-a3c3-2a781700df53" x="2014.0" y="2488.0"/>
-            <articulation ref="s117x3jx_meico_c14e0f7e-aa17-4276-9e50-0ea4aebe2e88_mpmToolbox-copy_f4fd2b9f-4ea2-4b8c-8357-fa3a5e3b5e7b" x="2038.0" y="2511.0"/>
+            <articulation ref="s117x3jx_meico_c14e0f7e-aa17-4276-9e50-0ea4aebe2e88_mpmToolbox-copy_f4fd2b9f-4ea2-4b8c-8357-fa3a5e3b5e7b" x="2031.0" y="2515.0"/>
             <note ref="nq8mixc" x="2085.0" y="2552.0"/>
-            <articulation ref="aoxcry_mpmToolbox-copy_ca1cc9a6-960a-4ccc-9e4f-bae08417d446" x="2113.0" y="2524.0"/>
-            <articulation ref="s1hckiud_meico_742f50d9-fce4-44f2-bf3b-f92907eb585e_mpmToolbox-copy_051783b6-7ecf-4552-b8fe-63fa291a5551" x="2113.0" y="2580.0"/>
+            <articulation ref="s1hckiud_meico_742f50d9-fce4-44f2-bf3b-f92907eb585e_mpmToolbox-copy_051783b6-7ecf-4552-b8fe-63fa291a5551" x="2060.0" y="2515.0"/>
+            <articulation ref="aoxcry_mpmToolbox-copy_ca1cc9a6-960a-4ccc-9e4f-bae08417d446" x="2089.0" y="2527.0"/>
             <note ref="n1la0sa1" x="2135.0" y="2554.0"/>
             <dynamics ref="hmk2s3j_mpmToolbox-copy_3357c713-7117-41bc-b968-b764cb873633" x="2124.0" y="2682.0"/>
-            <articulation ref="s117x3jx_meico_6b876fc4-8b2d-46ff-975d-a42c114c7a81_mpmToolbox-copy_8fb73fb9-c511-4b01-b767-a376a063fdd9" x="2163.0" y="2526.0"/>
+            <articulation ref="s117x3jx_meico_6b876fc4-8b2d-46ff-975d-a42c114c7a81_mpmToolbox-copy_8fb73fb9-c511-4b01-b767-a376a063fdd9" x="2147.0" y="2526.0"/>
             <note ref="nxlc2pf" x="2210.0" y="2555.0"/>
-            <articulation ref="acaawon_mpmToolbox-copy_9eee3d63-a54b-43c3-aada-1ea852ce9907" x="2238.0" y="2527.0"/>
-            <articulation ref="st8z5fx_meico_3baf8752-08f5-490d-aa07-20221c650a9e_mpmToolbox-copy_9938eb1c-c300-4c77-8e53-dc0770c3943b" x="2238.0" y="2583.0"/>
+            <articulation ref="st8z5fx_meico_3baf8752-08f5-490d-aa07-20221c650a9e_mpmToolbox-copy_9938eb1c-c300-4c77-8e53-dc0770c3943b" x="2178.0" y="2524.0"/>
+            <articulation ref="acaawon_mpmToolbox-copy_9eee3d63-a54b-43c3-aada-1ea852ce9907" x="2210.0" y="2531.0"/>
             <note ref="nhat74h" x="2258.0" y="2556.0"/>
-            <articulation ref="s117x3jx_meico_21136320-5902-4d9b-bf07-eaa0d3c861c5_mpmToolbox-copy_da294b57-4862-4c25-9d78-ffc44d5b3bc8" x="2286.0" y="2528.0"/>
+            <articulation ref="s117x3jx_meico_21136320-5902-4d9b-bf07-eaa0d3c861c5_mpmToolbox-copy_da294b57-4862-4c25-9d78-ffc44d5b3bc8" x="2276.0" y="2531.0"/>
             <note ref="nxdmm52" x="2331.0" y="2572.0"/>
-            <articulation ref="addsy5v_mpmToolbox-copy_62c8f82d-96fa-4c6d-8cc5-5823c7309a37" x="2359.0" y="2544.0"/>
-            <articulation ref="salih78_meico_09aeae0a-df95-4920-9690-a6ec4e0c0283_mpmToolbox-copy_4a33a3e2-7595-4c92-a3a7-f00b463a9299" x="2359.0" y="2600.0"/>
+            <articulation ref="salih78_meico_09aeae0a-df95-4920-9690-a6ec4e0c0283_mpmToolbox-copy_4a33a3e2-7595-4c92-a3a7-f00b463a9299" x="2305.0" y="2531.0"/>
+            <articulation ref="addsy5v_mpmToolbox-copy_62c8f82d-96fa-4c6d-8cc5-5823c7309a37" x="2332.0" y="2548.0"/>
             <note ref="ncpgj6g" x="494.0" y="2832.0"/>
             <dynamics ref="d9i6thj_mpmToolbox-copy_161e58ff-50fe-44b2-a6b5-0a1cb9a12637" x="478.0" y="2944.0"/>
-            <articulation ref="s117x3jx_meico_d195fb51-7d85-476c-b704-c22441695b30_mpmToolbox-copy_bc6ac78d-edf3-476b-b575-fca01481f4ca" x="522.0" y="2804.0"/>
+            <articulation ref="s117x3jx_meico_d195fb51-7d85-476c-b704-c22441695b30_mpmToolbox-copy_bc6ac78d-edf3-476b-b575-fca01481f4ca" x="507.0" y="2804.0"/>
             <note ref="n1jyy76q" x="543.0" y="2842.0"/>
-            <articulation ref="a1fuf2t2_mpmToolbox-copy_fec71baa-92de-45ff-8eea-68cfc651791a" x="571.0" y="2814.0"/>
-            <articulation ref="s1crjvfh_meico_b6fbe578-1c0f-4d40-8017-10dc7971dd27_mpmToolbox-copy_8bd6fe16-6553-4373-9d1d-01672e8f8345" x="571.0" y="2870.0"/>
+            <articulation ref="s1crjvfh_meico_b6fbe578-1c0f-4d40-8017-10dc7971dd27_mpmToolbox-copy_8bd6fe16-6553-4373-9d1d-01672e8f8345" x="525.0" y="2800.0"/>
+            <articulation ref="a1fuf2t2_mpmToolbox-copy_fec71baa-92de-45ff-8eea-68cfc651791a" x="544.0" y="2815.0"/>
             <note ref="nuv6spm" x="593.0" y="2841.0"/>
-            <articulation ref="s117x3jx_meico_1ec9a47c-dbf1-4535-9075-cb8ac66a4f15_mpmToolbox-copy_1f997526-9569-4a77-9294-803597070279" x="621.0" y="2813.0"/>
+            <articulation ref="s117x3jx_meico_1ec9a47c-dbf1-4535-9075-cb8ac66a4f15_mpmToolbox-copy_1f997526-9569-4a77-9294-803597070279" x="604.0" y="2813.0"/>
             <note ref="n1ipy66p" x="657.0" y="2850.0"/>
-            <articulation ref="a11se32n_mpmToolbox-copy_5f885def-1f59-49fc-8899-2d38e8086312" x="629.0" y="2878.0"/>
-            <articulation ref="s1usq6or_meico_cb728863-7460-45a9-b68c-f251846f8ff9_mpmToolbox-copy_f537b47e-0a3d-440c-b6df-10e663c09e08" x="657.0" y="2794.0"/>
+            <articulation ref="a11se32n_mpmToolbox-copy_5f885def-1f59-49fc-8899-2d38e8086312" x="656.0" y="2819.0"/>
+            <articulation ref="s1usq6or_meico_cb728863-7460-45a9-b68c-f251846f8ff9_mpmToolbox-copy_f537b47e-0a3d-440c-b6df-10e663c09e08" x="627.0" y="2800.0"/>
             <note ref="nc1xrsd" x="701.0" y="2850.0"/>
-            <articulation ref="s117x3jx_meico_62ad3b6a-42f6-469f-82d6-5bec38affd3d_mpmToolbox-copy_1612aadd-be2c-4c5b-92db-a123831b7564" x="729.0" y="2878.0"/>
+            <articulation ref="s117x3jx_meico_62ad3b6a-42f6-469f-82d6-5bec38affd3d_mpmToolbox-copy_1612aadd-be2c-4c5b-92db-a123831b7564" x="707.0" y="2814.0"/>
             <note ref="nkw4qod" x="750.0" y="2839.0"/>
-            <articulation ref="ailyusx_mpmToolbox-copy_36976def-f591-4030-ae98-b1ec4530189a" x="778.0" y="2811.0"/>
-            <articulation ref="svf5ast_meico_dea0b929-60b4-4e96-be7d-d038d95efdd9_mpmToolbox-copy_cb784aba-d308-45cd-9317-290b862b5917" x="778.0" y="2867.0"/>
+            <articulation ref="svf5ast_meico_dea0b929-60b4-4e96-be7d-d038d95efdd9_mpmToolbox-copy_cb784aba-d308-45cd-9317-290b862b5917" x="729.0" y="2801.0"/>
+            <articulation ref="ailyusx_mpmToolbox-copy_36976def-f591-4030-ae98-b1ec4530189a" x="750.0" y="2815.0"/>
             <note ref="n1d3xmvv" x="852.0" y="2849.0"/>
             <tempo ref="e1ifo7bf_mpmToolbox-copy_eaecc064-d983-49a0-abb3-f70e3eafc3e3" x="828.0" y="2777.0"/>
             <dynamics ref="mpmToolbox_321ca162-02d4-4764-91c8-fd3e97137908" x="846.0" y="2929.0"/>
-            <articulation ref="s117x3jx_meico_217e247f-e751-4703-9f51-61ba76a81084_mpmToolbox-copy_3afda7f8-beb9-43d6-814c-672ee56b1c5b" x="880.0" y="2877.0"/>
+            <articulation ref="s117x3jx_meico_217e247f-e751-4703-9f51-61ba76a81084_mpmToolbox-copy_3afda7f8-beb9-43d6-814c-672ee56b1c5b" x="860.0" y="2816.0"/>
             <note ref="n44rnb2" x="899.0" y="2837.0"/>
-            <articulation ref="s1ex10ak_meico_fdaf0d26-7ccf-4ae0-b1ec-70e93736440d_mpmToolbox-copy_bf542a1e-7139-4a9c-98b7-f63a3a91ae87" x="927.0" y="2809.0"/>
+            <articulation ref="s1ex10ak_meico_fdaf0d26-7ccf-4ae0-b1ec-70e93736440d_mpmToolbox-copy_bf542a1e-7139-4a9c-98b7-f63a3a91ae87" x="892.0" y="2811.0"/>
             <note ref="nrueoav" x="950.0" y="2837.0"/>
-            <articulation ref="s117x3jx_meico_704ea4e2-9f31-4058-9d74-92cd626205c5_mpmToolbox-copy_dea88632-1de2-45c8-9505-b1fb5dd627fa" x="978.0" y="2865.0"/>
+            <articulation ref="s117x3jx_meico_704ea4e2-9f31-4058-9d74-92cd626205c5_mpmToolbox-copy_dea88632-1de2-45c8-9505-b1fb5dd627fa" x="955.0" y="2806.0"/>
             <note ref="ngkfcbv" x="994.0" y="2826.0"/>
-            <articulation ref="s1t2e3hj_meico_0ef18874-19ab-45e5-b812-67f106c0eb57_mpmToolbox-copy_8be64936-e66b-4ad0-bccd-7f2fc16b3444" x="1022.0" y="2798.0"/>
+            <articulation ref="s1t2e3hj_meico_0ef18874-19ab-45e5-b812-67f106c0eb57_mpmToolbox-copy_8be64936-e66b-4ad0-bccd-7f2fc16b3444" x="984.0" y="2798.0"/>
             <note ref="nb1as4a" x="1042.0" y="2827.0"/>
-            <articulation ref="s117x3jx_meico_fa0b863f-380e-4aae-951a-0d7dc8fa29dd_mpmToolbox-copy_846d4cc7-ea40-4d4e-a53a-bcab41e98718" x="1070.0" y="2799.0"/>
+            <articulation ref="s117x3jx_meico_fa0b863f-380e-4aae-951a-0d7dc8fa29dd_mpmToolbox-copy_846d4cc7-ea40-4d4e-a53a-bcab41e98718" x="1059.0" y="2799.0"/>
             <note ref="naacit3" x="1101.0" y="2848.0"/>
             <dynamics ref="mpmToolbox_47d87d74-22aa-4705-865d-1fe225e4d27e" x="1102.0" y="2928.0"/>
-            <articulation ref="s1twchrc_meico_bb558e34-316f-4e44-9ff6-6ed61f07e0ab_mpmToolbox-copy_70a9bb08-d53b-4ff6-8abb-9bb878ecff74" x="1129.0" y="2820.0"/>
-            <note ref="n1lju6t5" x="1173.0" y="2858.0"/>
+            <articulation ref="s1twchrc_meico_bb558e34-316f-4e44-9ff6-6ed61f07e0ab_mpmToolbox-copy_70a9bb08-d53b-4ff6-8abb-9bb878ecff74" x="1094.0" y="2807.0"/>
             <tempo ref="b61ysnp_mpmToolbox-copy_db3b5ae2-bb73-4ebe-ab76-f71373887a87" x="1173.0" y="2729.0"/>
-            <articulation ref="s117x3jx_meico_d0e5d26b-8101-4cbd-bf18-90f68f61551f_mpmToolbox-copy_4a4d4930-9d0a-4248-b989-382687f8d95a" x="1201.0" y="2830.0"/>
+            <note ref="n1lju6t5" x="1173.0" y="2858.0"/>
             <note ref="n1aowc69" x="1245.0" y="2796.0"/>
             <dynamics ref="mpmToolbox_6323d285-4bda-4550-9ad3-e4f15c1cef68" x="1231.0" y="2916.0"/>
-            <articulation ref="a3j6f96_mpmToolbox-copy_756824de-6150-4327-b254-6e4411c3f74b" x="1273.0" y="2768.0"/>
-            <articulation ref="s117x3jx_meico_d652a7f3-73a9-4de9-91cc-7eb231de9a1e_mpmToolbox-copy_3fa32ecb-ba4a-4537-a2ec-6534b6d1748f" x="1273.0" y="2824.0"/>
+            <articulation ref="a3j6f96_mpmToolbox-copy_756824de-6150-4327-b254-6e4411c3f74b" x="1241.0" y="2761.0"/>
+            <articulation ref="s117x3jx_meico_d652a7f3-73a9-4de9-91cc-7eb231de9a1e_mpmToolbox-copy_3fa32ecb-ba4a-4537-a2ec-6534b6d1748f" x="1279.0" y="2777.0"/>
             <note ref="nsui1uo" x="1343.0" y="2861.0"/>
-            <articulation ref="sxkxg4d_meico_60dca1a6-c3ae-420b-ab7b-fb228c76a4f3_mpmToolbox-copy_78f4f189-297e-426c-b802-25f6dbfeb795" x="1371.0" y="2833.0"/>
+            <articulation ref="sxkxg4d_meico_60dca1a6-c3ae-420b-ab7b-fb228c76a4f3_mpmToolbox-copy_78f4f189-297e-426c-b802-25f6dbfeb795" x="1320.0" y="2791.0"/>
             <note ref="n681utn" x="1436.0" y="2841.0"/>
-            <articulation ref="s117x3jx_meico_5534dac1-b700-4f10-ac59-72eaf4dd2156_mpmToolbox-copy_421f51a4-31dc-4a9c-834c-6bde32286c97" x="1464.0" y="2813.0"/>
+            <articulation ref="s117x3jx_meico_5534dac1-b700-4f10-ac59-72eaf4dd2156_mpmToolbox-copy_421f51a4-31dc-4a9c-834c-6bde32286c97" x="1462.0" y="2811.0"/>
             <note ref="nwes9dr" x="1500.0" y="2853.0"/>
             <articulation ref="s117x3jx_meico_3f59e936-fe8b-4b2a-bcb8-bd8df2c8c47b_mpmToolbox-copy_2b34dc79-2ab4-4c33-8293-67b35e0f0fbe" x="1528.0" y="2825.0"/>
             <note ref="na8u6m9" x="1599.0" y="2844.0"/>
-            <articulation ref="s117x3jx_meico_99dd7890-b9fb-41de-b099-d31e8121b5c8_mpmToolbox-copy_5bf45781-c0f5-47a7-ada1-3b242386e7b0" x="1627.0" y="2872.0"/>
+            <articulation ref="s117x3jx_meico_99dd7890-b9fb-41de-b099-d31e8121b5c8_mpmToolbox-copy_5bf45781-c0f5-47a7-ada1-3b242386e7b0" x="1569.0" y="2799.0"/>
             <note ref="n1fo82p1" x="1637.0" y="2836.0"/>
-            <articulation ref="s1movpzr_meico_b1029e30-3347-460d-b106-9c0a37dbf304_mpmToolbox-copy_6d577d4d-3d8b-4956-a474-d7e5cbd5a76c" x="1665.0" y="2808.0"/>
+            <articulation ref="s1movpzr_meico_b1029e30-3347-460d-b106-9c0a37dbf304_mpmToolbox-copy_6d577d4d-3d8b-4956-a474-d7e5cbd5a76c" x="1609.0" y="2811.0"/>
             <note ref="nnlny46" x="1704.0" y="2827.0"/>
-            <articulation ref="s117x3jx_meico_0603c35b-4e2d-490f-93b7-769e63f82b0d_mpmToolbox-copy_7177bdd3-5b04-4d5a-b2f0-1760366f1caa" x="1732.0" y="2799.0"/>
             <note ref="nch293w" x="1806.0" y="2819.0"/>
-            <articulation ref="s117x3jx_meico_0c4be833-0f39-4f4c-a8b3-aa6434caf3a0_mpmToolbox-copy_3acd0c62-3dbb-45a8-b359-af6caa53e215" x="1834.0" y="2791.0"/>
             <note ref="nfauai2" x="1863.0" y="2810.0"/>
-            <articulation ref="s117x3jx_meico_7a8e4230-a101-43be-b694-adf94022ef14_mpmToolbox-copy_21372a76-620d-48d7-9c42-ebfadf920f81" x="1891.0" y="2838.0"/>
             <note ref="ny35hkt" x="1904.0" y="2800.0"/>
-            <articulation ref="s117x3jx_meico_5ca54060-ab90-48a4-948a-900472579247_mpmToolbox-copy_358f51e2-96ba-45c2-80c3-c62303a16517" x="1932.0" y="2828.0"/>
+            <articulation ref="s117x3jx_meico_5ca54060-ab90-48a4-948a-900472579247_mpmToolbox-copy_358f51e2-96ba-45c2-80c3-c62303a16517" x="1910.0" y="2756.0"/>
             <note ref="n1lnmuf" x="1957.0" y="2782.0"/>
-            <articulation ref="s117x3jx_meico_fd50f276-1b79-4785-9f9e-5687a661e246_mpmToolbox-copy_645e5b02-c224-4928-9862-70f983a42c7e" x="1985.0" y="2810.0"/>
+            <articulation ref="s117x3jx_meico_fd50f276-1b79-4785-9f9e-5687a661e246_mpmToolbox-copy_645e5b02-c224-4928-9862-70f983a42c7e" x="1944.0" y="2742.0"/>
             <note ref="ni08x26" x="1991.0" y="2762.0"/>
-            <articulation ref="s5flsn9_meico_ea9e6915-7ec7-42c6-8f25-41f870914a50_mpmToolbox-copy_a47744b9-8774-4fe7-b42b-59eceae7cc74" x="2019.0" y="2734.0"/>
+            <articulation ref="s5flsn9_meico_ea9e6915-7ec7-42c6-8f25-41f870914a50_mpmToolbox-copy_a47744b9-8774-4fe7-b42b-59eceae7cc74" x="1981.0" y="2738.0"/>
             <note ref="n1gs7pqu" x="2053.0" y="2763.0"/>
             <articulation ref="s117x3jx_meico_8ac5cb8f-7610-4180-a477-3cbbfa4ae5e9_mpmToolbox-copy_4513b948-d10f-4622-81fc-e4c201b1297d" x="2081.0" y="2735.0"/>
             <note ref="n217wco" x="2132.0" y="2776.0"/>
-            <articulation ref="s125819v_meico_ea3bed69-38e1-49de-bdc3-6e6d4d1b85af_mpmToolbox-copy_b405b321-285c-48a7-b7e9-a33e170a8744" x="2160.0" y="2748.0"/>
+            <articulation ref="s125819v_meico_ea3bed69-38e1-49de-bdc3-6e6d4d1b85af_mpmToolbox-copy_b405b321-285c-48a7-b7e9-a33e170a8744" x="2114.0" y="2742.0"/>
             <note ref="nscv5j5" x="2169.0" y="2810.0"/>
-            <articulation ref="s117x3jx_meico_8152650b-228d-44de-9bd8-dcfb92a5ae9d_mpmToolbox-copy_6773ca52-fcfa-4e68-afae-bf939e2a5d51" x="2197.0" y="2838.0"/>
+            <articulation ref="s117x3jx_meico_8152650b-228d-44de-9bd8-dcfb92a5ae9d_mpmToolbox-copy_6773ca52-fcfa-4e68-afae-bf939e2a5d51" x="2184.0" y="2768.0"/>
             <note ref="n1hewceg" x="2207.0" y="2800.0"/>
-            <articulation ref="s117x3jx_meico_7558c95e-a1f3-4b2c-aceb-d6f6d41df48c_mpmToolbox-copy_ac597094-3ac5-4980-8079-34faef0e5a10" x="2235.0" y="2828.0"/>
+            <articulation ref="s117x3jx_meico_7558c95e-a1f3-4b2c-aceb-d6f6d41df48c_mpmToolbox-copy_ac597094-3ac5-4980-8079-34faef0e5a10" x="2221.0" y="2754.0"/>
             <note ref="nm0e53e" x="2262.0" y="2780.0"/>
-            <articulation ref="s117x3jx_meico_ddf041e8-89a6-48d6-84bf-96a69e395fe6_mpmToolbox-copy_dac70acd-440a-4779-b659-9d3b22f6d332" x="2290.0" y="2752.0"/>
+            <articulation ref="s117x3jx_meico_ddf041e8-89a6-48d6-84bf-96a69e395fe6_mpmToolbox-copy_dac70acd-440a-4779-b659-9d3b22f6d332" x="2262.0" y="2749.0"/>
             <note ref="ndi7ya1" x="2318.0" y="2795.0"/>
-            <articulation ref="s117x3jx_meico_07133a8a-5612-4ebe-9917-bd008d85b934_mpmToolbox-copy_6a729311-d0ba-46a1-995c-98a056867f39" x="2346.0" y="2767.0"/>
+            <articulation ref="s117x3jx_meico_07133a8a-5612-4ebe-9917-bd008d85b934_mpmToolbox-copy_6a729311-d0ba-46a1-995c-98a056867f39" x="2299.0" y="2758.0"/>
             <note ref="n13d9jx7" x="2353.0" y="2818.0"/>
-            <articulation ref="sren09o_meico_2a6524d0-8cf0-49a1-a4f2-8f5abb5de379_mpmToolbox-copy_f00b2a6d-8192-4b68-a565-7bdbb136e125" x="2381.0" y="2790.0"/>
+            <articulation ref="sren09o_meico_2a6524d0-8cf0-49a1-a4f2-8f5abb5de379_mpmToolbox-copy_f00b2a6d-8192-4b68-a565-7bdbb136e125" x="2337.0" y="2773.0"/>
             <note ref="nljqj3m" x="486.0" y="3068.0"/>
             <dynamics ref="h9p4f2x_mpmToolbox-copy_b9786a49-9e09-42ec-b47d-5e7704b71964" x="466.0" y="3180.0"/>
-            <articulation ref="s117x3jx_meico_f53727d6-2080-4d03-98c2-cf53bb1d4c47_mpmToolbox-copy_6a6d234e-31e5-45e4-9b92-d15998f85bad" x="514.0" y="3040.0"/>
             <note ref="n1vjao3v" x="578.0" y="3056.0"/>
-            <articulation ref="s117x3jx_meico_4cac6476-57fd-432e-87eb-e380c42562eb_mpmToolbox-copy_5b373021-ffe9-4c12-92f3-58aa0d285a19" x="606.0" y="3028.0"/>
+            <articulation ref="s117x3jx_meico_4cac6476-57fd-432e-87eb-e380c42562eb_mpmToolbox-copy_5b373021-ffe9-4c12-92f3-58aa0d285a19" x="599.0" y="3023.0"/>
             <note ref="nm1wh2f" x="654.0" y="3041.0"/>
-            <articulation ref="s18ysje5_meico_9d72b31c-27ef-4544-bb72-b9c67fa98a54_mpmToolbox-copy_a0624cea-f196-4b8b-97a6-e225244d1c2c" x="682.0" y="3013.0"/>
+            <articulation ref="s18ysje5_meico_9d72b31c-27ef-4544-bb72-b9c67fa98a54_mpmToolbox-copy_a0624cea-f196-4b8b-97a6-e225244d1c2c" x="635.0" y="3016.0"/>
             <dynamics ref="mpmToolbox_719211e4-f15c-4d9f-a08e-05dc763b6aee" x="674.0" y="3174.0"/>
             <note ref="n1ei75d9" x="743.0" y="3106.0"/>
-            <articulation ref="s117x3jx_meico_cd19946d-0242-4eee-9535-c2709729dd75_mpmToolbox-copy_c893a446-8040-481b-b9e7-1797b8961397" x="771.0" y="3078.0"/>
+            <articulation ref="s117x3jx_meico_cd19946d-0242-4eee-9535-c2709729dd75_mpmToolbox-copy_c893a446-8040-481b-b9e7-1797b8961397" x="765.0" y="3070.0"/>
             <note ref="ni4fog5" x="827.0" y="3072.0"/>
-            <articulation ref="szush6t_meico_80b57f04-c4d5-4e87-bf7e-a50e6658f87c_mpmToolbox-copy_370a66da-71a1-4d29-906d-7d2c2af49b3a" x="855.0" y="3044.0"/>
+            <articulation ref="szush6t_meico_80b57f04-c4d5-4e87-bf7e-a50e6658f87c_mpmToolbox-copy_370a66da-71a1-4d29-906d-7d2c2af49b3a" x="797.0" y="3055.0"/>
             <note ref="nym2kjd" x="938.0" y="3072.0"/>
-            <articulation ref="s117x3jx_meico_f9a6899f-f5f9-4947-9982-57244702aaee_mpmToolbox-copy_ee74c613-d1a6-426e-b309-ef8a48c53a60" x="966.0" y="3044.0"/>
             <note ref="nig5cqs" x="1015.0" y="3126.0"/>
             <tempo ref="fv2edjq_mpmToolbox-copy_69f8f7d4-f77d-4fec-ab42-d53d85898942" x="1021.0" y="3025.0"/>
             <dynamics ref="h7n2fc2_mpmToolbox-copy_eacaee3c-36a2-418c-9c71-7bb698755119" x="1007.0" y="3211.0"/>
-            <articulation ref="s117x3jx_meico_fd891590-90a6-485b-a7ca-9604e6ca90a5_mpmToolbox-copy_bb205229-3b55-4a23-84f6-98689cd51e77" x="1043.0" y="3098.0"/>
+            <articulation ref="s117x3jx_meico_fd891590-90a6-485b-a7ca-9604e6ca90a5_mpmToolbox-copy_bb205229-3b55-4a23-84f6-98689cd51e77" x="1036.0" y="3161.0"/>
             <note ref="n1deulrv" x="1214.0" y="3136.0"/>
-            <articulation ref="s117x3jx_meico_82004dc2-46cf-4745-88a3-c4aea481b9b6_mpmToolbox-copy_35302f1d-0d7c-4791-8448-6c8b97e3f42f" x="1242.0" y="3108.0"/>
+            <articulation ref="s117x3jx_meico_82004dc2-46cf-4745-88a3-c4aea481b9b6_mpmToolbox-copy_35302f1d-0d7c-4791-8448-6c8b97e3f42f" x="1187.0" y="3183.0"/>
             <note ref="n52ails" x="1283.0" y="3148.0"/>
-            <articulation ref="sp28pvw_meico_e6fbf154-3785-4ad8-aa48-793a8e72ff97_mpmToolbox-copy_4cae4065-3d8a-4bd1-ae4c-4fb5a4fd3e5a" x="1311.0" y="3120.0"/>
+            <articulation ref="sp28pvw_meico_e6fbf154-3785-4ad8-aa48-793a8e72ff97_mpmToolbox-copy_4cae4065-3d8a-4bd1-ae4c-4fb5a4fd3e5a" x="1248.0" y="3175.0"/>
             <dynamics ref="mpmToolbox_6d07a074-7971-4923-aab4-0a5c7635a805" x="1305.0" y="3209.0"/>
             <note ref="n1vg7eli" x="1497.0" y="3151.0"/>
             <note ref="n1rwp5uk" x="1498.0" y="3098.0"/>
             <tempo ref="g1vtifph_mpmToolbox-copy_3509cc95-67c3-497b-b111-73f8139572f6" x="1418.0" y="3007.0"/>
             <dynamics ref="h3lapgo_mpmToolbox-copy_30d1512a-a144-457b-b146-15234de68126" x="1482.0" y="3235.0"/>
-            <articulation ref="s117x3jx_meico_eabb2083-26d6-470d-ad9a-b781c9a5da13_mpmToolbox-copy_c5e089cc-6c43-49c6-b39e-027b8e1551c4" x="1525.0" y="3123.0"/>
-            <articulation ref="s117x3jx_meico_fe469dfe-48e2-43df-953e-0cb6fd0d84bb_mpmToolbox-copy_2b93d90d-cb8f-4dff-8205-8240a0e0fbcc" x="1526.0" y="3070.0"/>
+            <articulation ref="s117x3jx_meico_fe469dfe-48e2-43df-953e-0cb6fd0d84bb_mpmToolbox-copy_2b93d90d-cb8f-4dff-8205-8240a0e0fbcc" x="1521.0" y="3172.0"/>
+            <articulation ref="s117x3jx_meico_eabb2083-26d6-470d-ad9a-b781c9a5da13_mpmToolbox-copy_c5e089cc-6c43-49c6-b39e-027b8e1551c4" x="1520.0" y="3183.0"/>
             <note ref="n1gpmzvr" x="1580.0" y="3163.0"/>
             <note ref="n2exxtv" x="1580.0" y="3109.0"/>
-            <articulation ref="s1f59fhi_meico_e23e747f-7858-494c-8637-6804c03e9091_mpmToolbox-copy_04ea6f19-f6e8-4d58-b4a6-aec0c811dd92" x="1608.0" y="3135.0"/>
-            <articulation ref="s1f59fhi_meico_7b7a9bc1-b05d-4ce3-a31a-550e0b53999b_mpmToolbox-copy_62e73649-e374-48f7-a272-ce3e673c2bc3" x="1608.0" y="3081.0"/>
+            <articulation ref="s1f59fhi_meico_e23e747f-7858-494c-8637-6804c03e9091_mpmToolbox-copy_04ea6f19-f6e8-4d58-b4a6-aec0c811dd92" x="1550.0" y="3183.0"/>
+            <articulation ref="s1f59fhi_meico_7b7a9bc1-b05d-4ce3-a31a-550e0b53999b_mpmToolbox-copy_62e73649-e374-48f7-a272-ce3e673c2bc3" x="1550.0" y="3172.0"/>
             <note ref="n1rno6h8" x="1629.0" y="3164.0"/>
             <note ref="n1vn0kio" x="1631.0" y="3111.0"/>
-            <articulation ref="s117x3jx_meico_1b4230a1-5f65-43a0-8fd9-9c365eeaa581_mpmToolbox-copy_eedeb086-9214-41b7-b6de-8f2094bc00e3" x="1601.0" y="3192.0"/>
-            <articulation ref="s117x3jx_meico_f0bbeff7-c69a-4a45-99e8-8c3057a63a1a_mpmToolbox-copy_03f24184-899b-4641-b96a-ce6a14e78e48" x="1659.0" y="3083.0"/>
+            <articulation ref="s117x3jx_meico_f0bbeff7-c69a-4a45-99e8-8c3057a63a1a_mpmToolbox-copy_03f24184-899b-4641-b96a-ce6a14e78e48" x="1632.0" y="3193.0"/>
+            <articulation ref="s117x3jx_meico_1b4230a1-5f65-43a0-8fd9-9c365eeaa581_mpmToolbox-copy_eedeb086-9214-41b7-b6de-8f2094bc00e3" x="1632.0" y="3204.0"/>
             <note ref="n1yk6ozo" x="1686.0" y="3178.0"/>
             <note ref="nn4w5ye" x="1685.0" y="3123.0"/>
-            <articulation ref="szyx4kr_meico_6943bf95-edd3-46b3-8996-43fe40e933c8_mpmToolbox-copy_a9e642a0-f28e-4248-8ac5-9e5a769e7bfb" x="1714.0" y="3150.0"/>
-            <articulation ref="szyx4kr_meico_be52a04f-a6da-41c9-a34e-270804a95f03_mpmToolbox-copy_a8a96d34-2731-41c9-8d34-67a1e8877a4b" x="1713.0" y="3095.0"/>
+            <articulation ref="szyx4kr_meico_be52a04f-a6da-41c9-a34e-270804a95f03_mpmToolbox-copy_a8a96d34-2731-41c9-8d34-67a1e8877a4b" x="1665.0" y="3205.0"/>
+            <articulation ref="szyx4kr_meico_6943bf95-edd3-46b3-8996-43fe40e933c8_mpmToolbox-copy_a9e642a0-f28e-4248-8ac5-9e5a769e7bfb" x="1665.0" y="3216.0"/>
             <note ref="n1l0ysn9" x="1736.0" y="3176.0"/>
             <note ref="n47aj1b" x="1735.0" y="3124.0"/>
-            <articulation ref="s117x3jx_meico_896fc91e-96e2-4cab-9b87-bb61d0d04b83_mpmToolbox-copy_eb5c0b3b-0d04-4fab-9026-903834cb0331" x="1708.0" y="3204.0"/>
-            <articulation ref="s117x3jx_meico_c0d97b27-4928-4a45-94b8-5e2fd59fead8_mpmToolbox-copy_ef1263e3-6590-4227-8512-a5e5d9b31ac3" x="1763.0" y="3096.0"/>
-            <dynamics ref="mpmToolbox_75172c13-31a2-4e8d-a45b-93e5bb4b9735" x="1750.0" y="3228.0"/>
+            <articulation ref="s117x3jx_meico_c0d97b27-4928-4a45-94b8-5e2fd59fead8_mpmToolbox-copy_ef1263e3-6590-4227-8512-a5e5d9b31ac3" x="1736.0" y="3207.0"/>
+            <articulation ref="s117x3jx_meico_896fc91e-96e2-4cab-9b87-bb61d0d04b83_mpmToolbox-copy_eb5c0b3b-0d04-4fab-9026-903834cb0331" x="1736.0" y="3217.0"/>
+            <dynamics ref="mpmToolbox_75172c13-31a2-4e8d-a45b-93e5bb4b9735" x="1745.0" y="3233.0"/>
             <note ref="nduchay" x="1778.0" y="3189.0"/>
             <note ref="n13kl4wv" x="1778.0" y="3136.0"/>
-            <articulation ref="s5wsj1e_meico_d1367e95-c3bc-4101-96b5-7943e8defc23_mpmToolbox-copy_6ca95c21-2026-479b-9f79-b316c3ff21d5" x="1806.0" y="3161.0"/>
-            <articulation ref="s5wsj1e_meico_c8b44d4b-c73a-427f-b1d7-db9f596d1d72_mpmToolbox-copy_877644d6-21d6-4522-8933-151b83e254a2" x="1806.0" y="3108.0"/>
+            <articulation ref="s5wsj1e_meico_c8b44d4b-c73a-427f-b1d7-db9f596d1d72_mpmToolbox-copy_877644d6-21d6-4522-8933-151b83e254a2" x="1784.0" y="3216.0"/>
+            <articulation ref="s5wsj1e_meico_d1367e95-c3bc-4101-96b5-7943e8defc23_mpmToolbox-copy_6ca95c21-2026-479b-9f79-b316c3ff21d5" x="1784.0" y="3226.0"/>
             <note ref="nq45zyx" x="1942.0" y="3184.0"/>
             <note ref="n15quq3w" x="1942.0" y="3120.0"/>
             <dynamics ref="drbwfp9_mpmToolbox-copy_c0346b2b-e9a6-46ee-b86d-032b51c254eb" x="1938.0" y="3222.0"/>
-            <articulation ref="s117x3jx_meico_1ffabe62-9f8c-434c-8bd9-cd6b9b4c6dca_mpmToolbox-copy_24bebd32-65fe-49ef-8d7c-e4b03a196862" x="1970.0" y="3156.0"/>
-            <articulation ref="s117x3jx_meico_1621ee35-685b-4d77-82a6-a42711c0661f_mpmToolbox-copy_9266923c-b0bf-458a-a496-7130743ec21d" x="1970.0" y="3092.0"/>
+            <articulation ref="s117x3jx_meico_1621ee35-685b-4d77-82a6-a42711c0661f_mpmToolbox-copy_9266923c-b0bf-458a-a496-7130743ec21d" x="1977.0" y="3093.0"/>
+            <articulation ref="s117x3jx_meico_1ffabe62-9f8c-434c-8bd9-cd6b9b4c6dca_mpmToolbox-copy_24bebd32-65fe-49ef-8d7c-e4b03a196862" x="1971.0" y="3211.0"/>
             <note ref="n13c208c" x="2026.0" y="3186.0"/>
             <note ref="nlyfw4d" x="2026.0" y="3133.0"/>
             <dynamics ref="h1vcf7lc_mpmToolbox-copy_e2ca99d2-fc8f-482e-bb13-57801f1b3513" x="2024.0" y="3240.0"/>
-            <articulation ref="s9nh5f6_meico_fef46d81-3560-40f1-8e2d-08bc27388674_mpmToolbox-copy_09340a76-8d4c-4647-8259-6435f21fa0e1" x="2054.0" y="3158.0"/>
-            <articulation ref="s9nh5f6_meico_c18d1487-e6c3-4606-82c5-87ce6fd4bdfb_mpmToolbox-copy_d5f7931a-0608-4066-9474-5180db34c111" x="2054.0" y="3105.0"/>
+            <articulation ref="s9nh5f6_meico_fef46d81-3560-40f1-8e2d-08bc27388674_mpmToolbox-copy_09340a76-8d4c-4647-8259-6435f21fa0e1" x="2002.0" y="3211.0"/>
+            <articulation ref="s9nh5f6_meico_c18d1487-e6c3-4606-82c5-87ce6fd4bdfb_mpmToolbox-copy_d5f7931a-0608-4066-9474-5180db34c111" x="2008.0" y="3093.0"/>
             <tempo ref="ppaic4y_mpmToolbox-copy_d177f81d-0ba6-4bc7-8a86-dab58a88fb5b" x="2185.0" y="3040.0"/>
             <dynamics ref="mpmToolbox_8c576338-7777-4681-ab8b-f9595a60a54c" x="2245.0" y="3245.0"/>
         </page>
@@ -2143,267 +2131,479 @@
             <note ref="n1tgby12" x="1566.0" y="1583.0"/>
             <note ref="n2a1azh" x="516.0" y="593.0"/>
             <dynamics ref="d1u5eis4_mpmToolbox-copy_43c724e8-55cb-4de8-9475-82ad4b06a1b4" x="508.0" y="638.0"/>
+            <articulation ref="a18xsrwr_mpmToolbox-copy_1c3ca3ff-cc79-44d5-b943-bef1ae4dd16d" x="544.0" y="565.0"/>
+            <articulation ref="s117x3jx_meico_69d48a59-791f-412f-8b27-af1e8a519a3a_mpmToolbox-copy_dc553bed-7eb7-4b57-b60f-772948f31168" x="544.0" y="621.0"/>
             <note ref="nexl6l9" x="916.0" y="573.0"/>
+            <articulation ref="s117x3jx_meico_ec4a73da-9668-499a-8f10-b8ed71fb14b3_mpmToolbox-copy_4fd6a438-5ea3-41bc-a703-77ee9c45e225" x="944.0" y="545.0"/>
             <note ref="nuykomm" x="966.0" y="584.0"/>
+            <articulation ref="s117x3jx_meico_224a8f7d-6e0f-4b92-8baa-96369232009a_mpmToolbox-copy_b6a495a3-f678-47a7-98b8-00014718440b" x="994.0" y="556.0"/>
             <note ref="nrczspv" x="1084.0" y="585.0"/>
+            <articulation ref="su3pdoo_meico_446f6318-6238-47df-b478-ee774683803f_mpmToolbox-copy_46f80df3-3007-4c6a-8fdd-c5d402f2ace6" x="1112.0" y="557.0"/>
             <note ref="nrgie4q" x="1176.0" y="509.0"/>
             <dynamics ref="h1cqwzu3_mpmToolbox-copy_a8341359-6835-4938-9ec8-332cd3e2a661" x="1162.0" y="625.0"/>
+            <articulation ref="s117x3jx_meico_be95cb51-e847-4998-b797-55e56b7e50ad_mpmToolbox-copy_9beb970b-c9fe-414e-b2c5-69114b2e0b42" x="1204.0" y="481.0"/>
             <note ref="n1lwhe1y" x="1241.0" y="520.0"/>
+            <articulation ref="s117x3jx_meico_a6762fce-6960-4325-90d8-315a93d2f191_mpmToolbox-copy_f52d38b9-0639-461e-b185-2dfb6a120cb7" x="1269.0" y="492.0"/>
             <note ref="n167j6pd" x="1308.0" y="532.0"/>
+            <articulation ref="sndwc7g_meico_2c1a72d2-7126-4ee2-b7f2-db1beece7e84_mpmToolbox-copy_089130e1-2481-4d12-9fe2-b7abd4ba1a95" x="1336.0" y="504.0"/>
             <dynamics ref="mpmToolbox_e2a1c2d4-5e2d-4cb1-8ff9-493cf1e30dd7" x="1337.0" y="626.0"/>
             <note ref="n1ml4kco" x="1422.0" y="522.0"/>
             <dynamics ref="domlccf_mpmToolbox-copy_c360ac9f-4107-4ab5-936c-959ea368ca43" x="1418.0" y="632.0"/>
+            <articulation ref="s117x3jx_meico_827c63ec-2130-4871-b7c9-fddfcbe93b30_mpmToolbox-copy_8b4a6177-f1c6-4362-9191-dda59b2b3861" x="1450.0" y="494.0"/>
             <dynamics ref="h1mgzwou_mpmToolbox-copy_9a16a6c5-7c94-41c3-9849-17df531201ab" x="1518.0" y="636.0"/>
             <note ref="nm26ukv" x="1568.0" y="532.0"/>
+            <articulation ref="s117x3jx_meico_697eee8d-1ee0-42cd-924a-7681a72e6966_mpmToolbox-copy_d4ad02d3-f51e-4e63-b45a-b3aab86389b8" x="1596.0" y="504.0"/>
             <note ref="nckd2n7" x="1626.0" y="542.0"/>
+            <articulation ref="s117x3jx_meico_bab7ca4b-dfe1-4fb4-9d44-4fa5edd4e5d5_mpmToolbox-copy_39e87f53-f2b9-49cb-8f4c-2af249811219" x="1654.0" y="514.0"/>
             <note ref="n6rol61" x="1679.0" y="554.0"/>
             <dynamics ref="mpmToolbox_20c211a4-b79e-44e0-b6e9-2751e45ca58d" x="1685.0" y="640.0"/>
+            <articulation ref="s1u9mxpc_meico_ca46ca4d-f9cb-4673-82f0-7c3b66e39391_mpmToolbox-copy_518b36b3-9b8a-45d8-b5de-59bc2d3778cc" x="1707.0" y="526.0"/>
             <note ref="n83jqh5" x="1794.0" y="553.0"/>
             <dynamics ref="vmfvfo9_mpmToolbox-copy_508dc21a-8379-4a42-9ac7-4a491d1fe7e7" x="1786.0" y="647.0"/>
+            <articulation ref="s117x3jx_meico_6f39dec1-e8dd-4808-9e47-5e02c9278a73_mpmToolbox-copy_2b33d70b-45ab-47b9-8172-a706ac55af9f" x="1822.0" y="525.0"/>
             <note ref="ns01xpc" x="1954.0" y="538.0"/>
+            <articulation ref="s117x3jx_meico_32c13578-59e5-478e-af82-dbf71fbed73d_mpmToolbox-copy_043c39bb-b668-4e19-87fb-7f84aacf091f" x="1982.0" y="510.0"/>
             <note ref="ngfcivp" x="2018.0" y="526.0"/>
+            <articulation ref="s117x3jx_meico_10e3901b-096c-45b2-85fc-df8b96f3d8a0_mpmToolbox-copy_43938a35-df34-462d-a869-51ceb7b76a4f" x="2046.0" y="498.0"/>
             <note ref="n1t8g4ed" x="2066.0" y="536.0"/>
+            <articulation ref="s1vgb6a2_meico_efb74173-079b-482a-b05b-f896cf7dee81_mpmToolbox-copy_1044dccd-5d60-4a34-811b-c039230bbbe2" x="2094.0" y="508.0"/>
             <note ref="n2d8ve8" x="2180.0" y="475.0"/>
+            <articulation ref="s117x3jx_meico_a553b7ea-cc29-413e-af79-3c16956c4dd7_mpmToolbox-copy_a1f437f3-5e49-4b46-b140-1e78c11d4678" x="2208.0" y="447.0"/>
             <note ref="n1h6k1d1" x="2256.0" y="497.0"/>
+            <articulation ref="s117x3jx_meico_8a5364e6-497a-4d56-8f78-ae6aa6ce795d_mpmToolbox-copy_51d55f74-6fa6-442b-b3bf-a3f75e812378" x="2284.0" y="469.0"/>
             <note ref="n8tzp4q" x="2329.0" y="517.0"/>
+            <articulation ref="s117x3jx_meico_bad80ab8-5435-4e3f-82e4-db7c302454e5_mpmToolbox-copy_77133306-13da-4f8d-8f9a-b45cbec27641" x="2357.0" y="489.0"/>
             <note ref="nfa2ewh" x="2405.0" y="524.0"/>
+            <articulation ref="st7k8ht_meico_caa641f7-3485-44dc-8356-03fba2791657_mpmToolbox-copy_be217a96-9ff7-41b2-bddc-ad301e5bec1a" x="2433.0" y="496.0"/>
             <note ref="nnz83gc" x="509.0" y="817.0"/>
             <dynamics ref="m6v5gk0_mpmToolbox-copy_57f88059-9197-43ea-89f2-200b914a8de4" x="494.0" y="895.0"/>
+            <articulation ref="s117x3jx_meico_09a5bfb1-6733-4b69-91ad-deea6e49dc89_mpmToolbox-copy_c6687191-04ff-42c9-8fb0-47fdcc6826fc" x="537.0" y="789.0"/>
             <note ref="ndflnx3" x="671.0" y="813.0"/>
+            <articulation ref="s117x3jx_meico_5a4dedeb-10c5-4e76-9e2e-f8f1bc5d112d_mpmToolbox-copy_85af5930-b064-4e6d-85fc-72d4605d445c" x="699.0" y="785.0"/>
             <note ref="n1m62bos" x="728.0" y="804.0"/>
+            <articulation ref="s117x3jx_meico_10feb859-0d78-4a86-803a-2475c3928f11_mpmToolbox-copy_94e8e595-2743-4e2a-887a-476a6acb3457" x="756.0" y="776.0"/>
             <note ref="n1lr7908" x="779.0" y="816.0"/>
+            <articulation ref="s1iifnp2_meico_76d0d534-e724-4ff8-ae72-9137d9b5e81e_mpmToolbox-copy_d9538d88-bbf3-4de6-9736-77332596b599" x="807.0" y="788.0"/>
             <note ref="n4c5i3o" x="898.0" y="767.0"/>
             <tempo ref="g1uhqe7_mpmToolbox-copy_18bdd322-c24e-4ee3-9d10-76a66721b1f1" x="883.0" y="726.0"/>
             <dynamics ref="h1xovqqy_mpmToolbox-copy_29334615-785d-4642-b35e-c10aede84879" x="888.0" y="901.0"/>
+            <articulation ref="s117x3jx_meico_898109ed-852d-4f28-8a3c-dbfb20e7960c_mpmToolbox-copy_f534c4a7-bb1f-42a2-923c-064ecdde077e" x="926.0" y="739.0"/>
             <note ref="nqc0g0o" x="969.0" y="789.0"/>
+            <articulation ref="s15i45gy_meico_ae73fb7a-8eea-4e27-a797-1fc31307a77d_mpmToolbox-copy_7a2ba034-cf5d-47c6-b400-a78d4eee363e" x="997.0" y="761.0"/>
             <note ref="n19hji5o" x="1037.0" y="811.0"/>
+            <articulation ref="s117x3jx_meico_ca8c3a7d-148d-4f27-b8b7-6c9aa92759f0_mpmToolbox-copy_fbaa0220-3075-45c1-8526-13af2210c99c" x="1065.0" y="783.0"/>
             <note ref="n1bu186j" x="1106.0" y="822.0"/>
+            <articulation ref="s1dibii4_meico_e8646eaa-a707-4230-bf59-6ecbafc66ee4_mpmToolbox-copy_4759c3d2-c7da-422f-99da-8fd157861c66" x="1134.0" y="794.0"/>
             <dynamics ref="mpmToolbox_b2cac1af-60a9-46cc-b7db-d8608c32a3f9" x="1128.0" y="913.0"/>
             <note ref="npm7htc" x="1291.0" y="835.0"/>
             <tempo ref="mpmToolbox_8c92ccd3-5865-455d-95a7-9cfb2ae65a32" x="1292.0" y="738.0"/>
             <dynamics ref="d17p0q7t_mpmToolbox-copy_4ed31970-29b7-44d8-bcd3-02c6fce1fa47" x="1266.0" y="922.0"/>
+            <articulation ref="s117x3jx_meico_4189e28a-14a3-4180-b65d-0a85ac0be26e_mpmToolbox-copy_30aa9af3-d7d5-42a0-a3d0-9a3fd6457184" x="1319.0" y="807.0"/>
             <note ref="nmt07z2" x="1362.0" y="782.0"/>
             <dynamics ref="hbphh0h_mpmToolbox-copy_db805b9f-e4a3-439f-b4b1-7ae1a4ee0ef7" x="1347.0" y="917.0"/>
+            <articulation ref="s117x3jx_meico_e89259e3-7188-4310-a91b-6675459a9f1d_mpmToolbox-copy_b4a1026d-d718-447b-8699-3e44a83502ad" x="1390.0" y="754.0"/>
             <note ref="n11lzry0" x="1469.0" y="836.0"/>
             <dynamics ref="mpmToolbox_553476fe-4666-474a-9dd4-34e9bf71db2c" x="1469.0" y="918.0"/>
+            <articulation ref="s1pga9ti_meico_5e3491a6-eed1-4406-97a7-da754bd70370_mpmToolbox-copy_bb4a2843-9e56-45a3-a1f5-937e45c96404" x="1497.0" y="808.0"/>
             <note ref="nz3zd0e" x="1580.0" y="815.0"/>
+            <articulation ref="s117x3jx_meico_535e2feb-2204-47f8-b0ca-25853ad6f8a4_mpmToolbox-copy_e589a3bd-6697-4593-835d-d88bcda44549" x="1608.0" y="787.0"/>
             <note ref="ncsf34q" x="1676.0" y="826.0"/>
+            <articulation ref="s1ez7gb8_meico_68e974fb-1b03-4d2c-b33c-80bb4319d678_mpmToolbox-copy_be326eb3-56be-48ec-b78d-55b91e727b7e" x="1704.0" y="798.0"/>
             <note ref="ndisnco" x="1997.0" y="757.0"/>
             <dynamics ref="mpmToolbox_51ffac4f-e571-4087-aa11-f2e7b38a53f3" x="1979.0" y="893.0"/>
+            <articulation ref="aidwg9c_mpmToolbox-copy_54367128-ba20-47db-b607-23bfa5a3112e" x="2025.0" y="729.0"/>
+            <articulation ref="s117x3jx_meico_9ec6af3f-9662-4376-a700-f450a0d77650_mpmToolbox-copy_81c2063c-81fb-4f9b-827c-670b2e02ef48" x="2025.0" y="785.0"/>
             <dynamics ref="ruxhby1_mpmToolbox-copy_e4500f3c-ad4c-49f6-b3c6-5ff9c9a9a037" x="2025.0" y="904.0"/>
             <note ref="nxi09gf" x="2097.0" y="811.0"/>
+            <articulation ref="s6ltcfj_meico_64864282-2ddc-42a3-a501-039205bedeca_mpmToolbox-copy_4f516d4e-b4e9-466a-b33f-15736f5d3662" x="2125.0" y="783.0"/>
             <note ref="n1w0hggc" x="2208.0" y="787.0"/>
+            <articulation ref="s117x3jx_meico_2264049a-b47b-4776-894f-1ffa6789519e_mpmToolbox-copy_1d92fecc-8eb3-4544-8fd0-b3238d831e71" x="2236.0" y="759.0"/>
             <note ref="nzzms84" x="2309.0" y="794.0"/>
+            <articulation ref="s117x3jx_meico_6440f1b7-5bd3-47e4-b27b-1e1be656fa4f_mpmToolbox-copy_b5cfa41d-b4ef-407b-9de7-cbbeb529fafc" x="2337.0" y="766.0"/>
             <note ref="nlwycei" x="2403.0" y="802.0"/>
             <dynamics ref="mpmToolbox_85484a9f-ed8c-474e-a08c-082f34d2abc5" x="2316.0" y="905.0"/>
+            <articulation ref="stcqyw6_meico_d76a31f1-229b-4be2-ba01-2ce8e8a5972a_mpmToolbox-copy_19137c11-b6be-4ecb-9759-3f937020a1c6" x="2431.0" y="774.0"/>
             <note ref="n1ewvhlp" x="524.0" y="1081.0"/>
+            <articulation ref="s117x3jx_meico_a5f5ffaa-7b4f-481d-b649-f61f6b9aeb0b_mpmToolbox-copy_9580d5e8-9eb2-445b-b504-6a2ea6a71945" x="552.0" y="1053.0"/>
             <note ref="n1fvldxo" x="628.0" y="1094.0"/>
+            <articulation ref="s117x3jx_meico_79273671-7fec-4292-be6b-85368bf36839_mpmToolbox-copy_fce0ba76-62d1-411c-a898-5241b0b7e3bc" x="656.0" y="1066.0"/>
             <note ref="n10z0oad" x="684.0" y="1108.0"/>
+            <articulation ref="s117x3jx_meico_54f82fad-5490-4b5b-97e1-35f2be97a12b_mpmToolbox-copy_81910d63-9067-44fa-850a-b0a78afbe999" x="712.0" y="1080.0"/>
             <note ref="nv664ed" x="735.0" y="1120.0"/>
+            <articulation ref="s7srs35_meico_977b0d9a-236a-4647-8773-85dc0e2dc805_mpmToolbox-copy_50f8af81-b1ad-4ae5-8384-695916b8e8ae" x="763.0" y="1092.0"/>
             <note ref="n175wfwc" x="842.0" y="1101.0"/>
+            <articulation ref="s117x3jx_meico_b2300f82-2cec-43df-86b5-a568a45f42f0_mpmToolbox-copy_caa4fd9e-e7bf-47af-a95e-36ce43de4ac2" x="870.0" y="1129.0"/>
             <note ref="nkaq2pf" x="890.0" y="1061.0"/>
+            <articulation ref="s117x3jx_meico_06596d45-161b-4d1b-bf8f-11b7e1a78777_mpmToolbox-copy_ca7ce011-4aa7-4fd4-8b04-46d3f05021f1" x="918.0" y="1033.0"/>
             <note ref="n1b8hl8e" x="937.0" y="1082.0"/>
+            <articulation ref="s117x3jx_meico_d0be2dfe-8edd-4a6b-9e93-32c038a0fef1_mpmToolbox-copy_d5f3c53e-0a68-4a83-8e71-a04df4ecb6ba" x="965.0" y="1054.0"/>
             <note ref="n1692w2e" x="985.0" y="1115.0"/>
+            <articulation ref="s117x3jx_meico_ad3e3759-0ab3-4a07-9d0b-f135c38011cd_mpmToolbox-copy_29f765e9-ae45-42e9-8770-1e346ad572ca" x="1013.0" y="1143.0"/>
             <note ref="n1lke1m6" x="1033.0" y="1094.0"/>
+            <articulation ref="s117x3jx_meico_bcd3689a-55d4-40e1-89c8-8a0804fc165f_mpmToolbox-copy_e52b2791-a61d-4385-b466-f0955256d7c0" x="1061.0" y="1066.0"/>
             <note ref="nlomrby" x="1074.0" y="1106.0"/>
+            <articulation ref="s117x3jx_meico_8e039b40-a395-46d8-a5a6-7431b87c968b_mpmToolbox-copy_f4c103a9-1212-4bd9-b171-bc9e6129c6e5" x="1102.0" y="1078.0"/>
             <note ref="n1bffg40" x="1118.0" y="1129.0"/>
+            <articulation ref="s117x3jx_meico_a54d2a37-b65a-40b0-80d8-81387d30c7b6_mpmToolbox-copy_17afd168-44de-4198-ba88-875d9385f819" x="1146.0" y="1101.0"/>
             <note ref="n1rbqfdk" x="1176.0" y="1159.0"/>
+            <articulation ref="soi6r8g_meico_2d3d6692-3206-4d96-bfdf-babbd7a44386_mpmToolbox-copy_7d76c2b8-714c-4786-905e-385a9c3bdf9b" x="1204.0" y="1131.0"/>
             <note ref="nm7n62y" x="1297.0" y="1140.0"/>
+            <articulation ref="s117x3jx_meico_d2f85ebe-f95c-48da-a5e3-8b5ca6c0d072_mpmToolbox-copy_2d16ce37-4379-410b-8ff2-450485186223" x="1325.0" y="1112.0"/>
             <note ref="n1hv3560" x="1407.0" y="1152.0"/>
+            <articulation ref="s1hpmctn_meico_2bc5ef4d-ea40-4d55-9ed8-74bcf450574b_mpmToolbox-copy_b88b5bf0-f286-4ff5-9e71-f5027db74b9e" x="1435.0" y="1124.0"/>
             <note ref="n1t3ofe3" x="1546.0" y="1153.0"/>
+            <articulation ref="s117x3jx_meico_14b475d1-1534-4f9c-8914-2fd186af9c80_mpmToolbox-copy_379477f2-f287-4b71-add4-47064d27cad7" x="1574.0" y="1125.0"/>
             <note ref="n4xgcry" x="1640.0" y="1166.0"/>
+            <articulation ref="s1ux5xi_meico_bf515f89-4596-42d4-83be-7031db1378d4_mpmToolbox-copy_344ebd71-d6c5-496a-910f-fcf8f3d5ceea" x="1668.0" y="1138.0"/>
             <note ref="nxubgmn" x="1800.0" y="1135.0"/>
+            <articulation ref="s117x3jx_meico_e09afd7b-0349-4b1e-8eba-c20eb5d70a2c_mpmToolbox-copy_a7824e33-c53f-40bf-ba74-5a3a064e91b4" x="1828.0" y="1107.0"/>
             <note ref="n8ud29a" x="2050.0" y="1081.0"/>
+            <articulation ref="s117x3jx_meico_e8129cb3-2512-4e37-945b-65c25fda9570_mpmToolbox-copy_7d5d4608-493b-4f5b-99d5-45c242cd51dd" x="2078.0" y="1053.0"/>
             <note ref="n1j533px" x="2127.0" y="1102.0"/>
+            <articulation ref="stozbdo_meico_3298a5eb-ce65-405e-92fb-e2ef19f2b0c6_mpmToolbox-copy_be280b84-be9c-475f-a33d-051334c9beda" x="2155.0" y="1074.0"/>
             <note ref="n1y2twlj" x="2256.0" y="1110.0"/>
             <tempo ref="ysthykf_mpmToolbox-copy_a4ae3539-4a3b-49ab-a293-e783b3c2dfae" x="2244.0" y="1023.0"/>
+            <articulation ref="s117x3jx_meico_c450679e-af00-4fc5-862b-7bb3ceb034b1_mpmToolbox-copy_d83d1064-4a58-411a-8b66-f15b8476111d" x="2284.0" y="1082.0"/>
             <note ref="nt083us" x="2358.0" y="1120.0"/>
             <dynamics ref="hkd670s_mpmToolbox-copy_51018af5-2ffe-42ca-b27f-3c342fa3f020" x="2345.0" y="1185.0"/>
+            <articulation ref="s117x3jx_meico_060545f0-0707-4efa-8d88-344bbe310f50_mpmToolbox-copy_b39a1aa6-a42b-4fd5-b20a-c362c373e9f8" x="2386.0" y="1092.0"/>
             <dynamics ref="mpmToolbox_5f32a360-5eaa-4f8d-b241-393e848da4b7" x="547.0" y="1446.0"/>
             <note ref="n64nevp" x="631.0" y="1353.0"/>
+            <articulation ref="s117x3jx_meico_463112ef-4091-42ae-a9db-464a1eea180b_mpmToolbox-copy_ede6bd9e-7d10-4668-b139-d47a330ec15c" x="659.0" y="1325.0"/>
             <note ref="nmwjqwp" x="682.0" y="1364.0"/>
+            <articulation ref="s1j9ag66_meico_b7b67d65-5cda-4bab-a1b7-3305e5646c60_mpmToolbox-copy_aa0a1941-cfb1-4a8c-b776-3c19ca748668" x="710.0" y="1336.0"/>
             <note ref="n1rl4kkf" x="805.0" y="1378.0"/>
             <tempo ref="h1d3g5u1_mpmToolbox-copy_13319a49-c2cc-411d-a8c6-98ed83f4dc86" x="749.0" y="1265.0"/>
+            <articulation ref="s117x3jx_meico_7bf2c8f3-0e04-4a59-a327-52dda09d460c_mpmToolbox-copy_172fd0d8-8a06-4f45-a0ad-04aa1ad44539" x="833.0" y="1350.0"/>
             <note ref="no8e9tu" x="1236.0" y="1458.0"/>
             <dynamics ref="d13wg09x_mpmToolbox-copy_fbd1b9a2-7d39-45fd-a19c-ad322edd997b" x="1191.0" y="1479.0"/>
             <dynamics ref="oocaaft_mpmToolbox-copy_9eb2c19e-3f34-4e28-a5fa-be49508b014f" x="1251.0" y="1476.0"/>
+            <articulation ref="arq6wb6_mpmToolbox-copy_b86f5439-521b-4651-9d75-da3da098384d" x="1264.0" y="1430.0"/>
+            <articulation ref="s117x3jx_meico_c2aea357-9146-49be-bf7c-a5dd18523dad_mpmToolbox-copy_0caad961-891d-4605-b701-fff79a18f4ce" x="1208.0" y="1430.0"/>
             <note ref="n194z7fc" x="1366.0" y="1377.0"/>
+            <articulation ref="s117x3jx_meico_b99366b5-bf53-4368-82cb-8457aa183657_mpmToolbox-copy_974e2492-a774-441d-9353-e61f993bef43" x="1394.0" y="1349.0"/>
             <note ref="n1swuxpj" x="1522.0" y="1391.0"/>
             <dynamics ref="mpmToolbox_23812ea4-2d0c-4f06-997d-bdcd22e3bd2e" x="1371.0" y="1463.0"/>
+            <articulation ref="sq8fmwl_meico_de7e9bfd-4d90-4486-ae17-dea8f2abfc69_mpmToolbox-copy_e7bfebe6-b7ae-416a-8044-aac8be167f50" x="1550.0" y="1363.0"/>
             <note ref="n23t77h" x="2001.0" y="1467.0"/>
             <dynamics ref="di2pz89_mpmToolbox-copy_44e5a3ea-643a-4ca8-8127-c5b81c1522a0" x="1961.0" y="1486.0"/>
             <dynamics ref="h1yfin23_mpmToolbox-copy_25e02e77-0bba-49f7-8abe-4e1941ccbc42" x="2027.0" y="1480.0"/>
+            <articulation ref="a1xq9clu_mpmToolbox-copy_bacae71e-a889-4d23-adad-6ff95bc2213c" x="2029.0" y="1439.0"/>
+            <articulation ref="s117x3jx_meico_d262e547-5483-4178-b569-12b813613be8_mpmToolbox-copy_bbeee4fc-e67a-4b26-86c5-1ee6ff638a2d" x="1973.0" y="1439.0"/>
             <note ref="naxafu5" x="2106.0" y="1385.0"/>
+            <articulation ref="s117x3jx_meico_92def306-376d-4424-bcb0-13aabcc843f7_mpmToolbox-copy_7a11c57d-f0c9-403b-9ab1-3e87a6e2a409" x="2134.0" y="1357.0"/>
             <dynamics ref="lu51rhe_mpmToolbox-copy_7dfebae0-d7b0-4f6b-8cdc-0f56aab9f2c1" x="2133.0" y="1466.0"/>
             <note ref="n6jnu03" x="2193.0" y="1396.0"/>
+            <articulation ref="s1hvn4yg_meico_47ce840a-6d71-4fb5-b677-13c31ea6c800_mpmToolbox-copy_83643a0c-1b36-43e7-a775-798a2995ed2d" x="2221.0" y="1368.0"/>
             <dynamics ref="mpmToolbox_83fa72b4-04d2-454f-bee0-ae963723a6b7" x="2254.0" y="1470.0"/>
             <note ref="nx2rum7" x="682.0" y="1664.0"/>
+            <articulation ref="s117x3jx_meico_9ff99d7f-914a-419c-b033-5468b767685e_mpmToolbox-copy_d5e45ff3-c3f8-49d0-8d69-b00063df82b2" x="710.0" y="1636.0"/>
             <dynamics ref="oemwayg_mpmToolbox-copy_9eaea56b-1a67-40c6-9ece-07c58317e07e" x="707.0" y="1716.0"/>
             <note ref="n1q3wcoc" x="814.0" y="1580.0"/>
+            <articulation ref="s117x3jx_meico_ffa982b9-3e6d-4ba7-b647-756ee3575142_mpmToolbox-copy_f37068cb-f709-4891-b3cd-4e3b540ff316" x="842.0" y="1552.0"/>
             <dynamics ref="mpmToolbox_f46a46d7-5283-4ad2-a21d-054019512c37" x="836.0" y="1720.0"/>
             <note ref="n1xqejut" x="904.0" y="1597.0"/>
+            <articulation ref="s105tfot_meico_18d7a3a8-5a21-481f-bb7f-e9f6c0e0c689_mpmToolbox-copy_2b07471b-e09e-47d0-86ea-9b8223a71e2b" x="932.0" y="1569.0"/>
             <note ref="no83l7p" x="974.0" y="1617.0"/>
+            <articulation ref="s117x3jx_meico_b71817c7-bb05-45f4-9056-73b039cacd21_mpmToolbox-copy_a046053f-8216-4cf4-b471-70718499ed2f" x="1002.0" y="1589.0"/>
             <note ref="n1dlpkl6" x="1098.0" y="1609.0"/>
+            <articulation ref="s117x3jx_meico_c9d7104c-377c-45ad-a853-aa13c97ab6bc_mpmToolbox-copy_d5d74c7f-0f6f-48ad-94bf-f1d977895b45" x="1126.0" y="1581.0"/>
             <note ref="nkw49az" x="1176.0" y="1621.0"/>
+            <articulation ref="s117x3jx_meico_2537d2de-b8d4-458e-8b84-c09dfe28e01f_mpmToolbox-copy_d69c269a-7fac-48a0-bb34-959ff7787935" x="1204.0" y="1593.0"/>
             <note ref="n9o01j2" x="1239.0" y="1642.0"/>
+            <articulation ref="sawcgo9_meico_760dcf80-4682-478e-8a67-2698b69f8bd8_mpmToolbox-copy_50f0ae71-0273-48c5-ab67-ed0b0b899c25" x="1267.0" y="1614.0"/>
             <note ref="n1uaii2x" x="1348.0" y="1653.0"/>
             <dynamics ref="h14q66qt_mpmToolbox-copy_a2faafb1-98dc-490f-aae4-db68b5d54d39" x="1354.0" y="1734.0"/>
+            <articulation ref="s117x3jx_meico_24a55530-0666-4a38-b4ae-d0490d6e9724_mpmToolbox-copy_7f62fd6b-a8e7-49e0-bfd1-723405af08e5" x="1376.0" y="1625.0"/>
             <note ref="n37k3zw" x="1486.0" y="1646.0"/>
             <dynamics ref="mpmToolbox_94885871-c183-47fa-92cb-c6e8dee2c2fc" x="1473.0" y="1738.0"/>
+            <articulation ref="s117x3jx_meico_7a9d449d-d25b-46e7-902c-b27b39bb05c7_mpmToolbox-copy_f96c5020-ae63-4180-8177-ce690cbea20f" x="1514.0" y="1674.0"/>
             <note ref="n1nkrmsg" x="1534.0" y="1626.0"/>
             <dynamics ref="hpdtlmt_mpmToolbox-copy_3866490b-fed2-475f-b83a-12c748f20467" x="1522.0" y="1742.0"/>
+            <articulation ref="s117x3jx_meico_3f814f06-eedf-4b9b-a3e5-97833b4a80b4_mpmToolbox-copy_91361c4f-df6d-46bf-ae02-7120e2d3d3d8" x="1506.0" y="1598.0"/>
             <note ref="n1hgyjeh" x="1576.0" y="1648.0"/>
+            <articulation ref="s117x3jx_meico_37393e88-629e-421e-8720-e004ce9b79d6_mpmToolbox-copy_f38c278e-9b2c-4fa8-89cc-0df53d1f1455" x="1604.0" y="1620.0"/>
             <note ref="n16igx7c" x="1670.0" y="1658.0"/>
             <dynamics ref="mpmToolbox_11492f99-3985-4462-b514-1fb822416b57" x="1609.0" y="1745.0"/>
+            <articulation ref="s10kiddp_meico_c9888f1c-bcb6-444c-b4e9-4ef4ca5f0c4d_mpmToolbox-copy_c6b37b07-b1af-4269-a3d4-00b709fbdefb" x="1698.0" y="1630.0"/>
             <note ref="n139bdpo" x="1730.0" y="1671.0"/>
             <tempo ref="rwxp296_mpmToolbox-copy_a524b891-1086-43d5-822b-32b1cb4a10d6" x="1721.0" y="1591.0"/>
+            <articulation ref="s117x3jx_meico_f92c76de-c2a6-466f-8e4b-64e77d2af8a2_mpmToolbox-copy_bbcabb39-7ac4-4fdd-adf2-351c960da58f" x="1758.0" y="1699.0"/>
             <note ref="nwzt7ss" x="1774.0" y="1661.0"/>
+            <articulation ref="s117x3jx_meico_4808f07e-55c5-4700-ae1a-a4ab2a9ed648_mpmToolbox-copy_315f38c1-19a0-488f-a93a-0eebaaba7f19" x="1802.0" y="1689.0"/>
             <note ref="nybyi6l" x="1819.0" y="1652.0"/>
+            <articulation ref="s117x3jx_meico_2b1ba506-2289-469b-86fe-afd0eafb1130_mpmToolbox-copy_99474c61-3ff5-4ec8-89ca-f8eb10ecdb8d" x="1847.0" y="1680.0"/>
             <note ref="njf1jm1" x="1867.0" y="1641.0"/>
             <dynamics ref="u9b14qu_mpmToolbox-copy_ea35abf3-346a-45f2-bdec-299aaaf7a6e0" x="1866.0" y="1741.0"/>
+            <articulation ref="s1slj98j_meico_8778b49a-cf98-403f-9317-7b7d0c928ee5_mpmToolbox-copy_ac3f01db-de0c-40c3-9701-573e5dc8b99d" x="1895.0" y="1613.0"/>
             <note ref="nzsff2l" x="1935.0" y="1622.0"/>
+            <articulation ref="s117x3jx_meico_740a3139-c0a6-44e6-ba2a-e4936ed436ad_mpmToolbox-copy_9676fa01-ff46-495e-b0a6-21aded8b2b65" x="1963.0" y="1650.0"/>
             <note ref="n1vndfe8" x="1976.0" y="1614.0"/>
+            <articulation ref="s117x3jx_meico_c34707f8-cdb8-4750-8032-10bf30f928f1_mpmToolbox-copy_0d209b70-a352-4090-993b-e4a1bc043be6" x="2004.0" y="1586.0"/>
             <note ref="n4l1ckv" x="2042.0" y="1604.0"/>
             <dynamics ref="mpmToolbox_3d81a7b7-fbd5-4d3c-853f-1b8d2e9f7d26" x="2012.0" y="1744.0"/>
+            <articulation ref="szmmqkv_meico_7623015f-afbf-4c7e-b25a-f501873674db_mpmToolbox-copy_6966b5f6-a246-4644-b136-7075ef16ef96" x="2070.0" y="1576.0"/>
             <note ref="ntu9n1k" x="2137.0" y="1594.0"/>
             <tempo ref="u1mylos7_mpmToolbox-copy_af73a282-5f16-497b-b3e7-515a43a7e582" x="2122.0" y="1535.0"/>
             <dynamics ref="dn2h2xe_mpmToolbox-copy_85d933d2-b72f-4080-8378-6ccd86e5e485" x="2111.0" y="1748.0"/>
+            <articulation ref="s117x3jx_meico_a382f23f-8bb7-4611-ae32-3c98ed6eb453_mpmToolbox-copy_37c74d2e-48e4-48ed-a9ad-34626b49f087" x="2165.0" y="1566.0"/>
             <note ref="n30hvk0" x="2213.0" y="1614.0"/>
+            <articulation ref="s117x3jx_meico_67838615-7790-4f53-8ed8-cbb25175f36f_mpmToolbox-copy_cffc802a-6b7a-4cc7-8d74-159fac5210cd" x="2241.0" y="1586.0"/>
             <note ref="n3yk5ba" x="2279.0" y="1638.0"/>
+            <articulation ref="s117x3jx_meico_03f91de7-0303-4356-875e-622ff18c0f2a_mpmToolbox-copy_0ab1c5ae-87fd-4f95-aedd-b5281c899160" x="2307.0" y="1610.0"/>
             <note ref="n1g9ktca" x="2354.0" y="1588.0"/>
+            <articulation ref="s1ssosic_meico_7be667b5-1b2e-4d14-9327-6b602e0bcfda_mpmToolbox-copy_236f3e58-34e3-4cda-abf2-b4f5b39325c8" x="2382.0" y="1560.0"/>
             <note ref="njbofl0" x="527.0" y="1833.0"/>
+            <articulation ref="s117x3jx_meico_513d2f46-c514-43c0-a2ae-b12929b7bb28_mpmToolbox-copy_4470ae4c-cf9d-4688-99ad-765eb8f393cc" x="555.0" y="1805.0"/>
             <note ref="nvd2p1l" x="603.0" y="1852.0"/>
+            <articulation ref="s117x3jx_meico_81d097e0-6193-434c-bf6d-4635c47c672a_mpmToolbox-copy_2a2c1eb9-a42c-4de6-9041-d2884261b216" x="631.0" y="1824.0"/>
             <note ref="n1hzul6g" x="673.0" y="1876.0"/>
+            <articulation ref="s117x3jx_meico_c91e97e9-9ed1-48dd-aa6a-9242a7f17722_mpmToolbox-copy_3b73e439-64dc-481a-8882-979af55ed79b" x="701.0" y="1848.0"/>
             <note ref="nrtz65m" x="753.0" y="1888.0"/>
+            <articulation ref="s1iy29ec_meico_bae35d44-a318-46a7-9f15-1ebda4e39f18_mpmToolbox-copy_cd2fa7e4-8d55-4d3b-919c-d032d35c935e" x="781.0" y="1860.0"/>
             <note ref="nwgpo6d" x="886.0" y="1900.0"/>
+            <articulation ref="s117x3jx_meico_330f5532-2bae-4d34-a678-85edc08c7233_mpmToolbox-copy_e7e00135-a656-44fe-a4cf-16b4a560521c" x="914.0" y="1872.0"/>
             <note ref="n1hkpgej" x="964.0" y="1880.0"/>
+            <articulation ref="s117x3jx_meico_bdb9e13f-4261-40eb-b681-a297565fa17f_mpmToolbox-copy_078a435e-e18f-44e5-8801-435c448c27d0" x="992.0" y="1852.0"/>
             <note ref="nir3233" x="1041.0" y="1852.0"/>
+            <articulation ref="s117x3jx_meico_662caa29-a009-4bd1-bee7-6824adc3d991_mpmToolbox-copy_dffd5b9c-d712-48c1-b860-ae637c31aed0" x="1069.0" y="1824.0"/>
             <note ref="n15zz2gi" x="1115.0" y="1904.0"/>
+            <articulation ref="swylnvb_meico_48bc1e91-d31c-4468-930c-66f222c4b058_mpmToolbox-copy_139b11c4-02e6-4333-aaa0-ac9d74c24d89" x="1143.0" y="1876.0"/>
             <note ref="nykv07b" x="1241.0" y="1915.0"/>
+            <articulation ref="s117x3jx_meico_2da47a77-c8ec-4545-995f-df8fec88cf2b_mpmToolbox-copy_1155d05f-72e9-4cb4-b7aa-9a2be9b837a7" x="1269.0" y="1887.0"/>
             <note ref="nofn1df" x="1366.0" y="1907.0"/>
+            <articulation ref="s117x3jx_meico_138f0b85-4dbe-4cff-a69c-a7e1a52c55ac_mpmToolbox-copy_0d2fc17e-b57c-43a2-b6b5-29bb47603dbb" x="1394.0" y="1879.0"/>
             <dynamics ref="k1trkngr_mpmToolbox-copy_d3a5c847-b6c5-4726-bc51-10b715784cc9" x="1395.0" y="1988.0"/>
             <note ref="n438haz" x="1491.0" y="1900.0"/>
+            <articulation ref="s117x3jx_meico_d00e43c9-e7dc-4348-a4b8-f93c3ba6283c_mpmToolbox-copy_8c41afb2-f533-42a5-b3f1-6ac52d9dc0d2" x="1519.0" y="1872.0"/>
             <note ref="nsuj5pr" x="1567.0" y="1880.0"/>
+            <articulation ref="s117x3jx_meico_7d548faa-8005-4218-ae36-5c874e59cac7_mpmToolbox-copy_f8ef70f9-97e0-40b8-b342-e3d6d60bcb7c" x="1595.0" y="1852.0"/>
             <dynamics ref="mpmToolbox_c2ed6742-99a1-4dc0-be68-2472e4c1726e" x="1584.0" y="1994.0"/>
             <note ref="nt2ml4v" x="1635.0" y="1860.0"/>
+            <articulation ref="s117x3jx_meico_8cb6abff-2af8-4157-9be0-3eb454cba7fd_mpmToolbox-copy_6973d582-ea6e-468f-a7a4-38be81e95415" x="1663.0" y="1832.0"/>
             <note ref="n1pi66ze" x="1701.0" y="1903.0"/>
+            <articulation ref="smtmro5_meico_d789f2f7-da8a-4356-ab2c-366bb57549ea_mpmToolbox-copy_3aba0808-fad8-4cff-9b59-0c7f426ac459" x="1729.0" y="1875.0"/>
             <note ref="nh0oh6c" x="1828.0" y="1926.0"/>
+            <articulation ref="s117x3jx_meico_98d1f08e-0582-42b0-aa69-92d50092a337_mpmToolbox-copy_a0239c94-637e-4434-8743-c9fa70d31497" x="1856.0" y="1898.0"/>
             <note ref="n19ly5q9" x="1924.0" y="1918.0"/>
+            <articulation ref="s1ff2uie_meico_29990579-dc18-4f90-a72f-55d9358facba_mpmToolbox-copy_b1fd05b3-1d5b-4abd-ab57-3922929c3c73" x="1952.0" y="1890.0"/>
             <note ref="n1yem70x" x="2078.0" y="1942.0"/>
+            <articulation ref="s117x3jx_meico_729d957b-e4f1-4df7-b8c3-f7701e377112_mpmToolbox-copy_d6bbbb69-2de6-43a9-8814-3248d94d4c54" x="2106.0" y="1914.0"/>
             <note ref="n1vk4gc" x="2151.0" y="1933.0"/>
+            <articulation ref="s117x3jx_meico_02830b25-f46b-460f-869b-6f1c6583600a_mpmToolbox-copy_f4087911-a860-421f-8fc5-4b47f18ed1ef" x="2179.0" y="1905.0"/>
             <note ref="nza8xgj" x="2225.0" y="1894.0"/>
+            <articulation ref="s117x3jx_meico_d5277c15-26cb-460e-8add-9f99a9c16d4a_mpmToolbox-copy_c55ee3e6-155a-4e1b-afc8-c64b34dde112" x="2253.0" y="1866.0"/>
             <note ref="n1w9b1e3" x="2304.0" y="1916.0"/>
+            <articulation ref="s117x3jx_meico_997be16c-1245-494f-83af-0da2a58488a8_mpmToolbox-copy_118301f1-b64e-4061-970e-31d0034d4fdc" x="2332.0" y="1888.0"/>
             <note ref="n146iyra" x="2349.0" y="1938.0"/>
+            <articulation ref="s10aure3_meico_b517642c-0882-407e-a544-2a270a7a206e_mpmToolbox-copy_efe31eff-4cfc-470b-b823-dddf65c3fb15" x="2377.0" y="1910.0"/>
             <note ref="nlda9ez" x="522.0" y="2189.0"/>
+            <articulation ref="s117x3jx_meico_c94dd765-549d-4ece-abeb-0ec23398e717_mpmToolbox-copy_aca1aa8c-09b1-4e9c-a63b-b668dbab14cc" x="550.0" y="2161.0"/>
             <note ref="nqi7spj" x="606.0" y="2179.0"/>
+            <articulation ref="s117x3jx_meico_d6a42adb-fbcf-4c7f-9b2e-d15b17e3d18a_mpmToolbox-copy_d9d27536-c982-48ba-a118-3e79c1d538b9" x="634.0" y="2207.0"/>
             <note ref="nq69u0y" x="651.0" y="2169.0"/>
+            <articulation ref="s117x3jx_meico_4e021892-0fd2-41f0-8dbc-fe006e94fca7_mpmToolbox-copy_93824a26-b1fd-434a-8e9c-da5f76e2dacb" x="679.0" y="2141.0"/>
             <note ref="nlyt0ex" x="698.0" y="2181.0"/>
+            <articulation ref="s117x3jx_meico_c4be867f-3fdf-4442-9ea2-1bab47dc04cc_mpmToolbox-copy_1f11771d-12a9-4d1a-b3a9-81dff5c88286" x="726.0" y="2153.0"/>
             <note ref="n19krvvq" x="767.0" y="2203.0"/>
+            <articulation ref="s1h6yjx9_meico_33791cce-b4c3-47f3-8bfe-074b88658d41_mpmToolbox-copy_724aaa12-38ac-4805-a80b-5327ffc2ce11" x="795.0" y="2175.0"/>
             <note ref="n1i0hrhn" x="894.0" y="2193.0"/>
             <tempo ref="iuj43is_mpmToolbox-copy_d6de88e8-7766-4ec5-aae1-c14137f621e4" x="893.0" y="2108.0"/>
+            <articulation ref="s117x3jx_meico_76c0a4fe-2b35-4d84-904a-fd0bb0900e47_mpmToolbox-copy_02923c7c-263c-4d9d-8934-c16889091847" x="922.0" y="2165.0"/>
             <note ref="n11bcewj" x="974.0" y="2184.0"/>
+            <articulation ref="s117x3jx_meico_2a49bbed-b086-401c-a3b2-f405a035cf46_mpmToolbox-copy_59175a08-3e64-46d6-ba03-8c818b07ae71" x="1002.0" y="2212.0"/>
             <note ref="nm1stph" x="1018.0" y="2174.0"/>
+            <articulation ref="s117x3jx_meico_277432a4-3bf8-44e6-8c70-fafee30e8ad9_mpmToolbox-copy_9155b6a0-f6e2-4559-9282-a4e80591ce86" x="1046.0" y="2146.0"/>
             <note ref="n18im0ff" x="1077.0" y="2185.0"/>
+            <articulation ref="s117x3jx_meico_13bb2327-e475-4602-ad5a-ea1e50dd6120_mpmToolbox-copy_db09e978-8a09-498b-8a9c-b1fd52e2caee" x="1105.0" y="2157.0"/>
             <note ref="n1uxmsmf" x="1140.0" y="2206.0"/>
+            <articulation ref="s13gk6xn_meico_0974e046-a9ee-4255-9d42-75676faa5db8_mpmToolbox-copy_06096619-3b98-4a3d-84da-ed0489bbb842" x="1168.0" y="2178.0"/>
             <note ref="nx0yfdx" x="1258.0" y="2198.0"/>
+            <articulation ref="s117x3jx_meico_303f1de7-80a9-4697-a269-13d6b68b38f0_mpmToolbox-copy_90ccfff4-9d80-4104-9502-9d506c41caf6" x="1286.0" y="2170.0"/>
             <note ref="n2hc3uw" x="1347.0" y="2190.0"/>
+            <articulation ref="s117x3jx_meico_6ce5e0ad-6903-4885-8759-087e150cd284_mpmToolbox-copy_12ba12ec-b798-46ba-baf3-a1a4cc69eda0" x="1375.0" y="2218.0"/>
             <note ref="n179x6lt" x="1388.0" y="2179.0"/>
+            <articulation ref="s117x3jx_meico_0e6e014c-6720-4d53-8a4a-26616499e89f_mpmToolbox-copy_0b868d29-4f4a-4457-9637-5304d91a6d7c" x="1416.0" y="2151.0"/>
             <note ref="nmtwzfq" x="1433.0" y="2191.0"/>
+            <articulation ref="s117x3jx_meico_79a254a8-7a60-4474-8d07-1291a4ee0e5f_mpmToolbox-copy_b040a718-c2fa-4a62-bb0d-809e48e1248d" x="1461.0" y="2163.0"/>
             <note ref="n1fukhxz" x="1495.0" y="2213.0"/>
+            <articulation ref="suzss7k_meico_0473241c-03d8-460a-af13-1c02ebb258e1_mpmToolbox-copy_544c0460-0b49-492b-8520-1f3dcb7d2a71" x="1523.0" y="2185.0"/>
             <note ref="n1wjdjp6" x="1618.0" y="2195.0"/>
+            <articulation ref="s117x3jx_meico_626a9afd-0897-4c6f-99e9-cb34ecb87d91_mpmToolbox-copy_56f35250-a831-4ef1-8b02-a4ac667ab261" x="1646.0" y="2167.0"/>
             <dynamics ref="z1gxm9d6_mpmToolbox-copy_6b233fde-4fe2-41ed-a032-6a748e23100e" x="1640.0" y="2265.0"/>
             <note ref="nqkc92f" x="1687.0" y="2186.0"/>
+            <articulation ref="s117x3jx_meico_124b0878-a6d8-452b-a35f-3bc3c1fb2598_mpmToolbox-copy_b1e3c7e4-bc1c-44e2-b4f4-d5728306ee48" x="1715.0" y="2214.0"/>
             <note ref="n2xno1q" x="1733.0" y="2176.0"/>
+            <articulation ref="s117x3jx_meico_ea0d1f7c-5ffa-4714-b161-6dfd418cf97c_mpmToolbox-copy_44bfb318-a48a-4833-a3fc-ed0b89e288c6" x="1761.0" y="2148.0"/>
             <note ref="nlkuyu5" x="1780.0" y="2187.0"/>
+            <articulation ref="s117x3jx_meico_20fa9d19-cefd-442b-9bf6-491fee62aa67_mpmToolbox-copy_92b15861-8121-4f1a-a851-9401ab9af255" x="1808.0" y="2159.0"/>
             <note ref="neasgry" x="1844.0" y="2220.0"/>
+            <articulation ref="s1jsvlfk_meico_e52f4d49-607c-44fe-b0cd-89dcd0505276_mpmToolbox-copy_b4a45b1b-0185-4466-8133-824d18f78dc8" x="1872.0" y="2192.0"/>
             <note ref="n416iss" x="1973.0" y="2203.0"/>
+            <articulation ref="s117x3jx_meico_f60c8c94-fe05-4d22-908c-693d28cd2504_mpmToolbox-copy_55028f76-3958-430a-967b-003d1bc2eb26" x="2001.0" y="2175.0"/>
             <note ref="n10do3wp" x="2043.0" y="2194.0"/>
+            <articulation ref="s117x3jx_meico_ea8fd32c-805b-4c15-abdd-a7995ad05a07_mpmToolbox-copy_a785887a-9b11-48a2-9876-aa76e384f40e" x="2071.0" y="2222.0"/>
             <note ref="n1mku65f" x="2088.0" y="2185.0"/>
+            <articulation ref="s117x3jx_meico_e35ef54b-ea3d-4e53-a2f0-7a741af4016a_mpmToolbox-copy_7cfd1be8-1760-45de-9f3e-9243df4a4bbf" x="2116.0" y="2213.0"/>
             <note ref="n1jib679" x="2134.0" y="2177.0"/>
+            <articulation ref="sfgmpw5_meico_0264710e-cb34-4220-9b3c-d220d7aa4317_mpmToolbox-copy_2fe8b41a-1cf3-4bae-a783-c8b1696ba82c" x="2162.0" y="2149.0"/>
             <note ref="n2544ji" x="2202.0" y="2169.0"/>
+            <articulation ref="s117x3jx_meico_3e90458b-8ffa-4da6-bb42-785c9a7d8214_mpmToolbox-copy_4ee13d68-dcf4-4af4-8263-20d3b5ba7f5f" x="2230.0" y="2197.0"/>
             <note ref="n2afjok" x="2251.0" y="2159.0"/>
+            <articulation ref="s117x3jx_meico_f46314d1-22f6-4b29-9d9f-479de78ade4f_mpmToolbox-copy_b9981c83-db18-4aeb-a0a7-dd1206f6375a" x="2279.0" y="2187.0"/>
             <note ref="ndr1o4k" x="2298.0" y="2130.0"/>
+            <articulation ref="s1ju2li8_meico_e4119834-04ed-46cc-bf69-35a47df2005c_mpmToolbox-copy_67e4bb93-d50b-4bec-b97e-5d4fbf3e32f6" x="2326.0" y="2102.0"/>
             <note ref="nfs0dtf" x="566.0" y="2384.0"/>
             <tempo ref="u15g3dmt_mpmToolbox-copy_b254c274-35da-4921-8d64-73427d2d0513" x="496.0" y="2327.0"/>
             <dynamics ref="dlkg1zm_mpmToolbox-copy_a9309142-f759-44ec-8f76-e75a676178ff" x="558.0" y="2539.0"/>
+            <articulation ref="s117x3jx_meico_65988f94-bb50-48ca-b9d6-5ed98c0b6d63_mpmToolbox-copy_86c2778e-1e83-4d54-91ca-c22b45bfdd13" x="594.0" y="2356.0"/>
             <note ref="nvv0b8b" x="678.0" y="2394.0"/>
+            <articulation ref="snn6e2w_meico_090ee95c-f6b9-4b9b-9e32-ed572e83471b_mpmToolbox-copy_4043aef3-769b-4226-ad92-b44f17a3323c" x="706.0" y="2366.0"/>
             <note ref="n14sqa0" x="812.0" y="2395.0"/>
             <tempo ref="so30suu_mpmToolbox-copy_22f85009-f56e-4683-a0a3-dcff4c277f92" x="810.0" y="2555.0"/>
+            <articulation ref="s117x3jx_meico_3c2146f4-78bc-4dd1-ab4a-2144916d3932_mpmToolbox-copy_f4e140ca-1f41-468a-a5e2-634554130283" x="840.0" y="2367.0"/>
             <note ref="n13ey4va" x="900.0" y="2417.0"/>
+            <articulation ref="s117x3jx_meico_759d4ce8-629a-4388-ba70-d9f4bddc21dc_mpmToolbox-copy_f40bf607-f952-4962-b865-93cfbde0cee4" x="928.0" y="2389.0"/>
             <note ref="n1s7dhok" x="997.0" y="2406.0"/>
+            <articulation ref="snev58k_meico_5be0836f-eda6-4230-970b-d06b044aa884_mpmToolbox-copy_954d37c6-7469-45c7-ba85-9fcbe21137da" x="1025.0" y="2378.0"/>
             <note ref="nbb6yh6" x="1145.0" y="2418.0"/>
+            <articulation ref="s117x3jx_meico_e85fed07-d625-4df6-beac-3f45e3c272fa_mpmToolbox-copy_cac80a5a-82d5-4d17-b47f-eafd4a085d24" x="1173.0" y="2390.0"/>
             <note ref="n11fieb4" x="1234.0" y="2430.0"/>
+            <articulation ref="s117x3jx_meico_8171b42a-50dd-4d45-9147-0439693bcf25_mpmToolbox-copy_8035895a-fede-4abb-a143-6d34112ad1ad" x="1262.0" y="2402.0"/>
             <note ref="n16h0xvn" x="1306.0" y="2443.0"/>
+            <articulation ref="sthpp57_meico_d049088d-7eed-416a-8bd6-980481631655_mpmToolbox-copy_5d7474ef-d0ab-48c8-abdb-037143b93b94" x="1334.0" y="2415.0"/>
             <note ref="n17ls7kn" x="1440.0" y="2413.0"/>
+            <articulation ref="s117x3jx_meico_e4b701b2-d6b3-4dea-ad84-165fd692fb1e_mpmToolbox-copy_c051be83-81ca-4466-a874-d68b7c62cb47" x="1468.0" y="2385.0"/>
             <note ref="n1niqomb" x="1531.0" y="2457.0"/>
+            <articulation ref="s59h920_meico_a36173be-3d10-4e10-af15-46d2fb928f63_mpmToolbox-copy_2533da76-24bc-4952-84cc-605604ff57f9" x="1559.0" y="2429.0"/>
             <note ref="n768p96" x="1676.0" y="2376.0"/>
+            <articulation ref="s117x3jx_meico_00bbc5d8-245a-47e5-b750-97dda3dbff95_mpmToolbox-copy_176ceb79-4cc1-43b0-a35f-dd49fb649146" x="1704.0" y="2348.0"/>
             <note ref="n11jnawi" x="1778.0" y="2387.0"/>
+            <articulation ref="swv661g_meico_05c7d4a0-2ae6-4550-a134-b3b8846409ee_mpmToolbox-copy_efb01565-2e7d-46bc-aca3-83b4765227df" x="1806.0" y="2359.0"/>
             <note ref="n1fejxg4" x="1915.0" y="2393.0"/>
+            <articulation ref="s117x3jx_meico_80b2aa87-f932-445d-b469-a025dcbabd44_mpmToolbox-copy_1843ebc7-71ba-4b6e-997d-ee7ed82ce766" x="1943.0" y="2365.0"/>
             <note ref="n1t05qxu" x="2027.0" y="2410.0"/>
+            <articulation ref="sie5qso_meico_1bee10c8-06fb-484b-af3c-6c740ee8a915_mpmToolbox-copy_e46dbb47-0622-4647-8105-aaa410f79130" x="2055.0" y="2382.0"/>
             <note ref="no11a52" x="2153.0" y="2423.0"/>
+            <articulation ref="s117x3jx_meico_fbf163e4-5b42-499f-9c5f-398ce314bbbd_mpmToolbox-copy_c17d4ba7-b767-4286-b700-fcd3cf630d8d" x="2181.0" y="2395.0"/>
             <note ref="nexqhan" x="2254.0" y="2438.0"/>
+            <articulation ref="s117x3jx_meico_f4787de1-d9d6-4c95-9371-00d6d8a8f915_mpmToolbox-copy_9e5452b1-5abb-406a-9b7f-22add901a30c" x="2282.0" y="2410.0"/>
             <note ref="n1c8b2du" x="2324.0" y="2454.0"/>
+            <articulation ref="squxiur_meico_6827a303-73c6-48d3-898d-a4fc79d01eb2_mpmToolbox-copy_cb58090a-d3b0-43b6-ba93-23e7fc33580b" x="2352.0" y="2426.0"/>
             <note ref="n1xvmb89" x="513.0" y="2701.0"/>
+            <articulation ref="s117x3jx_meico_79529e05-f78f-4098-a713-a53d98287943_mpmToolbox-copy_86f40276-4bba-4a87-9ae5-d9ae88be64b6" x="541.0" y="2673.0"/>
             <note ref="ny1utqg" x="608.0" y="2690.0"/>
+            <articulation ref="s117x3jx_meico_08de5456-d7eb-4562-84d7-965073518e57_mpmToolbox-copy_bf6d07fd-3801-4d28-a31c-e4b97478ec17" x="636.0" y="2662.0"/>
             <note ref="n1iffjb8" x="684.0" y="2679.0"/>
+            <articulation ref="s1as5fzg_meico_f264625c-0af6-4019-846c-7aa764b28a75_mpmToolbox-copy_a38b7de7-e99a-4ae4-8a35-54940dfae5fb" x="712.0" y="2651.0"/>
             <note ref="n18n85f9" x="823.0" y="2744.0"/>
             <tempo ref="fo6pl2w_mpmToolbox-copy_56e3bc84-8e10-4be7-b7e3-67ce51f41a17" x="820.0" y="2678.0"/>
             <dynamics ref="d7fvs5u_mpmToolbox-copy_7905b4a8-450b-4510-81d5-bc3d769f2716" x="814.0" y="2826.0"/>
+            <articulation ref="s117x3jx_meico_e72641a6-53af-41f6-8243-9c6a45012f7a_mpmToolbox-copy_a0e608f1-eeac-42eb-93a1-0ecbbf682c62" x="851.0" y="2716.0"/>
             <note ref="n1qh0oeq" x="920.0" y="2693.0"/>
             <dynamics ref="h1wks80b_mpmToolbox-copy_bfd21377-5463-4c9f-831f-97dee81e704f" x="905.0" y="2840.0"/>
+            <articulation ref="s117x3jx_meico_74559020-5f92-4696-88fa-b0528c1eb2dc_mpmToolbox-copy_e244a2c2-2b29-4f31-acbc-51382af834cc" x="948.0" y="2665.0"/>
             <dynamics ref="mpmToolbox_19cb2235-c6a9-460e-b9b7-3142294e72c1" x="1062.0" y="2840.0"/>
             <note ref="n1jwqsok" x="1159.0" y="2718.0"/>
             <dynamics ref="h1f5n73h_mpmToolbox-copy_a4ce20b9-d6fa-4754-8ac7-79cd95a37876" x="1142.0" y="2843.0"/>
+            <articulation ref="sq51f4o_meico_a0715999-d206-40e3-9c88-443138d0b5a5_mpmToolbox-copy_df9d96ea-916f-49ea-b894-51ac8e704969" x="1187.0" y="2690.0"/>
             <dynamics ref="mpmToolbox_50e1fbf2-3b2f-41c6-99ea-39594636e50a" x="1242.0" y="2846.0"/>
             <note ref="n1fw9vx9" x="1298.0" y="2731.0"/>
             <tempo ref="z1ylnze3_mpmToolbox-copy_fd8d2659-2adc-41ee-b6fc-4490c78a7ec4" x="1265.0" y="2685.0"/>
             <dynamics ref="h153qbte_mpmToolbox-copy_521afa34-02f4-4a5d-8b02-1be991127bee" x="1296.0" y="2852.0"/>
+            <articulation ref="s117x3jx_meico_5a5dae90-b5b5-4385-b513-e5e93e5b7f6d_mpmToolbox-copy_f736c1eb-2a43-48b5-8adf-e9443b66b6dd" x="1326.0" y="2703.0"/>
             <note ref="nlb5wfl" x="1369.0" y="2754.0"/>
+            <articulation ref="s117x3jx_meico_5e65b047-b9b0-48a5-8f07-63322726b418_mpmToolbox-copy_fe05ff92-81d6-4869-81f0-5e0d0a508dd8" x="1397.0" y="2726.0"/>
             <note ref="n1ery1cj" x="1439.0" y="2777.0"/>
+            <articulation ref="s117x3jx_meico_819a2141-ea4e-4824-83ae-30d1f098cd0f_mpmToolbox-copy_beed9dc2-26c0-4a5f-9288-3c2d30214943" x="1467.0" y="2749.0"/>
             <note ref="n1fsdxhe" x="1512.0" y="2800.0"/>
+            <articulation ref="s1oyjjc2_meico_94a99a58-72a2-43d7-b2ff-583af3ee3f72_mpmToolbox-copy_efcbc417-3cf4-4db2-a6c6-8c52308d5175" x="1540.0" y="2772.0"/>
             <note ref="nyo3vv4" x="1633.0" y="2772.0"/>
             <dynamics ref="mpmToolbox_7adacb59-e9c0-4027-8155-3e44f4e67f37" x="1523.0" y="2862.0"/>
+            <articulation ref="s117x3jx_meico_2b345cc5-fab9-4e0c-b73b-ba66e42be1b2_mpmToolbox-copy_ad1a6c80-0d49-427b-93eb-e13bd0f0eded" x="1661.0" y="2744.0"/>
             <note ref="ndbqjp2" x="1707.0" y="2764.0"/>
+            <articulation ref="s117x3jx_meico_50df6003-be77-4035-965e-590e5481fa0a_mpmToolbox-copy_d853d50c-95f3-4bb6-b308-172d98b76ad1" x="1735.0" y="2792.0"/>
             <note ref="niqgvyr" x="1762.0" y="2754.0"/>
+            <articulation ref="sfbtf4e_meico_8f619d73-3872-4f50-805d-eed1f9450607_mpmToolbox-copy_8cc75224-3f82-49b4-9d0e-b91892e4c8ab" x="1790.0" y="2726.0"/>
             <note ref="n1vc2glf" x="1825.0" y="2757.0"/>
             <dynamics ref="hwqs63c_mpmToolbox-copy_73dffe4d-805f-496c-b09c-889d42651c7d" x="1819.0" y="2863.0"/>
+            <articulation ref="s117x3jx_meico_f166c4df-6275-4a01-8c5b-6623c81fa82d_mpmToolbox-copy_e59c8512-5866-450b-abcd-9a1486cd12a2" x="1853.0" y="2729.0"/>
             <note ref="n1pkpj4" x="1882.0" y="2771.0"/>
+            <articulation ref="sx9a7qn_meico_b5aacd29-c291-4471-9354-63bfd4732a65_mpmToolbox-copy_1231e02a-c2a4-4dd2-9303-38e6bb29fe76" x="1910.0" y="2743.0"/>
             <note ref="n17ddyde" x="1936.0" y="2773.0"/>
+            <articulation ref="s117x3jx_meico_66fa8e26-adea-468f-8a19-1ef6db67c9e4_mpmToolbox-copy_112d8c28-a590-4af3-bc7b-11d966c5e619" x="1964.0" y="2745.0"/>
             <note ref="nc8ehwz" x="1989.0" y="2786.0"/>
+            <articulation ref="s1v3dyua_meico_45d60e53-b3b9-45ac-b14a-1a60b90eebdc_mpmToolbox-copy_1a73f69e-3baa-42f0-87b8-a6c375be3053" x="2017.0" y="2758.0"/>
             <note ref="n19o4h54" x="2112.0" y="2762.0"/>
             <dynamics ref="mpmToolbox_5a2ed1bd-822f-408f-beaf-404aefbf964b" x="2004.0" y="2873.0"/>
+            <articulation ref="s117x3jx_meico_cf5b3b03-6c73-4a90-8e4d-2d2945a8e0c1_mpmToolbox-copy_0ef2b1a3-3139-4f9d-a706-b6cc18abe19c" x="2140.0" y="2734.0"/>
             <note ref="n1xzldq9" x="2189.0" y="2789.0"/>
+            <articulation ref="sxcyp3_meico_52e9f998-0ddc-43fb-bef3-c039d0e02437_mpmToolbox-copy_bbeab864-542b-48e1-a1c2-1b22681c8449" x="2217.0" y="2761.0"/>
             <note ref="n14z3c9" x="2258.0" y="2816.0"/>
+            <articulation ref="s117x3jx_meico_d144d846-0554-4f92-8332-2911875fa242_mpmToolbox-copy_aeada61f-27a1-4ba8-85e9-35ff66b06830" x="2286.0" y="2788.0"/>
             <note ref="nalc13o" x="2333.0" y="2844.0"/>
+            <articulation ref="s1n21u4v_meico_e5840b01-0357-4bb7-93ee-0d04da1b4a46_mpmToolbox-copy_b27054bc-f2ab-47c1-802b-49398f5934ac" x="2361.0" y="2816.0"/>
             <note ref="nbtxr4" x="498.0" y="3022.0"/>
             <dynamics ref="h1iipqw_mpmToolbox-copy_3e4e46fe-6bdb-4c6e-854e-fdd3dc2017c8" x="484.0" y="3110.0"/>
+            <articulation ref="s117x3jx_meico_c0c6bc30-2ec0-48b9-84b9-4b442a26a855_mpmToolbox-copy_c42a7a31-793b-4ba2-8cea-c17af05c9f5e" x="526.0" y="2994.0"/>
             <note ref="nkvcejk" x="561.0" y="3011.0"/>
+            <articulation ref="s12if33n_meico_65d2ec6e-7341-43bf-83e1-2cc6357227d0_mpmToolbox-copy_d0a34194-1549-4721-b4e1-64aa1c5ebd67" x="589.0" y="2983.0"/>
             <note ref="nx3zdkl" x="618.0" y="3011.0"/>
+            <articulation ref="s117x3jx_meico_cc2cf4a0-49e9-4b3b-baa3-a783542dc8e0_mpmToolbox-copy_f5b84d7c-6cbf-443e-b234-1e5d90e0b939" x="646.0" y="2983.0"/>
             <note ref="nt5yrmz" x="680.0" y="3000.0"/>
+            <articulation ref="s1hxk4zp_meico_9254c008-5286-4973-9cc6-7414a8f792e8_mpmToolbox-copy_40ec61f3-c075-46e2-8be2-36d88b1b4de4" x="708.0" y="2972.0"/>
             <note ref="n1ksp0lt" x="738.0" y="3000.0"/>
+            <articulation ref="s117x3jx_meico_61a9ef80-2520-4985-a1ce-8cd293b040b1_mpmToolbox-copy_8b701655-7dbe-4fd8-b0cd-add1bcf766b8" x="766.0" y="2972.0"/>
             <note ref="n18q67ii" x="812.0" y="3001.0"/>
+            <articulation ref="sh5qdvg_meico_20303a61-c8c0-4ddf-9e45-f36f87d7b736_mpmToolbox-copy_458fb468-c140-478a-a377-aac6576b4958" x="840.0" y="2973.0"/>
             <note ref="n1pckcpg" x="877.0" y="3002.0"/>
+            <articulation ref="s117x3jx_meico_38d0262c-731e-40c8-b00e-6d85873f4141_mpmToolbox-copy_bf9cc8de-d2e4-41e9-bdf2-5b94e7f2c653" x="905.0" y="2974.0"/>
             <note ref="n4obsei" x="934.0" y="2993.0"/>
+            <articulation ref="s1roe0q0_meico_c6d514cb-f81e-4319-a1dc-3346b78edac6_mpmToolbox-copy_28fa1a15-f1fb-45e9-a672-699f72034077" x="962.0" y="2965.0"/>
             <note ref="n1d2dlb8" x="1033.0" y="2984.0"/>
             <dynamics ref="mpmToolbox_4df1857b-737f-4d39-b221-5922f28ee217" x="936.0" y="3110.0"/>
+            <articulation ref="s117x3jx_meico_688fe16b-9eba-4172-9bda-fdc12266ba51_mpmToolbox-copy_dca72b03-a4de-43a7-a47b-90a91dbbed5e" x="1061.0" y="2956.0"/>
             <note ref="nbk4ysg" x="1087.0" y="2997.0"/>
+            <articulation ref="s117x3jx_meico_85f7b896-7ad5-4bc1-a902-d6b48ed01ee9_mpmToolbox-copy_54d5fcd3-7ac4-4bce-8582-9fb08c2e60dc" x="1115.0" y="2969.0"/>
             <note ref="n1jm6qw7" x="1153.0" y="2963.0"/>
+            <articulation ref="s117x3jx_meico_4537183d-55b5-4e9d-ae8b-c65389f94708_mpmToolbox-copy_4af647d7-a70f-4434-a9bd-6a8cc21a23c5" x="1181.0" y="2935.0"/>
             <note ref="nhyx2e5" x="1209.0" y="3021.0"/>
+            <articulation ref="s6mx6e9_meico_33ea6d4c-629d-48a5-b4bf-2bdaf5330e38_mpmToolbox-copy_5ff2e3be-590a-4bb9-b0c8-007eda3417c9" x="1237.0" y="2993.0"/>
             <note ref="n8plgdp" x="1270.0" y="3023.0"/>
+            <articulation ref="s117x3jx_meico_755a0b60-72cb-4a76-88e4-ace9298553a7_mpmToolbox-copy_20dd91eb-b976-4d14-a345-9239f4991aed" x="1298.0" y="2995.0"/>
             <note ref="n7j5t5o" x="1350.0" y="3047.0"/>
+            <articulation ref="s117x3jx_meico_ec3ac18f-cdd0-48e0-b0dd-694d9acfb578_mpmToolbox-copy_47cbed97-e61c-4ac4-85ad-b6259807038d" x="1378.0" y="3075.0"/>
             <note ref="n1qfup7o" x="1406.0" y="3027.0"/>
+            <articulation ref="s117x3jx_meico_d417827a-26b1-4d9c-9b29-f40f3a0e28ad_mpmToolbox-copy_14e54a64-7e3b-4f7c-9bee-e828e46d6535" x="1434.0" y="2999.0"/>
             <note ref="nge7ksv" x="1460.0" y="3040.0"/>
+            <articulation ref="s1vkg2t8_meico_1e05a954-a1d6-4e25-bdc0-a5c78f9ea014_mpmToolbox-copy_740f9dc1-f037-4ec4-8a34-819be580f410" x="1488.0" y="3012.0"/>
             <note ref="nksace6" x="1582.0" y="3056.0"/>
+            <articulation ref="s117x3jx_meico_36a491a8-f8e7-470f-9bcf-7367000d7380_mpmToolbox-copy_6f1568ee-2113-465f-9118-88ee8e072c3c" x="1610.0" y="3028.0"/>
             <note ref="nj502g8" x="1639.0" y="3046.0"/>
+            <articulation ref="s117x3jx_meico_51dc42e0-0c4e-4c4a-9a94-61123a445e15_mpmToolbox-copy_f602b870-4987-465e-a0ae-ebe420b709b8" x="1667.0" y="3018.0"/>
             <note ref="n7sdi1w" x="1699.0" y="3039.0"/>
+            <articulation ref="s117x3jx_meico_cab1158b-07fe-4cc9-a038-3faeed69150b_mpmToolbox-copy_f4ead7d2-d16f-4f7b-b826-20bf6cfc5ce9" x="1727.0" y="3011.0"/>
             <note ref="n1fsn0uf" x="1757.0" y="3030.0"/>
+            <articulation ref="spxvyyt_meico_8166ce0c-8288-42a0-ad68-ed83e993a474_mpmToolbox-copy_4c23e29d-eae6-47a9-991b-1320509991bc" x="1785.0" y="3002.0"/>
             <note ref="n1upg6gh" x="1818.0" y="3044.0"/>
+            <articulation ref="a17dgqiu_mpmToolbox-copy_fd744b6f-13d0-4ed8-9580-8e5eea74b568" x="1846.0" y="3016.0"/>
+            <articulation ref="s117x3jx_meico_57c94682-a600-4b09-8ca5-206ed051dedb_mpmToolbox-copy_7eaba5c8-8677-4641-8062-a95e8d439145" x="1846.0" y="3072.0"/>
             <note ref="n1dt1k99" x="1920.0" y="3050.0"/>
+            <articulation ref="aktysa3_mpmToolbox-copy_5ad3a538-b944-4824-a89e-292ad4c01258" x="1948.0" y="3022.0"/>
+            <articulation ref="sm1zecw_meico_7c9a837f-e152-4c73-a541-9f929a0285e7_mpmToolbox-copy_e558698d-49bc-4c0d-9b64-a3517dddcdba" x="1948.0" y="3078.0"/>
             <note ref="n3w6ewk" x="2065.0" y="3070.0"/>
             <dynamics ref="xlihxy6_mpmToolbox-copy_0c54fb59-0606-4e86-a31e-161417c79e6a" x="2054.0" y="3173.0"/>
+            <articulation ref="avldwp2_mpmToolbox-copy_26be5ee4-6495-48a8-80ff-0a725a310fb6" x="2093.0" y="3042.0"/>
+            <articulation ref="s117x3jx_meico_f2e9326e-5683-438f-91ae-4c2fca6ada71_mpmToolbox-copy_0557bcd6-5953-4449-9c56-4f7eb9b0cf17" x="2093.0" y="3098.0"/>
             <note ref="n12wpihv" x="2137.0" y="3098.0"/>
+            <articulation ref="a1k403wc_mpmToolbox-copy_159c3f10-ae98-4284-ae58-3ed83d0ad99b" x="2165.0" y="3070.0"/>
+            <articulation ref="s544cgr_meico_5c768358-e54c-4112-bccb-7904ce46eca5_mpmToolbox-copy_1a8c4d93-25c0-406c-bff3-5a6834624313" x="2165.0" y="3126.0"/>
             <note ref="n1648zov" x="2220.0" y="3126.0"/>
+            <articulation ref="a1x0eqgx_mpmToolbox-copy_49cc8a04-633d-4771-843a-4c23bd82474d" x="2248.0" y="3098.0"/>
+            <articulation ref="s117x3jx_meico_50ac8727-f219-4df8-8acf-8fe2c9958650_mpmToolbox-copy_531c7fca-971e-466a-86a4-f81d544f67f2" x="2248.0" y="3154.0"/>
             <note ref="n17mf0ht" x="2328.0" y="3079.0"/>
+            <articulation ref="amrqxyy_mpmToolbox-copy_f9496813-3691-4f70-bfd2-76ffdd0faf3d" x="2356.0" y="3051.0"/>
+            <articulation ref="s1tph4vh_meico_c5bd495b-203e-46c9-a40f-49263fd937f6_mpmToolbox-copy_4ccebaed-7c4b-489e-9bed-f34fc312f970" x="2356.0" y="3107.0"/>
         </page>
         <page file="score/IMG_7347.JPG" width.pixels="2831" height.pixels="3519">
             <note ref="ntvl08i" x="581.0" y="493.0"/>
