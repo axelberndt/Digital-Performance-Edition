@@ -123,7 +123,7 @@
             </header>
             <dated>
                 <tempoMap>
-                    <style date="0.0" name.ref="MEI export"/>
+                    <style date="0.0" name.ref="adapted MEI export"/>
                     <tempo date="0.0" bpm="Allegretto." beatLength="0.25" xml:id="yvdv6f5_mpmToolbox-copy_dba37750-616b-4189-8817-d334e4ac708c"/>
                     <tempo date="11520.0" bpm="Allegretto." transition.to="Tranquillo." meanTempoAt="0.5" beatLength="0.25" xml:id="t18ez8wi_mpmToolbox-copy_8731570e-d6af-4b1d-be06-7368e06d4ffe"/>
                     <tempo date="15120.0" bpm="Tranquillo." beatLength="0.25" xml:id="tuez5z8_mpmToolbox-copy_ddcdc87b-1bcb-4afe-9f3e-9ed6d0dbdbc8"/>
@@ -432,7 +432,7 @@
             <header/>
             <dated>
                 <articulationMap>
-                    <style date="0.0" name.ref="MEI export" defaultArticulation="nonlegato"/>
+                    <style date="0.0" name.ref="adapted MEI export" defaultArticulation="nonlegato"/>
                     <articulation date="6480.0" name.ref="legato" noteid="#n1tgby12" xml:id="s1nd0no0_meico_4b62e3c9-12c8-4cc6-b553-edf2f41f535c_mpmToolbox-copy_32278b3a-0fb2-412c-a352-c7a69aa014e6"/>
                     <articulation date="6660.0" name.ref="legatoStop" noteid="#n1m9bw63" xml:id="s1nd0no0_meico_b27f83cc-2562-43a7-9d91-d15bfee55688_mpmToolbox-copy_ecc3e4d9-0db6-41ae-b58f-62eafd58951f"/>
                     <articulation date="6840.0" name.ref="stacc" noteid="#n1mmjhqo" xml:id="a1jie4sf_mpmToolbox-copy_5a8e5375-44c3-4cb9-9182-0c6509febe86"/>
@@ -2069,7 +2069,7 @@
             </header>
             <dated>
                 <tempoMap>
-                    <style date="0.0" name.ref="MEI export"/>
+                    <style date="0.0" name.ref="adapted MEI export"/>
                     <tempo date="0.0" bpm="Allegretto." beatLength="0.25" xml:id="yvdv6f5_mpmToolbox-copy_dba37750-616b-4189-8817-d334e4ac708c"/>
                     <tempo date="11520.0" bpm="Allegretto." transition.to="Tranquillo." meanTempoAt="0.5" beatLength="0.25" xml:id="t18ez8wi_mpmToolbox-copy_8731570e-d6af-4b1d-be06-7368e06d4ffe"/>
                     <tempo date="15120.0" bpm="Tranquillo." beatLength="0.25" xml:id="tuez5z8_mpmToolbox-copy_ddcdc87b-1bcb-4afe-9f3e-9ed6d0dbdbc8"/>
@@ -2378,7 +2378,7 @@
             <header/>
             <dated>
                 <articulationMap>
-                    <style date="0.0" name.ref="MEI export" defaultArticulation="nonlegato"/>
+                    <style date="0.0" name.ref="adapted MEI export" defaultArticulation="nonlegato"/>
                     <articulation date="6480.0" name.ref="legato" noteid="#n1tgby12" xml:id="s1nd0no0_meico_4b62e3c9-12c8-4cc6-b553-edf2f41f535c_mpmToolbox-copy_32278b3a-0fb2-412c-a352-c7a69aa014e6"/>
                     <articulation date="6660.0" name.ref="legatoStop" noteid="#n1m9bw63" xml:id="s1nd0no0_meico_b27f83cc-2562-43a7-9d91-d15bfee55688_mpmToolbox-copy_ecc3e4d9-0db6-41ae-b58f-62eafd58951f"/>
                     <articulation date="6840.0" name.ref="stacc" noteid="#n1mmjhqo" xml:id="a1jie4sf_mpmToolbox-copy_5a8e5375-44c3-4cb9-9182-0c6509febe86"/>

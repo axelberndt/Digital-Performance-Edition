@@ -12,7 +12,7 @@
         <global>
             <header>
                 <tempoStyles>
-                    <styleDef name="MEI export">
+                    <styleDef name="adapted MEI export">
                         <tempoDef name="Allegro leggiero." value="147.0"/>
                         <tempoDef name=" a tempo" value="100.0"/>
                         <tempoDef name=" poco tranquillo" value="100.0"/>
@@ -30,7 +30,7 @@
                     </styleDef>
                 </tempoStyles>
                 <dynamicsStyles>
-                    <styleDef name="MEI export">
+                    <styleDef name="adapted MEI export">
                         <dynamicsDef name="p" value="48.0"/>
                         <dynamicsDef name="f" value="97.0"/>
                         <dynamicsDef name="mf" value="83.0"/>
@@ -40,7 +40,7 @@
                     </styleDef>
                 </dynamicsStyles>
                 <articulationStyles>
-                    <styleDef name="MEI export">
+                    <styleDef name="adapted MEI export">
                         <articulationDef name="nonlegato" relativeDuration="0.95"/>
                         <articulationDef name="legato" relativeDuration="1.0"/>
                         <articulationDef name="legatoStop" relativeDuration="0.8" relativeVelocity="0.7"/>
@@ -55,7 +55,7 @@
             </header>
             <dated>
                 <tempoMap>
-                    <style date="0.0" name.ref="MEI export"/>
+                    <style date="0.0" name.ref="adapted MEI export"/>
                     <tempo date="0.0" bpm="Allegro leggiero." beatLength="0.25" xml:id="t1bl97av"/>
                     <tempo date="167760.0" bpm="Allegro leggiero." transition.to=" a tempo" meanTempoAt="0.5" beatLength="0.25" xml:id="e1vhicu4"/>
                     <tempo date="176400.0" bpm=" a tempo" beatLength="0.25" xml:id="t1d2iov7"/>
@@ -98,7 +98,7 @@
                     <tempo date="596160.0" bpm="Allegro leggiero." transition.to="-" meanTempoAt="0.5" beatLength="0.25" xml:id="bj6k7wc"/> 
                 </tempoMap>
                 <dynamicsMap>
-                    <style date="0.0" name.ref="MEI export"/>
+                    <style date="0.0" name.ref="adapted MEI export"/>
                     <dynamics date="0.0" volume="p" xml:id="d1mgdeob"/>
                     <dynamics date="10800.0" volume="f" xml:id="dx6bqcg"/>
                     <dynamics date="18000.0" volume="mf" xml:id="dbwciob"/>
@@ -265,7 +265,7 @@
             <header/>
             <dated>
                 <articulationMap>
-                    <style date="0.0" name.ref="MEI export" defaultArticulation="nonlegato"/>
+                    <style date="0.0" name.ref="adapted MEI export" defaultArticulation="nonlegato"/>
                     <articulation date="0.0" name.ref="legato" noteid="#ncppqbm" xml:id="s1ioy9xk_meico_62a22db4-2c09-4e83-82b4-913f458bfd15"/>
                     <articulation date="180.0" name.ref="legato" noteid="#nxyikv9" xml:id="s1ioy9xk_meico_1f36ba34-ac30-48b0-804e-974f16ab6e31"/>
                     <articulation date="360.0" name.ref="legato" noteid="#namkeor" xml:id="s1ioy9xk_meico_5278994b-2b69-43b3-9241-fce59e5c8662"/>
@@ -1858,7 +1858,7 @@
         <global>
              <header>
                 <tempoStyles>
-                    <styleDef name="MEI export">
+                    <styleDef name="adapted MEI export">
                         <tempoDef name="Allegro leggiero." value="147.0"/>
                         <tempoDef name=" a tempo" value="100.0"/>
                         <tempoDef name=" poco tranquillo" value="100.0"/>
@@ -1876,7 +1876,7 @@
                     </styleDef>
                 </tempoStyles>
                 <dynamicsStyles>
-                    <styleDef name="MEI export">
+                    <styleDef name="adapted MEI export">
                         <dynamicsDef name="p" value="48.0"/>
                         <dynamicsDef name="f" value="97.0"/>
                         <dynamicsDef name="mf" value="83.0"/>
@@ -1886,7 +1886,7 @@
                     </styleDef>
                 </dynamicsStyles>
                 <articulationStyles>
-                    <styleDef name="MEI export">
+                    <styleDef name="adapted MEI export">
                         <articulationDef name="nonlegato" relativeDuration="0.95"/>
                         <articulationDef name="legato" relativeDuration="1.0"/>
                         <articulationDef name="legatoStop" relativeDuration="0.8" relativeVelocity="0.7"/>
@@ -1901,7 +1901,7 @@
             </header>
             <dated>
                 <tempoMap>
-                    <style date="0.0" name.ref="MEI export"/>
+                    <style date="0.0" name.ref="adapted MEI export"/>
                     <tempo date="0.0" bpm="Allegro leggiero." beatLength="0.25" xml:id="t1bl97av_mpmToolbox-copy_659c9729-291a-4483-b85d-dd399c41a647"/>
                     <tempo date="167760.0" bpm="Allegro leggiero." transition.to=" a tempo" meanTempoAt="0.5" beatLength="0.25" xml:id="e1vhicu4_mpmToolbox-copy_267b0a95-72d7-41c9-adc1-34e7609de77f"/>
                     <tempo date="176400.0" bpm=" a tempo" beatLength="0.25" xml:id="t1d2iov7_mpmToolbox-copy_62bbbc4a-313e-44ce-a162-64c68e0ebfc4"/>
@@ -1944,7 +1944,7 @@
                     <tempo date="596160.0" bpm="Allegro leggiero." transition.to="-" meanTempoAt="0.5" beatLength="0.25" xml:id="bj6k7wc_mpmToolbox-copy_27344dfb-b838-40e4-ba18-56715f16a8d8"/>
                 </tempoMap>
                 <dynamicsMap>
-                    <style date="0.0" name.ref="MEI export"/>
+                    <style date="0.0" name.ref="adapted MEI export"/>
                     <dynamics date="0.0" volume="p" xml:id="d1mgdeob_mpmToolbox-copy_38ab2be6-f20f-4c9a-b05b-a37a6516398a"/>
                     <dynamics date="10800.0" volume="f" xml:id="dx6bqcg_mpmToolbox-copy_cd6b0a9c-ea60-48de-a72e-6da59d7f7753"/>
                     <dynamics date="18000.0" volume="mf" xml:id="dbwciob_mpmToolbox-copy_65abd040-bcab-4da5-8ce9-045fccbc4056"/>
@@ -2111,7 +2111,7 @@
             <header/>
             <dated>
                 <articulationMap>
-                    <style date="0.0" name.ref="MEI export" defaultArticulation="nonlegato"/>
+                    <style date="0.0" name.ref="adapted MEI export" defaultArticulation="nonlegato"/>
                     <articulation date="0.0" name.ref="legato" noteid="#ncppqbm" xml:id="s1ioy9xk_meico_62a22db4-2c09-4e83-82b4-913f458bfd15_mpmToolbox-copy_3adbe00b-feea-4460-b158-2be3f04e71b0"/>
                     <articulation date="180.0" name.ref="legato" noteid="#nxyikv9" xml:id="s1ioy9xk_meico_1f36ba34-ac30-48b0-804e-974f16ab6e31_mpmToolbox-copy_8083dfbf-3c20-4ad8-8d7d-59789b60613e"/>
                     <articulation date="360.0" name.ref="legato" noteid="#namkeor" xml:id="s1ioy9xk_meico_5278994b-2b69-43b3-9241-fce59e5c8662_mpmToolbox-copy_833a16c3-b417-4e97-b6c0-9338b78ddd13"/>
