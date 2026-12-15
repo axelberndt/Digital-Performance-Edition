@@ -3597,12 +3597,11 @@
                     <articulation date="823320.0" name.ref="legato" noteid="#nxu0602" xml:id="s117x3jx_meico_fc8809a9-4e4f-40b1-bb41-0cd8e9449b5c_mpmToolbox-copy_229c32c3-84f2-480d-a155-19580ba67de5"/>
                     <articulation date="823500.0" name.ref="legatoStop" noteid="#nwwprft" xml:id="s1p0jwom_meico_5f8291a5-ff2e-4021-8402-305c4ca3b5fe_mpmToolbox-copy_31c1efaa-97f7-43c2-9e6f-78916a5c9ef7"/>
                     <articulation date="823680.0" name.ref="legato" noteid="#nmehvv0" xml:id="s117x3jx_meico_47aa2e82-94f3-43f7-90f7-642a354de98d_mpmToolbox-copy_6d0c69ac-5e4b-4ba4-b072-afca02846df5"/>
-                    <articulation date="825840.0" name.ref="legatoStop" noteid="#n4b4u38" xml:id="s1wzynnj_meico_29e48119-4db0-4c62-ae8a-9562c7ed5122_mpmToolbox-copy_71acff62-9d57-48af-8b32-6dc1485b4f6f"/>
+                    <articulation date="825840.0" name.ref="legato" noteid="#n4b4u38" xml:id="mpmToolbox_bf565bc9-010a-405d-8d2a-513c2b35ca43"/>
                     <articulation date="826560.0" name.ref="legato" noteid="#nc69qx0" xml:id="s117x3jx_meico_f6d4b6b4-ab6c-4d8d-a1fe-e76fa46b8b65_mpmToolbox-copy_41257818-e7f1-4e17-8528-24348c824eb7"/>
                     <articulation date="827280.0" name.ref="legatoStop" noteid="#n1g8m0oz" xml:id="s1om314e_meico_c5482654-c269-4760-8944-162e21a1709b_mpmToolbox-copy_e382ca1c-4ca6-4878-94c2-fe3ec15995af"/>
                     <articulation date="828000.0" name.ref="legato" noteid="#n1igjk22" xml:id="s117x3jx_meico_e225000e-0122-46c9-9d80-f65acfea8c33_mpmToolbox-copy_5786d9f2-df2d-41c9-9de9-a15a852a7117"/>
                     <articulation date="829440.0" name.ref="legatoStop" noteid="#n12lro2u" xml:id="s6ot6g8_meico_330dec58-5bbe-4b85-b6ee-2360decf0ff3_mpmToolbox-copy_78e91d1e-94ba-48d0-9832-a98867162c5b"/>
-                    <articulation date="830160.0" name.ref="legato" noteid="#nkzdy08" xml:id="s117x3jx_meico_a85287ba-5770-426c-95a5-85650bd27b9d_mpmToolbox-copy_b8068d07-4558-48fb-a1af-ed8034a6cf81"/>
                     <articulation date="832320.0" name.ref="legato" noteid="#n18p1h8m" xml:id="s117x3jx_meico_709d7334-e342-48fe-88a0-f01607b834ee_mpmToolbox-copy_ad9c5919-9ab6-4b2c-96d2-1e2315e16eb6"/>
                     <articulation date="833760.0" name.ref="legatoStop" noteid="#nuxslhs" xml:id="s1sdckw9_meico_7a182b01-be46-4d4b-b2d1-fa3580736e7a_mpmToolbox-copy_b08c4caa-b234-40fb-8df9-b5f4f147bdd2"/>
                     <articulation date="834480.0" name.ref="legato" noteid="#nkj9ayq" xml:id="s117x3jx_meico_928239b3-474d-4112-8854-0c0e549ffeca_mpmToolbox-copy_aa325938-2407-4272-90a8-a55f2f1ee961"/>
@@ -3645,7 +3644,9 @@
                     <rubato date="491780.0" name.ref="four quarters" loop="false" xml:id="mpmToolbox_92736a01-067e-49c4-9982-90f167e27bee"/>
                     <rubato date="496800.0" name.ref="three quarters" loop="false" xml:id="mpmToolbox_76e5cb80-f545-47c0-8b16-a61cac976b79"/>
                     <rubato date="498960.0" name.ref="three quarters" loop="false" xml:id="mpmToolbox_6de49d97-9c9a-4fa3-b520-5697e25d86cb"/>
-                    <rubato date="501120.0" name.ref="three quarters" loop="false" xml:id="mpmToolbox_bb575420-fa08-441a-b4b7-13a556766a1e"/> 
+                    <rubato date="501120.0" name.ref="three quarters" loop="false" xml:id="mpmToolbox_bb575420-fa08-441a-b4b7-13a556766a1e"/>
+                    <rubato date="817380.0" name.ref="three quarters" frameLength="1980.0" loop="false" xml:id="mpmToolbox_2faffce5-c650-4294-bf4f-f7af58aa7353"/>
+                    <rubato date="819360.0" name.ref="three quarters" loop="false" xml:id="mpmToolbox_36d34bd3-f946-4a07-9502-a50d5444f4ac"/> 
                 </rubatoMap>
                 <ornamentationMap>
                     <style date="0.0" name.ref="Default Ornamentation"/>
@@ -3729,7 +3730,15 @@
                     <ornament date="744480.0" name.ref="trill" scale="0.0" repetitions="0" noteid="#n4ag53a" xml:id="mpmToolbox_8a49286a-b648-4597-bf2f-50e28f040845"/>
                     <ornament date="747360.0" name.ref="trill" scale="0.0" repetitions="0" noteid="#nxhdzec" xml:id="mpmToolbox_8750b7af-5242-4b27-84f7-b657b7e5509a"/>
                     <ornament date="749520.0" name.ref="trill" scale="0.0" repetitions="0" noteid="#n1npzne2" xml:id="mpmToolbox_7df291d3-3a88-422c-af5a-52fb7dbfc6dc"/>
-                    <ornament date="750240.0" name.ref="trill" scale="0.0" repetitions="0" noteid="#n1jjn918" xml:id="mpmToolbox_25f70e7b-5524-48b0-b7f8-dd5be7bf1212"/> 
+                    <ornament date="750240.0" name.ref="trill" scale="0.0" repetitions="0" noteid="#n1jjn918" xml:id="mpmToolbox_25f70e7b-5524-48b0-b7f8-dd5be7bf1212"/>
+                    <ornament date="823680.0" name.ref="trill" scale="0.0" note.order="#nmehvv0 #ornamentNote_12daeb3d #nmehvv0 #ornamentNote_12daeb3d #nmehvv0 #ornamentNote_12daeb3d #nmehvv0 #ornamentNote_12daeb3d #nmehvv0 #ornamentNote_12daeb3d #nmehvv0 #ornamentNote_49843761 #nmehvv0" repetitions="0" xml:id="mpmToolbox_9a1d9f0c-49d1-4a6d-8cd9-7313e385a1f0" noteid="#nmehvv0">
+                        <note midi.pitch="92" xml:id="ornamentNote_49843761"/>
+                        <note midi.pitch="93" intm="0.0hs" xml:id="nmehvv0"/>
+                        <note midi.pitch="94" xml:id="ornamentNote_12daeb3d"/>
+                    </ornament>
+                    <ornament date="823680.0" name.ref="grace unacc" scale="0.0" note.order="descending pitch" repetitions="0" noteid="#nmehvv0" xml:id="mpmToolbox_888c22ee-234d-411a-944f-79c481ce8895">
+                        <note midi.pitch="94" xml:id="ornamentNote_53a50610"/>
+                    </ornament> 
                 </ornamentationMap>
             </dated>
         </part>
