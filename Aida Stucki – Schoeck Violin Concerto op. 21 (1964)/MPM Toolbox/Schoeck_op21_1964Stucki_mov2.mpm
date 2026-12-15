@@ -12,7 +12,7 @@
         <global>
             <header>
                 <tempoStyles>
-                    <styleDef name="adapted MEI export">
+                    <styleDef name="MEI export">
                         <tempoDef name="Grave, non troppo lento." value="42.0"/>
                         <tempoDef name=" a tempo" value="100.0"/>
                         <tempoDef name=" etwas bewegter" value="100.0"/>
@@ -29,7 +29,7 @@
                     </styleDef>
                 </tempoStyles>
                 <dynamicsStyles>
-                    <styleDef name="adapted MEI export">
+                    <styleDef name="MEI export">
                         <dynamicsDef name="pp" value="36.0"/>
                         <dynamicsDef name="mp" value="64.0"/>
                         <dynamicsDef name="p" value="48.0"/>
@@ -39,7 +39,7 @@
                     </styleDef>
                 </dynamicsStyles>
                 <articulationStyles>
-                    <styleDef name="adapted MEI export">
+                    <styleDef name="MEI export">
                         <articulationDef name="nonlegato" relativeDuration="0.95"/>
                         <articulationDef name="legato" relativeDuration="1.0"/>
                         <articulationDef name="legatoStop" relativeDuration="0.8" relativeVelocity="0.7"/>
@@ -54,7 +54,7 @@
             </header>
             <dated>
                 <tempoMap>
-                    <style date="0.0" name.ref="adapted MEI export"/>
+                    <style date="0.0" name.ref="MEI export"/>
                     <tempo date="0.0" bpm="Grave, non troppo lento." beatLength="0.25" xml:id="a7rbk34"/>
                     <tempo date="52380.0" bpm="Grave, non troppo lento." transition.to=" a tempo" meanTempoAt="0.5" beatLength="0.25" xml:id="r1ovcrj9"/>
                     <tempo date="54000.0" bpm=" a tempo" beatLength="0.25" xml:id="v1n2ah27"/>
@@ -103,7 +103,7 @@
                     <tempo date="540720.0" bpm="Allegro." beatLength="0.25" xml:id="s8p3apa"/> 
                 </tempoMap>
                 <dynamicsMap>
-                    <style date="0.0" name.ref="adapted MEI export"/>
+                    <style date="0.0" name.ref="MEI export"/>
                     <dynamics date="12960.0" volume="pp" xml:id="dv3hme0"/>
                     <dynamics date="12960.0" volume="pp" transition.to="+" curvature="0.0" protraction="0.0" xml:id="h635ffd"/>
                     <dynamics date="16200.0" volume="+"/>
@@ -219,14 +219,14 @@
                     <dynamics date="524880.0" volume="+"/>
                     <dynamics date="531360.0" volume="+" transition.to="-" curvature="0.0" protraction="0.0" xml:id="h1r9gv5d"/>
                     <dynamics date="532800.0" volume="-"/> 
-                </dynamicsMap> 
+                </dynamicsMap>
             </dated>
         </global>
         <part name="" number="1" midi.channel="0" midi.port="0" xml:id="a2trwae">
             <header/>
             <dated>
                 <articulationMap>
-                    <style date="0.0" name.ref="adapted MEI export" defaultArticulation="nonlegato"/>
+                    <style date="0.0" name.ref="MEI export" defaultArticulation="nonlegato"/>
                     <articulation date="12960.0" name.ref="legato" noteid="#n1xtr4qc" xml:id="s1gmx5tp_meico_7452638f-3efc-4103-87e1-88ac921c6453"/>
                     <articulation date="13680.0" name.ref="legato" noteid="#nqy71a3" xml:id="s1gmx5tp_meico_05be2cb0-9ddd-49f2-8055-6c8e560e8869"/>
                     <articulation date="14400.0" name.ref="legatoStop" noteid="#n64za77" xml:id="s1gmx5tp_meico_c532281d-e40f-4042-957f-49946de11284"/>
@@ -1173,9 +1173,9 @@
     </performance>
     <performance name="Stucki w/ score annotations" pulsesPerQuarter="720">
         <global>
-                      <header>
+            <header>
                 <tempoStyles>
-                    <styleDef name="adapted MEI export">
+                    <styleDef name="MEI export">
                         <tempoDef name="Grave, non troppo lento." value="42.0"/>
                         <tempoDef name=" a tempo" value="100.0"/>
                         <tempoDef name=" etwas bewegter" value="100.0"/>
@@ -1192,7 +1192,7 @@
                     </styleDef>
                 </tempoStyles>
                 <dynamicsStyles>
-                    <styleDef name="adapted MEI export">
+                    <styleDef name="MEI export">
                         <dynamicsDef name="pp" value="36.0"/>
                         <dynamicsDef name="mp" value="64.0"/>
                         <dynamicsDef name="p" value="48.0"/>
@@ -1202,7 +1202,7 @@
                     </styleDef>
                 </dynamicsStyles>
                 <articulationStyles>
-                    <styleDef name="adapted MEI export">
+                    <styleDef name="MEI export">
                         <articulationDef name="nonlegato" relativeDuration="0.95"/>
                         <articulationDef name="legato" relativeDuration="1.0"/>
                         <articulationDef name="legatoStop" relativeDuration="0.8" relativeVelocity="0.7"/>
@@ -1217,7 +1217,7 @@
             </header>
             <dated>
                 <tempoMap>
-                    <style date="0.0" name.ref="adapted MEI export"/>
+                    <style date="0.0" name.ref="MEI export"/>
                     <tempo date="0.0" bpm="Grave, non troppo lento." beatLength="0.25" xml:id="a7rbk34_mpmToolbox-copy_09fb7b5b-bb76-463c-8e03-bed20bd4fec4"/>
                     <tempo date="52380.0" bpm="Grave, non troppo lento." transition.to=" a tempo" meanTempoAt="0.5" beatLength="0.25" xml:id="r1ovcrj9_mpmToolbox-copy_e3373d0a-e665-4c25-963c-237cacd02ddf"/>
                     <tempo date="54000.0" bpm=" a tempo" beatLength="0.25" xml:id="v1n2ah27_mpmToolbox-copy_4c79fa27-8295-4428-8f89-46ecfc696be1"/>
@@ -1263,13 +1263,13 @@
                     <tempo date="516240.0" bpm="Molto tranquillo." beatLength="0.25" xml:id="tah5srk_mpmToolbox-copy_e25f19ee-7a52-4466-9a65-458252424441"/>
                     <tempo date="524880.0" bpm="Molto tranquillo." transition.to="+" meanTempoAt="0.5" beatLength="0.25" xml:id="mxqhqdo_mpmToolbox-copy_2a8506b6-7a9c-4320-b849-c8bc1c6af3a8"/>
                     <tempo date="529920.0" bpm="+" transition.to="Allegro." meanTempoAt="0.5" beatLength="0.25" xml:id="gwknwof_mpmToolbox-copy_e8584d45-1da1-4ee8-a2a3-56fcea12eb3e"/>
-                    <tempo date="540720.0" bpm="Allegro." beatLength="0.25" xml:id="s8p3apa_mpmToolbox-copy_b75e996b-5457-4cab-8f7b-5caec91d04ee"/>
+                    <tempo date="540720.0" bpm="Allegro." beatLength="0.25" xml:id="s8p3apa_mpmToolbox-copy_b75e996b-5457-4cab-8f7b-5caec91d04ee"/> 
                 </tempoMap>
                 <dynamicsMap>
-                    <style date="0.0" name.ref="adapted MEI export"/>
+                    <style date="0.0" name.ref="MEI export"/>
                     <dynamics date="12960.0" volume="pp" xml:id="dv3hme0_mpmToolbox-copy_6eadadd6-0ec2-4227-aacd-ad76c31990f7"/>
                     <dynamics date="12960.0" volume="pp" transition.to="+" curvature="0.0" protraction="0.0" xml:id="h635ffd_mpmToolbox-copy_4929dbcf-c9f3-4b36-bbb4-958a04e1199d"/>
-                    <dynamics date="16200.0" volume="+"/>
+                    <dynamics date="16200.0" volume="+" xml:id="mpmToolbox_9d700061-0551-4b38-ba10-76c9cb4b18bb"/>
                     <dynamics date="18720.0" volume="+" transition.to="mp" curvature="0.0" protraction="0.0" xml:id="hrz24qe_mpmToolbox-copy_82d7ba86-146d-49fc-a074-7edd65f5a4e0"/>
                     <dynamics date="21600.0" volume="mp"/>
                     <dynamics date="32400.0" volume="mp" xml:id="d15ewhso_mpmToolbox-copy_e5991ebb-e616-49fb-bd14-c777e2d6e8ae"/>
@@ -1278,20 +1278,20 @@
                     <dynamics date="52020.0" volume="-" transition.to="p" curvature="0.0" protraction="0.0" xml:id="hweq5jd_mpmToolbox-copy_547276a5-6c0c-4b60-8561-03b5ca862a78"/>
                     <dynamics date="54000.0" volume="p" xml:id="d16aci1m_mpmToolbox-copy_83125377-d6e5-4f36-9983-bf03beffc042"/>
                     <dynamics date="54000.0" volume="p" transition.to="+" curvature="0.0" protraction="0.0" xml:id="hdy4rsh_mpmToolbox-copy_3ed5fbf0-ecb5-4e87-9153-a09893ff435b"/>
-                    <dynamics date="56160.0" volume="+"/>
+                    <dynamics date="56160.0" volume="+" xml:id="mpmToolbox_f11c6a78-8c9a-46bc-a607-091992f4d641"/>
                     <dynamics date="58320.0" volume="+" transition.to="mf" curvature="0.0" protraction="0.0" xml:id="hb2jjvy_mpmToolbox-copy_15073662-0367-4751-928c-88677649f92c"/>
                     <dynamics date="61920.0" volume="mf"/>
                     <dynamics date="71280.0" volume="mf" xml:id="ddvd1qf_mpmToolbox-copy_bafe80ca-58f8-4e5e-a102-3a98adfb1126"/>
                     <dynamics date="72000.0" volume="mf" transition.to="+" curvature="0.0" protraction="0.0" xml:id="hwo44zs_mpmToolbox-copy_58f0abcd-05d4-4859-b534-6b52a3e07787"/>
-                    <dynamics date="73440.0" volume="+"/>
+                    <dynamics date="73440.0" volume="+" xml:id="mpmToolbox_9d72d01c-093f-4426-909a-46f026aa309b"/>
                     <dynamics date="74160.0" volume="+" transition.to="+" curvature="0.0" protraction="0.0" xml:id="wsupe80_mpmToolbox-copy_99118dcd-dee9-414f-b936-77aa8507f1d7"/>
                     <dynamics date="76680.0" volume="+" transition.to="f" curvature="0.0" protraction="0.0" xml:id="h57ubn6_mpmToolbox-copy_94920dd0-3b77-430c-bb0e-9a82cc6d2b69"/>
                     <dynamics date="79920.0" volume="f" xml:id="d1k06whh_mpmToolbox-copy_12f9f952-af8d-4cd1-8745-89888d50d1ce"/>
                     <dynamics date="79920.0" volume="f" transition.to="p" curvature="0.0" protraction="0.0" xml:id="hfkqccw_mpmToolbox-copy_91e02bdc-7bbb-45b9-bdb4-fba5ae69e6f8"/>
-                    <dynamics date="82800.0" volume="p"/>
+                    <dynamics date="82800.0" volume="p" xml:id="mpmToolbox_7e23f5d8-096a-4787-bffd-a4967badcd8a"/>
                     <dynamics date="102960.0" volume="p" xml:id="d12x01lh_mpmToolbox-copy_4fe4d9c4-a332-47e3-b513-294542691805"/>
                     <dynamics date="102960.0" volume="p" transition.to="+" curvature="0.0" protraction="0.0" xml:id="h1suqae6_mpmToolbox-copy_2f153989-ceb2-4fb3-b00b-eb3772f9a2bc"/>
-                    <dynamics date="107280.0" volume="+"/>
+                    <dynamics date="107280.0" volume="+" xml:id="mpmToolbox_841f8201-8d74-4d03-b0c5-8ef5cf51f2c6"/>
                     <dynamics date="108720.0" volume="+" transition.to="+" curvature="0.0" protraction="0.0" xml:id="hcyed97_mpmToolbox-copy_8b53c05b-c17e-4f07-8059-e8272ec4bdca"/>
                     <dynamics date="110880.0" volume="+" transition.to="f" curvature="0.0" protraction="0.0" xml:id="d1ne7ptg_mpmToolbox-copy_ccb7c809-c65e-47c7-9645-103a736bf34b"/>
                     <dynamics date="113760.0" volume="f" xml:id="d12max8s_mpmToolbox-copy_de738274-fb19-4f57-bf33-1ca6526fea7f"/>
@@ -1304,14 +1304,14 @@
                     <dynamics date="155520.0" volume="f" transition.to="p" curvature="0.0" protraction="0.0" xml:id="h1wj2v7k_mpmToolbox-copy_b8857be1-370a-4346-822c-6af3c427946d"/>
                     <dynamics date="159840.0" volume="p" xml:id="d10t0wsj_mpmToolbox-copy_cd69e87d-f286-4f37-9a57-82d96c330aef"/>
                     <dynamics date="165600.0" volume="p" transition.to="p" curvature="0.0" protraction="0.0" xml:id="h1prooie_mpmToolbox-copy_5424c98d-69ef-4826-a643-2f55e9375887"/>
-                    <dynamics date="168480.0" volume="p"/>
+                    <dynamics date="168480.0" volume="p" xml:id="mpmToolbox_a45481e0-aeff-48ce-a36a-04d460e27041"/>
                     <dynamics date="234000.0" volume="p" xml:id="d1pdxrfm_mpmToolbox-copy_0c5a7cb4-362c-437e-8465-b8aedadeab97"/>
                     <dynamics date="240912.0" volume="p" transition.to="+" curvature="0.0" protraction="0.0" xml:id="rruusn9_mpmToolbox-copy_151be729-bd33-42c0-b968-91302d132bac"/>
-                    <dynamics date="243360.0" volume="+"/>
+                    <dynamics date="243360.0" volume="+" xml:id="mpmToolbox_48074038-d6d7-4cfe-8b92-209e707ecc74"/>
                     <dynamics date="250560.0" volume="+" transition.to="f" curvature="0.0" protraction="0.0" xml:id="d1hd5ysw_mpmToolbox-copy_fadc7c1a-9c5b-483e-9bcf-deba8b64576e"/>
                     <dynamics date="279360.0" volume="f" xml:id="dshw5zx_mpmToolbox-copy_fad627ed-a812-4052-b240-2b80d713b978"/>
                     <dynamics date="279360.0" volume="f" transition.to="+" curvature="0.0" protraction="0.0" xml:id="hgepidk_mpmToolbox-copy_cb59aff6-8ce6-453a-9023-54a06856a462"/>
-                    <dynamics date="281520.0" volume="+"/>
+                    <dynamics date="281520.0" volume="+" xml:id="mpmToolbox_4de171bc-9961-460c-93cb-d4117a546b02"/>
                     <dynamics date="296640.0" volume="+" transition.to="mf" curvature="0.0" protraction="0.0" xml:id="hwrqshe_mpmToolbox-copy_549c9090-506b-4724-9e7a-68aa7957b560"/>
                     <dynamics date="300600.0" volume="mf"/>
                     <dynamics date="300960.0" volume="mf" xml:id="du8lshu_mpmToolbox-copy_b39e4d12-2d77-4c44-a1fd-c3ddada1663b"/>
@@ -1381,7 +1381,7 @@
                     <dynamics date="522720.0" volume="p" transition.to="+" curvature="0.0" protraction="0.0" xml:id="h1kcmhqy_mpmToolbox-copy_c3d7ca99-4d20-4349-92aa-11d298d82c2b"/>
                     <dynamics date="524880.0" volume="+"/>
                     <dynamics date="531360.0" volume="+" transition.to="-" curvature="0.0" protraction="0.0" xml:id="h1r9gv5d_mpmToolbox-copy_b3d5583e-d75b-4231-864b-42db7178c406"/>
-                    <dynamics date="532800.0" volume="-"/>
+                    <dynamics date="532800.0" volume="-"/> 
                 </dynamicsMap>
             </dated>
         </global>
@@ -1389,7 +1389,7 @@
             <header/>
             <dated>
                 <articulationMap>
-                    <style date="0.0" name.ref="adapted MEI export" defaultArticulation="nonlegato"/>
+                    <style date="0.0" name.ref="MEI export" defaultArticulation="nonlegato"/>
                     <articulation date="12960.0" name.ref="legato" noteid="#n1xtr4qc" xml:id="s1gmx5tp_meico_7452638f-3efc-4103-87e1-88ac921c6453_mpmToolbox-copy_3c92df3f-82d6-4faf-b809-7c780418fa81"/>
                     <articulation date="13680.0" name.ref="legato" noteid="#nqy71a3" xml:id="s1gmx5tp_meico_05be2cb0-9ddd-49f2-8055-6c8e560e8869_mpmToolbox-copy_4d00affb-528c-44f5-9721-5a53e6fc0eb5"/>
                     <articulation date="14400.0" name.ref="legatoStop" noteid="#n64za77" xml:id="s1gmx5tp_meico_c532281d-e40f-4042-957f-49946de11284_mpmToolbox-copy_028feb28-3b15-4cd8-b4ff-d635cfefb524"/>
@@ -2329,7 +2329,7 @@
                     <articulation date="533520.0" name.ref="legato" noteid="#nvf9g6b" xml:id="s1hbj8nn_meico_36f121eb-6e44-4128-be92-67d5561687e0_mpmToolbox-copy_a9f59f8b-123f-45a0-bb34-2e5582d92cd7"/>
                     <articulation date="533880.0" name.ref="legato" noteid="#ncgr9tk" xml:id="s1hbj8nn_meico_a8c1aeb9-a134-4144-b639-ef02393f4ebd_mpmToolbox-copy_e9222f4c-8160-4c5b-9931-a989fcded006"/>
                     <articulation date="534060.0" name.ref="legato" noteid="#n17gk002" xml:id="s1hbj8nn_meico_056add48-a10c-4e51-bcd8-f8dcd1f495c3_mpmToolbox-copy_4b28dced-6b65-478f-9851-ce2a86134448"/>
-                    <articulation date="534240.0" name.ref="legatoStop" noteid="#n10znn0f" xml:id="s1jxbbyk_meico_58a2b3f8-275f-4f51-9d8e-3560e23eed15_mpmToolbox-copy_78612b75-99b9-41bd-ad52-609f0b66a40f"/>
+                    <articulation date="534240.0" name.ref="legatoStop" noteid="#n10znn0f" xml:id="s1jxbbyk_meico_58a2b3f8-275f-4f51-9d8e-3560e23eed15_mpmToolbox-copy_78612b75-99b9-41bd-ad52-609f0b66a40f"/> 
                 </articulationMap>
             </dated>
         </part>
