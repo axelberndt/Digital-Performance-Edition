@@ -12,7 +12,7 @@
         <global>
             <header>
                 <tempoStyles>
-                    <styleDef name="MEI export">
+                    <styleDef name="adapted MEI export">
                         <tempoDef name="Grave, non troppo lento." value="42.0"/>
                         <tempoDef name=" a tempo" value="100.0"/>
                         <tempoDef name=" etwas bewegter" value="100.0"/>
@@ -29,7 +29,7 @@
                     </styleDef>
                 </tempoStyles>
                 <dynamicsStyles>
-                    <styleDef name="MEI export">
+                    <styleDef name="adapted MEI export">
                         <dynamicsDef name="pp" value="36.0"/>
                         <dynamicsDef name="mp" value="64.0"/>
                         <dynamicsDef name="p" value="48.0"/>
@@ -39,7 +39,7 @@
                     </styleDef>
                 </dynamicsStyles>
                 <articulationStyles>
-                    <styleDef name="MEI export">
+                    <styleDef name="adapted MEI export">
                         <articulationDef name="nonlegato" relativeDuration="0.95"/>
                         <articulationDef name="legato" relativeDuration="1.0"/>
                         <articulationDef name="legatoStop" relativeDuration="0.8" relativeVelocity="0.7"/>
@@ -54,7 +54,7 @@
             </header>
             <dated>
                 <tempoMap>
-                    <style date="0.0" name.ref="MEI export"/>
+                    <style date="0.0" name.ref="adapted MEI export"/>
                     <tempo date="0.0" bpm="Grave, non troppo lento." beatLength="0.25" xml:id="a7rbk34"/>
                     <tempo date="52380.0" bpm="Grave, non troppo lento." transition.to=" a tempo" meanTempoAt="0.5" beatLength="0.25" xml:id="r1ovcrj9"/>
                     <tempo date="54000.0" bpm=" a tempo" beatLength="0.25" xml:id="v1n2ah27"/>
@@ -103,7 +103,7 @@
                     <tempo date="540720.0" bpm="Allegro." beatLength="0.25" xml:id="s8p3apa"/> 
                 </tempoMap>
                 <dynamicsMap>
-                    <style date="0.0" name.ref="MEI export"/>
+                    <style date="0.0" name.ref="adapted MEI export"/>
                     <dynamics date="12960.0" volume="pp" xml:id="dv3hme0"/>
                     <dynamics date="12960.0" volume="pp" transition.to="+" curvature="0.0" protraction="0.0" xml:id="h635ffd"/>
                     <dynamics date="16200.0" volume="+"/>
@@ -226,7 +226,7 @@
             <header/>
             <dated>
                 <articulationMap>
-                    <style date="0.0" name.ref="MEI export" defaultArticulation="nonlegato"/>
+                    <style date="0.0" name.ref="adapted MEI export" defaultArticulation="nonlegato"/>
                     <articulation date="12960.0" name.ref="legato" noteid="#n1xtr4qc" xml:id="s1gmx5tp_meico_7452638f-3efc-4103-87e1-88ac921c6453"/>
                     <articulation date="13680.0" name.ref="legato" noteid="#nqy71a3" xml:id="s1gmx5tp_meico_05be2cb0-9ddd-49f2-8055-6c8e560e8869"/>
                     <articulation date="14400.0" name.ref="legatoStop" noteid="#n64za77" xml:id="s1gmx5tp_meico_c532281d-e40f-4042-957f-49946de11284"/>
@@ -1175,13 +1175,9 @@
         <global>
             <header>
                 <tempoStyles>
-                    <styleDef name="MEI export">
-                        <tempoDef name="Grave, non troppo lento." value="42.0"/>
-                        <tempoDef name=" a tempo" value="100.0"/>
-                        <tempoDef name=" etwas bewegter" value="100.0"/>
-                        <tempoDef name=" tranquillo" value="100.0"/>
-                        <tempoDef name="Tranquillo." value="100.0"/>
-                        <tempoDef name=" Bewegter." value="100.0"/>
+                    <styleDef name="adapted MEI export">
+                        <tempoDef name="Grave, non troppo lento." value="42.0"/> 
+                        <tempoDef name="Tranquillo." value="100.0"/> 
                         <tempoDef name="Allegro." value="147.0"/>
                         <tempoDef name="Più tranquillo." value="100.0"/>
                         <tempoDef name="Allegro leggiero." value="147.0"/>
@@ -1189,10 +1185,12 @@
                         <tempoDef name="Molto tranq." value="100.0"/>
                         <tempoDef name=" poco andantino" value="80.0"/>
                         <tempoDef name="Molto tranquillo." value="100.0"/>
+                        <tempoDef name=" tranquillo" value="52.0"/>
+                        <tempoDef name=" Bewegter." value="120.0"/>
                     </styleDef>
                 </tempoStyles>
                 <dynamicsStyles>
-                    <styleDef name="MEI export">
+                    <styleDef name="adapted MEI export">
                         <dynamicsDef name="pp" value="36.0"/>
                         <dynamicsDef name="mp" value="64.0"/>
                         <dynamicsDef name="p" value="48.0"/>
@@ -1202,7 +1200,7 @@
                     </styleDef>
                 </dynamicsStyles>
                 <articulationStyles>
-                    <styleDef name="MEI export">
+                    <styleDef name="adapted MEI export">
                         <articulationDef name="nonlegato" relativeDuration="0.95"/>
                         <articulationDef name="legato" relativeDuration="1.0"/>
                         <articulationDef name="legatoStop" relativeDuration="0.8" relativeVelocity="0.7"/>
@@ -1217,23 +1215,25 @@
             </header>
             <dated>
                 <tempoMap>
-                    <style date="0.0" name.ref="MEI export"/>
+                    <style date="0.0" name.ref="adapted MEI export"/>
                     <tempo date="0.0" bpm="Grave, non troppo lento." beatLength="0.25" xml:id="a7rbk34_mpmToolbox-copy_09fb7b5b-bb76-463c-8e03-bed20bd4fec4"/>
-                    <tempo date="52380.0" bpm="Grave, non troppo lento." transition.to=" a tempo" meanTempoAt="0.5" beatLength="0.25" xml:id="r1ovcrj9_mpmToolbox-copy_e3373d0a-e665-4c25-963c-237cacd02ddf"/>
-                    <tempo date="54000.0" bpm=" a tempo" beatLength="0.25" xml:id="v1n2ah27_mpmToolbox-copy_4c79fa27-8295-4428-8f89-46ecfc696be1"/>
-                    <tempo date="74160.0" bpm=" a tempo" transition.to=" etwas bewegter" meanTempoAt="0.5" beatLength="0.25" xml:id="r14rn9mg_mpmToolbox-copy_a921a53c-64df-429b-8e45-696e8a6a8d5e"/>
-                    <tempo date="79920.0" bpm=" etwas bewegter" beatLength="0.25" xml:id="j1j4atuq_mpmToolbox-copy_dcf8c88d-7e92-4666-81ff-aefd2b57334f"/>
-                    <tempo date="114480.0" bpm=" etwas bewegter" transition.to="+" meanTempoAt="0.5" beatLength="0.25" xml:id="eel65yb_mpmToolbox-copy_5fc42f56-45d9-4c37-9907-f8e3123ba81f"/>
-                    <tempo date="121680.0" bpm="+" transition.to=" a tempo" meanTempoAt="0.5" beatLength="0.25" xml:id="zh34y3u_mpmToolbox-copy_1108aed4-67ac-4383-9363-4f01a9aaac48"/>
-                    <tempo date="125280.0" bpm=" a tempo" beatLength="0.25" xml:id="j1l0rqvi_mpmToolbox-copy_62018fc7-edda-48b9-bf45-d5efd3826a07"/>
-                    <tempo date="154296.0" bpm=" a tempo" transition.to=" tranquillo" meanTempoAt="0.5" beatLength="0.25" xml:id="k9wq11t_mpmToolbox-copy_b3f34f03-552c-45ab-8c2c-8ad8363e089a"/>
+                    <tempo date="52380.0" bpm="Grave, non troppo lento." transition.to="32.0" beatLength="0.25" xml:id="mpmToolbox_7cf313d6-b756-4be2-a5e4-8f78242a21cb"/>
+                    <tempo date="54000.0" bpm="Grave, non troppo lento." beatLength="0.25" xml:id="mpmToolbox_acf0a6e1-f3bd-46c5-b081-b94e620c98c1"/>
+                    <tempo date="74160.0" bpm="Grave, non troppo lento." transition.to="32.0" beatLength="0.25" xml:id="mpmToolbox_a7d75fd1-d0a6-4be5-bdc5-c3d0a1da8e39"/>
+                    <tempo date="79920.0" bpm="52.0" beatLength="0.25" xml:id="j1j4atuq_mpmToolbox-copy_dcf8c88d-7e92-4666-81ff-aefd2b57334f"/>
+                    <tempo date="113760.0" bpm="52.0" transition.to="62.0" beatLength="0.25" xml:id="mpmToolbox_e3e514f6-c3b4-450c-9c6f-ad4a3b595c4e"/>
+                    <tempo date="120960.0" bpm="62.0" transition.to="56.0" beatLength="0.25" xml:id="mpmToolbox_3cc512d3-f200-43dd-ae59-5461368c3845"/>
+                    <tempo date="125280.0" bpm="52.0" beatLength="0.25" xml:id="mpmToolbox_29cb84c7-09a2-4b38-b570-d8dc3a0a2a15"/>
+                    <tempo date="154080.0" bpm="52.0" transition.to="42.0" beatLength="0.25" xml:id="mpmToolbox_a08f772d-1460-4a89-ac0d-1689dd894048"/>
                     <tempo date="159840.0" bpm=" tranquillo" beatLength="0.25" xml:id="e10wx000_mpmToolbox-copy_8a9cf60f-f111-4cd1-bfd1-ab4d56e13547"/>
-                    <tempo date="165960.0" bpm=" tranquillo" transition.to="-" meanTempoAt="0.5" beatLength="0.25" xml:id="cd3hjax_mpmToolbox-copy_5f3d58fa-84d2-452c-8adb-db9549b1376a"/>
-                    <tempo date="232200.0" bpm="-" transition.to="Tranquillo." meanTempoAt="0.5" beatLength="0.25" xml:id="r9mdprh_mpmToolbox-copy_532230d0-9117-4342-bdfe-97321b4944ee"/>
+                    <tempo date="165600.0" bpm=" tranquillo" transition.to="42.0" beatLength="0.25" xml:id="mpmToolbox_1d1003bb-0544-43e8-a5da-793aef0939ba"/>
+                    <tempo date="171360.0" bpm=" tranquillo" beatLength="0.25" xml:id="mpmToolbox_16930a3e-b799-4650-a01d-a207e5c29b44"/>
+                    <tempo date="232560.0" bpm=" tranquillo" transition.to="42.0" beatLength="0.25" xml:id="r9mdprh_mpmToolbox-copy_532230d0-9117-4342-bdfe-97321b4944ee"/>
                     <tempo date="234000.0" bpm="Tranquillo." beatLength="0.25" xml:id="tzxdmtr_mpmToolbox-copy_e7c65750-524f-4d14-8659-314737759446"/>
                     <tempo date="250560.0" bpm="Tranquillo." transition.to=" Bewegter." meanTempoAt="0.5" beatLength="0.25" xml:id="cj3bn0_mpmToolbox-copy_cff9768d-3af4-41e2-adaf-6bf0ba116ba2"/>
                     <tempo date="264240.0" bpm=" Bewegter." beatLength="0.25" xml:id="tzsiglx_mpmToolbox-copy_1f8bbaed-4a10-450c-9cb0-aa08a0d31fa5"/>
-                    <tempo date="273600.0" bpm=" Bewegter." transition.to=" Bewegter." meanTempoAt="0.5" beatLength="0.25" xml:id="nglajts_mpmToolbox-copy_b6cf4a73-9375-4054-ae1d-4822328231b2"/>
+                    <tempo date="273600.0" bpm=" Bewegter." transition.to="110.0" beatLength="0.25" xml:id="nglajts_mpmToolbox-copy_b6cf4a73-9375-4054-ae1d-4822328231b2"/>
+                    <tempo date="275040.0" bpm="110.0" beatLength="0.25" xml:id="mpmToolbox_aad768a9-861c-4c86-8681-76c4cbe3cac2"/>
                     <tempo date="277200.0" bpm=" Bewegter." beatLength="0.25" xml:id="uziu0o4_mpmToolbox-copy_c4ffee70-5fa9-400d-81b9-688cbbc3d84e"/>
                     <tempo date="310680.0" bpm=" Bewegter." transition.to="Allegro." meanTempoAt="0.5" beatLength="0.25" xml:id="p1g69r82_mpmToolbox-copy_df4bf575-04c0-497a-abe0-f42c59ee8df3"/>
                     <tempo date="316080.0" bpm="Allegro." beatLength="0.25" xml:id="t9hx30u_mpmToolbox-copy_18aa2cd0-7ad7-4766-8b58-57da345e539c"/>
@@ -1266,7 +1266,7 @@
                     <tempo date="540720.0" bpm="Allegro." beatLength="0.25" xml:id="s8p3apa_mpmToolbox-copy_b75e996b-5457-4cab-8f7b-5caec91d04ee"/> 
                 </tempoMap>
                 <dynamicsMap>
-                    <style date="0.0" name.ref="MEI export"/>
+                    <style date="0.0" name.ref="adapted MEI export"/>
                     <dynamics date="12960.0" volume="pp" xml:id="dv3hme0_mpmToolbox-copy_6eadadd6-0ec2-4227-aacd-ad76c31990f7"/>
                     <dynamics date="12960.0" volume="pp" transition.to="+" curvature="0.0" protraction="0.0" xml:id="h635ffd_mpmToolbox-copy_4929dbcf-c9f3-4b36-bbb4-958a04e1199d"/>
                     <dynamics date="16200.0" volume="+" xml:id="mpmToolbox_9d700061-0551-4b38-ba10-76c9cb4b18bb"/>
@@ -1389,7 +1389,7 @@
             <header/>
             <dated>
                 <articulationMap>
-                    <style date="0.0" name.ref="MEI export" defaultArticulation="nonlegato"/>
+                    <style date="0.0" name.ref="adapted MEI export" defaultArticulation="nonlegato"/>
                     <articulation date="12960.0" name.ref="legato" noteid="#n1xtr4qc" xml:id="s1gmx5tp_meico_7452638f-3efc-4103-87e1-88ac921c6453_mpmToolbox-copy_3c92df3f-82d6-4faf-b809-7c780418fa81"/>
                     <articulation date="13680.0" name.ref="legato" noteid="#nqy71a3" xml:id="s1gmx5tp_meico_05be2cb0-9ddd-49f2-8055-6c8e560e8869_mpmToolbox-copy_4d00affb-528c-44f5-9721-5a53e6fc0eb5"/>
                     <articulation date="14400.0" name.ref="legatoStop" noteid="#n64za77" xml:id="s1gmx5tp_meico_c532281d-e40f-4042-957f-49946de11284_mpmToolbox-copy_028feb28-3b15-4cd8-b4ff-d635cfefb524"/>
