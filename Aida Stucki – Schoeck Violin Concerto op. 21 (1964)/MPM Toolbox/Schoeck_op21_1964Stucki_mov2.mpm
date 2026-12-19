@@ -1178,10 +1178,10 @@
                     <styleDef name="adapted MEI export">
                         <tempoDef name="Grave, non troppo lento." value="42.0"/>
                         <tempoDef name="Tranquillo." value="100.0"/>
-                        <tempoDef name="Allegro." value="147.0"/> 
-                        <tempoDef name="Allegro leggiero." value="147.0"/> 
+                        <tempoDef name="Allegro." value="147.0"/>
+                        <tempoDef name="Allegro leggiero." value="147.0"/>
                         <tempoDef name="Molto tranq." value="100.0"/>
-                        <tempoDef name=" poco andantino" value="80.0"/> 
+                        <tempoDef name=" poco andantino" value="80.0"/>
                         <tempoDef name=" Bewegter." value="120.0"/>
                         <tempoDef name="Più tranquillo." value="120.0"/>
                         <tempoDef name=" tranquillo" value="100.0"/>
@@ -1268,101 +1268,98 @@
                 </tempoMap>
                 <dynamicsMap>
                     <style date="0.0" name.ref="adapted MEI export"/>
-                    <dynamics date="12960.0" volume="pp" xml:id="dv3hme0_mpmToolbox-copy_6eadadd6-0ec2-4227-aacd-ad76c31990f7"/>
-                    <dynamics date="12960.0" volume="pp" transition.to="+" curvature="0.0" protraction="0.0" xml:id="h635ffd_mpmToolbox-copy_4929dbcf-c9f3-4b36-bbb4-958a04e1199d"/>
-                    <dynamics date="16200.0" volume="+" xml:id="mpmToolbox_9d700061-0551-4b38-ba10-76c9cb4b18bb"/>
-                    <dynamics date="18720.0" volume="+" transition.to="mp" curvature="0.0" protraction="0.0" xml:id="hrz24qe_mpmToolbox-copy_82d7ba86-146d-49fc-a074-7edd65f5a4e0"/>
-                    <dynamics date="21600.0" volume="mp"/>
+                    <dynamics date="12960.0" volume="pp" transition.to="p" xml:id="h635ffd_mpmToolbox-copy_4929dbcf-c9f3-4b36-bbb4-958a04e1199d"/>
+                    <dynamics date="15120.0" volume="p" xml:id="mpmToolbox_3cba2b06-9479-4bc7-b129-935c98150906"/>
+                    <dynamics date="18720.0" volume="p" transition.to="pp" xml:id="hrz24qe_mpmToolbox-copy_82d7ba86-146d-49fc-a074-7edd65f5a4e0"/>
+                    <dynamics date="21600.0" volume="pp" xml:id="mpmToolbox_81232b03-4241-4733-8431-552bff45defb"/>
                     <dynamics date="32400.0" volume="mp" xml:id="d15ewhso_mpmToolbox-copy_e5991ebb-e616-49fb-bd14-c777e2d6e8ae"/>
-                    <dynamics date="41760.0" volume="mp" transition.to="+" curvature="0.0" protraction="0.0" xml:id="d1vb6c9m_mpmToolbox-copy_e06a6a18-700b-49ff-8881-70e895d3d700"/>
-                    <dynamics date="49860.0" volume="+" transition.to="-" curvature="0.0" protraction="0.0" xml:id="d1l1csgd_mpmToolbox-copy_81fa8f46-6e19-47cb-be69-6655996c7c53"/>
-                    <dynamics date="52020.0" volume="-" transition.to="p" curvature="0.0" protraction="0.0" xml:id="hweq5jd_mpmToolbox-copy_547276a5-6c0c-4b60-8561-03b5ca862a78"/>
-                    <dynamics date="54000.0" volume="p" xml:id="d16aci1m_mpmToolbox-copy_83125377-d6e5-4f36-9983-bf03beffc042"/>
-                    <dynamics date="54000.0" volume="p" transition.to="+" curvature="0.0" protraction="0.0" xml:id="hdy4rsh_mpmToolbox-copy_3ed5fbf0-ecb5-4e87-9153-a09893ff435b"/>
-                    <dynamics date="56160.0" volume="+" xml:id="mpmToolbox_f11c6a78-8c9a-46bc-a607-091992f4d641"/>
-                    <dynamics date="58320.0" volume="+" transition.to="mf" curvature="0.0" protraction="0.0" xml:id="hb2jjvy_mpmToolbox-copy_15073662-0367-4751-928c-88677649f92c"/>
-                    <dynamics date="61920.0" volume="mf"/>
-                    <dynamics date="71280.0" volume="mf" xml:id="ddvd1qf_mpmToolbox-copy_bafe80ca-58f8-4e5e-a102-3a98adfb1126"/>
-                    <dynamics date="72000.0" volume="mf" transition.to="+" curvature="0.0" protraction="0.0" xml:id="hwo44zs_mpmToolbox-copy_58f0abcd-05d4-4859-b534-6b52a3e07787"/>
-                    <dynamics date="73440.0" volume="+" xml:id="mpmToolbox_9d72d01c-093f-4426-909a-46f026aa309b"/>
-                    <dynamics date="74160.0" volume="+" transition.to="+" curvature="0.0" protraction="0.0" xml:id="wsupe80_mpmToolbox-copy_99118dcd-dee9-414f-b936-77aa8507f1d7"/>
-                    <dynamics date="76680.0" volume="+" transition.to="f" curvature="0.0" protraction="0.0" xml:id="h57ubn6_mpmToolbox-copy_94920dd0-3b77-430c-bb0e-9a82cc6d2b69"/>
-                    <dynamics date="79920.0" volume="f" xml:id="d1k06whh_mpmToolbox-copy_12f9f952-af8d-4cd1-8745-89888d50d1ce"/>
-                    <dynamics date="79920.0" volume="f" transition.to="p" curvature="0.0" protraction="0.0" xml:id="hfkqccw_mpmToolbox-copy_91e02bdc-7bbb-45b9-bdb4-fba5ae69e6f8"/>
-                    <dynamics date="82800.0" volume="p" xml:id="mpmToolbox_7e23f5d8-096a-4787-bffd-a4967badcd8a"/>
-                    <dynamics date="102960.0" volume="p" xml:id="d12x01lh_mpmToolbox-copy_4fe4d9c4-a332-47e3-b513-294542691805"/>
-                    <dynamics date="102960.0" volume="p" transition.to="+" curvature="0.0" protraction="0.0" xml:id="h1suqae6_mpmToolbox-copy_2f153989-ceb2-4fb3-b00b-eb3772f9a2bc"/>
-                    <dynamics date="107280.0" volume="+" xml:id="mpmToolbox_841f8201-8d74-4d03-b0c5-8ef5cf51f2c6"/>
-                    <dynamics date="108720.0" volume="+" transition.to="+" curvature="0.0" protraction="0.0" xml:id="hcyed97_mpmToolbox-copy_8b53c05b-c17e-4f07-8059-e8272ec4bdca"/>
-                    <dynamics date="110880.0" volume="+" transition.to="f" curvature="0.0" protraction="0.0" xml:id="d1ne7ptg_mpmToolbox-copy_ccb7c809-c65e-47c7-9645-103a736bf34b"/>
+                    <dynamics date="41760.0" volume="mp" transition.to="mf" xml:id="d1vb6c9m_mpmToolbox-copy_e06a6a18-700b-49ff-8881-70e895d3d700"/>
+                    <dynamics date="49860.0" volume="mf" transition.to="mp" xml:id="d1l1csgd_mpmToolbox-copy_81fa8f46-6e19-47cb-be69-6655996c7c53"/>
+                    <dynamics date="52020.0" volume="mp" transition.to="p" xml:id="hweq5jd_mpmToolbox-copy_547276a5-6c0c-4b60-8561-03b5ca862a78"/>
+                    <dynamics date="54000.0" volume="p" transition.to="mp" xml:id="d16aci1m_mpmToolbox-copy_83125377-d6e5-4f36-9983-bf03beffc042"/>
+                    <dynamics date="55800.0" volume="mp" xml:id="mpmToolbox_f11c6a78-8c9a-46bc-a607-091992f4d641"/>
+                    <dynamics date="58320.0" volume="mp" transition.to="p" xml:id="hb2jjvy_mpmToolbox-copy_15073662-0367-4751-928c-88677649f92c"/>
+                    <dynamics date="60480.0" volume="p" xml:id="mpmToolbox_1a79bc85-f297-46af-82a3-9e3afca804bb"/>
+                    <dynamics date="72000.0" volume="mf" transition.to="f" xml:id="hwo44zs_mpmToolbox-copy_58f0abcd-05d4-4859-b534-6b52a3e07787"/>
+                    <dynamics date="73440.0" volume="f" xml:id="mpmToolbox_9d72d01c-093f-4426-909a-46f026aa309b"/>
+                    <dynamics date="74160.0" volume="f" transition.to="104.0" xml:id="wsupe80_mpmToolbox-copy_99118dcd-dee9-414f-b936-77aa8507f1d7"/>
+                    <dynamics date="76680.0" volume="104.0" transition.to="ff" xml:id="h57ubn6_mpmToolbox-copy_94920dd0-3b77-430c-bb0e-9a82cc6d2b69"/>
+                    <dynamics date="79560.0" volume="ff" xml:id="mpmToolbox_d3e3239d-f3c7-45f3-9d9d-82ad2c849812"/>
+                    <dynamics date="79920.0" volume="f" transition.to="ff" xml:id="d1k06whh_mpmToolbox-copy_12f9f952-af8d-4cd1-8745-89888d50d1ce"/>
+                    <dynamics date="82800.0" volume="ff" xml:id="mpmToolbox_4ae18656-926c-43a5-a8de-d87d9d96b3e5"/>
+                    <dynamics date="102960.0" volume="p" transition.to="mp" xml:id="d12x01lh_mpmToolbox-copy_4fe4d9c4-a332-47e3-b513-294542691805"/>
+                    <dynamics date="105120.0" volume="mp" xml:id="mpmToolbox_7c7678f2-713b-4ca5-9265-cee12ca8f878"/>
+                    <dynamics date="108720.0" volume="p" transition.to="mf" xml:id="hcyed97_mpmToolbox-copy_8b53c05b-c17e-4f07-8059-e8272ec4bdca"/>
+                    <dynamics date="110880.0" volume="mf" transition.to="f" xml:id="d1ne7ptg_mpmToolbox-copy_ccb7c809-c65e-47c7-9645-103a736bf34b"/>
                     <dynamics date="113760.0" volume="f" xml:id="d12max8s_mpmToolbox-copy_de738274-fb19-4f57-bf33-1ca6526fea7f"/>
-                    <dynamics date="119880.0" volume="f" transition.to="-" curvature="0.0" protraction="0.0" xml:id="y1k1k3h_mpmToolbox-copy_8aaa828c-615a-44ae-8350-2dd885ce87c0"/>
-                    <dynamics date="122040.0" volume="-"/>
-                    <dynamics date="126000.0" volume="-" transition.to="+" curvature="0.0" protraction="0.0" xml:id="m1jd95o3_mpmToolbox-copy_9b0e59c1-00cf-4997-a793-e4d76ca9e28f"/>
-                    <dynamics date="133200.0" volume="+" transition.to="f" curvature="0.0" protraction="0.0" xml:id="h148em20_mpmToolbox-copy_96643d9b-8624-4b8a-81e1-b73048a743a5"/>
-                    <dynamics date="136080.0" volume="f"/>
+                    <dynamics date="119880.0" volume="f" transition.to="mf" xml:id="y1k1k3h_mpmToolbox-copy_8aaa828c-615a-44ae-8350-2dd885ce87c0"/>
+                    <dynamics date="122040.0" volume="mf" xml:id="mpmToolbox_0e2368d1-20c9-453e-86c5-fcc4c31a80d1"/>
+                    <dynamics date="126720.0" volume="mf" transition.to="90.0" xml:id="m1jd95o3_mpmToolbox-copy_9b0e59c1-00cf-4997-a793-e4d76ca9e28f"/>
+                    <dynamics date="133200.0" volume="90.0" transition.to="f" xml:id="h148em20_mpmToolbox-copy_96643d9b-8624-4b8a-81e1-b73048a743a5"/>
+                    <dynamics date="136080.0" volume="f" xml:id="mpmToolbox_783b379e-4d48-4d9c-8f7f-dbd9ff38c954"/>
                     <dynamics date="136800.0" volume="f" xml:id="d19gyljd_mpmToolbox-copy_acdd5945-3cef-4280-8f85-cc971527258a"/>
                     <dynamics date="155520.0" volume="f" transition.to="p" curvature="0.0" protraction="0.0" xml:id="h1wj2v7k_mpmToolbox-copy_b8857be1-370a-4346-822c-6af3c427946d"/>
                     <dynamics date="159840.0" volume="p" xml:id="d10t0wsj_mpmToolbox-copy_cd69e87d-f286-4f37-9a57-82d96c330aef"/>
-                    <dynamics date="165600.0" volume="p" transition.to="p" curvature="0.0" protraction="0.0" xml:id="h1prooie_mpmToolbox-copy_5424c98d-69ef-4826-a643-2f55e9375887"/>
-                    <dynamics date="168480.0" volume="p" xml:id="mpmToolbox_a45481e0-aeff-48ce-a36a-04d460e27041"/>
+                    <dynamics date="165600.0" volume="p" transition.to="pp" xml:id="h1prooie_mpmToolbox-copy_5424c98d-69ef-4826-a643-2f55e9375887"/>
+                    <dynamics date="168480.0" volume="pp" xml:id="mpmToolbox_a45481e0-aeff-48ce-a36a-04d460e27041"/>
                     <dynamics date="234000.0" volume="p" xml:id="d1pdxrfm_mpmToolbox-copy_0c5a7cb4-362c-437e-8465-b8aedadeab97"/>
-                    <dynamics date="240912.0" volume="p" transition.to="+" curvature="0.0" protraction="0.0" xml:id="rruusn9_mpmToolbox-copy_151be729-bd33-42c0-b968-91302d132bac"/>
-                    <dynamics date="243360.0" volume="+" xml:id="mpmToolbox_48074038-d6d7-4cfe-8b92-209e707ecc74"/>
-                    <dynamics date="250560.0" volume="+" transition.to="f" curvature="0.0" protraction="0.0" xml:id="d1hd5ysw_mpmToolbox-copy_fadc7c1a-9c5b-483e-9bcf-deba8b64576e"/>
-                    <dynamics date="279360.0" volume="f" xml:id="dshw5zx_mpmToolbox-copy_fad627ed-a812-4052-b240-2b80d713b978"/>
-                    <dynamics date="279360.0" volume="f" transition.to="+" curvature="0.0" protraction="0.0" xml:id="hgepidk_mpmToolbox-copy_cb59aff6-8ce6-453a-9023-54a06856a462"/>
-                    <dynamics date="281520.0" volume="+" xml:id="mpmToolbox_4de171bc-9961-460c-93cb-d4117a546b02"/>
-                    <dynamics date="296640.0" volume="+" transition.to="mf" curvature="0.0" protraction="0.0" xml:id="hwrqshe_mpmToolbox-copy_549c9090-506b-4724-9e7a-68aa7957b560"/>
-                    <dynamics date="300600.0" volume="mf"/>
-                    <dynamics date="300960.0" volume="mf" xml:id="du8lshu_mpmToolbox-copy_b39e4d12-2d77-4c44-a1fd-c3ddada1663b"/>
-                    <dynamics date="313200.0" volume="mf" transition.to="p" curvature="0.0" protraction="0.0" xml:id="f1et8y43_mpmToolbox-copy_9c623aac-66a5-46b7-a1ff-37286da979ed"/>
-                    <dynamics date="316080.0" volume="p"/>
+                    <dynamics date="240840.0" volume="p" transition.to="mp" xml:id="rruusn9_mpmToolbox-copy_151be729-bd33-42c0-b968-91302d132bac"/>
+                    <dynamics date="242640.0" volume="mp" xml:id="mpmToolbox_b3135d56-7d9c-464a-b876-fb23c8b7af56"/>
+                    <dynamics date="250560.0" volume="mp" transition.to="mf" xml:id="d1hd5ysw_mpmToolbox-copy_fadc7c1a-9c5b-483e-9bcf-deba8b64576e"/>
+                    <dynamics date="275040.0" volume="mf" xml:id="mpmToolbox_9c183a0c-a131-4e15-8866-3a2c4b629884"/>
+                    <dynamics date="279360.0" volume="f" transition.to="ff" xml:id="dshw5zx_mpmToolbox-copy_fad627ed-a812-4052-b240-2b80d713b978"/>
+                    <dynamics date="281280.0" volume="ff" xml:id="mpmToolbox_67c1f5c1-1e1d-4529-b611-e4dc9f725237"/>
+                    <dynamics date="296640.0" volume="ff" transition.to="mf" xml:id="hwrqshe_mpmToolbox-copy_549c9090-506b-4724-9e7a-68aa7957b560"/>
+                    <dynamics date="300960.0" volume="mf" xml:id="mpmToolbox_aa18c960-7bbe-4f6d-9277-594f73457f36"/>
+                    <dynamics date="313200.0" volume="mf" transition.to="mp" xml:id="f1et8y43_mpmToolbox-copy_9c623aac-66a5-46b7-a1ff-37286da979ed"/>
+                    <dynamics date="316080.0" volume="mp" xml:id="mpmToolbox_dc68a5c5-b987-4f9f-97c7-a42a83e2c254"/>
                     <dynamics date="319200.0" volume="p" xml:id="dlkp71y_mpmToolbox-copy_1a79acfc-615f-442e-9b3f-17640e6c572e"/>
-                    <dynamics date="319680.0" volume="-" transition.to="mf" curvature="0.0" protraction="0.0" xml:id="hksx0mf_mpmToolbox-copy_c8e21411-7aab-4952-bb70-7c0e30da0232"/>
-                    <dynamics date="322560.0" volume="mf"/>
+                    <dynamics date="319680.0" volume="p" transition.to="mf" xml:id="hksx0mf_mpmToolbox-copy_c8e21411-7aab-4952-bb70-7c0e30da0232"/>
+                    <dynamics date="322560.0" volume="mp" xml:id="mpmToolbox_a563c081-8103-46d2-b440-96f4b12c053e"/>
                     <dynamics date="327840.0" volume="mf" xml:id="d1qw5uq0_mpmToolbox-copy_c4165ff0-27c4-4d19-a538-4d6157f52f8a"/>
                     <dynamics date="335520.0" volume="p" xml:id="din6l72_mpmToolbox-copy_173b8f9a-4ffc-46ed-9bdf-0248ebf130d3"/>
-                    <dynamics date="337680.0" volume="mf" transition.to="+" curvature="0.0" protraction="0.0" xml:id="h1o13dun_mpmToolbox-copy_67b7b1e9-fc18-4204-8eb9-2ebb3767a9e6"/>
-                    <dynamics date="338400.0" volume="+" transition.to="-" curvature="0.0" protraction="0.0" xml:id="h1i4w0qu_mpmToolbox-copy_cb05e12c-22f0-49a1-b75c-d9ae463fc520"/>
-                    <dynamics date="339300.0" volume="-"/>
-                    <dynamics date="340560.0" volume="-" transition.to="+" curvature="0.0" protraction="0.0" xml:id="h1htmalb_mpmToolbox-copy_078283db-d402-4a83-b1cc-43eb4f6993fc"/>
-                    <dynamics date="341280.0" volume="+" transition.to="-" curvature="0.0" protraction="0.0" xml:id="hlexhak_mpmToolbox-copy_40a5a58e-f77b-4a86-b028-7eea9d8378b0"/>
-                    <dynamics date="342165.6" volume="-"/>
-                    <dynamics date="354240.0" volume="-" transition.to="+" curvature="0.0" protraction="0.0" xml:id="h1vsxn9l_mpmToolbox-copy_9a139374-dff1-48ee-9bb0-bf26680ca4b8"/>
-                    <dynamics date="355680.0" volume="+"/>
-                    <dynamics date="362880.0" volume="+" transition.to="f" curvature="0.0" protraction="0.0" xml:id="hbim1dl_mpmToolbox-copy_ba2289d0-4111-41e4-9203-93169af5bcc5"/>
+                    <dynamics date="337680.0" volume="p" transition.to="mp" xml:id="h1o13dun_mpmToolbox-copy_67b7b1e9-fc18-4204-8eb9-2ebb3767a9e6"/>
+                    <dynamics date="338220.0" volume="mp" xml:id="mpmToolbox_586fa336-6aeb-45c4-9972-19ca1fbed48b"/>
+                    <dynamics date="338400.0" volume="mp" transition.to="p" xml:id="h1i4w0qu_mpmToolbox-copy_cb05e12c-22f0-49a1-b75c-d9ae463fc520"/>
+                    <dynamics date="339300.0" volume="p" xml:id="mpmToolbox_73267373-cee6-4e0b-9ed9-272fa094f9a9"/>
+                    <dynamics date="340560.0" volume="p" transition.to="mp" xml:id="h1htmalb_mpmToolbox-copy_078283db-d402-4a83-b1cc-43eb4f6993fc"/>
+                    <dynamics date="341280.0" volume="mp" transition.to="p" xml:id="hlexhak_mpmToolbox-copy_40a5a58e-f77b-4a86-b028-7eea9d8378b0"/>
+                    <dynamics date="342165.6" volume="p" xml:id="mpmToolbox_8993d326-56f7-44a1-a1d5-dd432327b411"/>
+                    <dynamics date="354240.0" volume="p" transition.to="mp" xml:id="h1vsxn9l_mpmToolbox-copy_9a139374-dff1-48ee-9bb0-bf26680ca4b8"/>
+                    <dynamics date="355680.0" volume="mp" xml:id="mpmToolbox_c1a00d5a-af12-45b1-80c7-70c7e1b07989"/>
+                    <dynamics date="358560.0" volume="mp" transition.to="f" xml:id="hbim1dl_mpmToolbox-copy_ba2289d0-4111-41e4-9203-93169af5bcc5"/>
+                    <dynamics date="362880.0" volume="f" transition.to="ff" xml:id="mpmToolbox_b21c105b-f1ce-42ec-90a5-bc09de1af4ea"/>
                     <dynamics date="364320.0" volume="f" xml:id="d1f4knmf_mpmToolbox-copy_2a786f1d-3acb-4ca8-9704-35c92d345b52"/>
                     <dynamics date="372960.0" volume="f" xml:id="drq25z6_mpmToolbox-copy_146f2bdb-c189-4d6b-99d2-b17389a3b5ad"/>
                     <dynamics date="373680.0" volume="f" transition.to="p" curvature="0.0" protraction="0.0" xml:id="hqfutn1_mpmToolbox-copy_99fc59fb-fae8-46b1-959e-b95c5a294cba"/>
                     <dynamics date="375840.0" volume="p" xml:id="d1aw4oxt_mpmToolbox-copy_a2081623-ddef-4aab-8c8c-c8a987b11df0"/>
-                    <dynamics date="378720.0" volume="p" transition.to="+" curvature="0.0" protraction="0.0" xml:id="h1k02wwi_mpmToolbox-copy_ff706daa-98f6-48d2-bbfc-f30b1c3782cf"/>
-                    <dynamics date="380160.0" volume="+" transition.to="-" curvature="0.0" protraction="0.0" xml:id="hxphvy_mpmToolbox-copy_4fb9d98d-905a-4540-8050-f8bd750221da"/>
-                    <dynamics date="381600.0" volume="-"/>
-                    <dynamics date="384480.0" volume="-" transition.to="+" curvature="0.0" protraction="0.0" xml:id="hhngf1z_mpmToolbox-copy_b52521f5-b05b-4c58-96b9-15fa98d67ce9"/>
-                    <dynamics date="385920.0" volume="+" transition.to="-" curvature="0.0" protraction="0.0" xml:id="hzenypd_mpmToolbox-copy_874d0163-58e3-49c3-8be9-accf8fe32b0c"/>
-                    <dynamics date="387360.0" volume="-"/>
-                    <dynamics date="388080.0" volume="-" transition.to="+" curvature="0.0" protraction="0.0" xml:id="dqvt489_mpmToolbox-copy_82d83ded-179c-43e8-a8e4-74fe23334148"/>
-                    <dynamics date="400320.0" volume="+" transition.to="+" curvature="0.0" protraction="0.0" xml:id="hlm17uw_mpmToolbox-copy_ee7a3270-fc8c-4cf3-99b6-c156a371ced0"/>
-                    <dynamics date="401760.0" volume="+"/>
-                    <dynamics date="402984.0" volume="+" transition.to="ff" curvature="0.0" protraction="0.0" xml:id="wwvb1un_mpmToolbox-copy_2478decd-49a4-4c5a-9d12-5c07628f87bf"/>
-                    <dynamics date="404640.0" volume="ff" xml:id="dd5ysnl_mpmToolbox-copy_ceae8904-4d4f-4095-ad42-e1dfc56f1b9d"/>
-                    <dynamics date="404640.0" volume="ff" transition.to="mf" curvature="0.0" protraction="0.0" xml:id="h1jr7hly_mpmToolbox-copy_223e7391-edf9-4fbd-aa56-9103a6489a2b"/>
+                    <dynamics date="378720.0" volume="p" transition.to="mp" xml:id="h1k02wwi_mpmToolbox-copy_ff706daa-98f6-48d2-bbfc-f30b1c3782cf"/>
+                    <dynamics date="380160.0" volume="mp" transition.to="p" xml:id="hxphvy_mpmToolbox-copy_4fb9d98d-905a-4540-8050-f8bd750221da"/>
+                    <dynamics date="381600.0" volume="p" xml:id="mpmToolbox_3e917411-5c50-424f-9ce8-62f66ddf5093"/>
+                    <dynamics date="384480.0" volume="p" transition.to="mp" xml:id="hhngf1z_mpmToolbox-copy_b52521f5-b05b-4c58-96b9-15fa98d67ce9"/>
+                    <dynamics date="385920.0" volume="mp" transition.to="p" xml:id="hzenypd_mpmToolbox-copy_874d0163-58e3-49c3-8be9-accf8fe32b0c"/>
+                    <dynamics date="387360.0" volume="p" xml:id="mpmToolbox_8abda27e-f299-40eb-bb67-48bf735c0617"/>
+                    <dynamics date="388080.0" volume="p" transition.to="mf" xml:id="dqvt489_mpmToolbox-copy_82d83ded-179c-43e8-a8e4-74fe23334148"/>
+                    <dynamics date="400320.0" volume="mf" transition.to="f" xml:id="hlm17uw_mpmToolbox-copy_ee7a3270-fc8c-4cf3-99b6-c156a371ced0"/>
+                    <dynamics date="401580.0" volume="f" xml:id="mpmToolbox_4a8d8d70-ec0c-4355-bfd0-f14b4b13c8e7"/>
+                    <dynamics date="402984.0" volume="f" transition.to="ff" xml:id="wwvb1un_mpmToolbox-copy_2478decd-49a4-4c5a-9d12-5c07628f87bf"/>
+                    <dynamics date="404640.0" volume="ff" transition.to="mf" xml:id="dd5ysnl_mpmToolbox-copy_ceae8904-4d4f-4095-ad42-e1dfc56f1b9d"/>
                     <dynamics date="407700.0" volume="mf" xml:id="d1oinzys_mpmToolbox-copy_a1040da2-b945-4376-814a-b14fc9e1d3b2"/>
-                    <dynamics date="409680.0" volume="mf" transition.to="+" curvature="0.0" protraction="0.0" xml:id="h1rvxo6v_mpmToolbox-copy_a2bd26f2-3ca5-410a-a176-1713a05920b7"/>
-                    <dynamics date="410940.0" volume="+"/>
-                    <dynamics date="412560.0" volume="+" transition.to="pp" curvature="0.0" protraction="0.0" xml:id="h15run69_mpmToolbox-copy_1b8b0b56-d5b7-454a-9c9f-244a834bd372"/>
+                    <dynamics date="409680.0" volume="mf" transition.to="f" xml:id="h1rvxo6v_mpmToolbox-copy_a2bd26f2-3ca5-410a-a176-1713a05920b7"/>
+                    <dynamics date="410940.0" volume="f" xml:id="mpmToolbox_ed716ccc-e916-4ac4-8165-f05760c0e4ff"/>
+                    <dynamics date="412560.0" volume="f" transition.to="pp" xml:id="h15run69_mpmToolbox-copy_1b8b0b56-d5b7-454a-9c9f-244a834bd372"/>
                     <dynamics date="414000.0" volume="pp" xml:id="di9hrzk_mpmToolbox-copy_6684c912-5f91-444e-a531-3f5b9a35b997"/>
                     <dynamics date="420840.0" volume="f" xml:id="d495dep_mpmToolbox-copy_a99c8893-8f5f-4f5c-96dc-b5d87dd5f60b"/>
-                    <dynamics date="424800.0" volume="f" transition.to="+" curvature="0.0" protraction="0.0" xml:id="h1fsdybl_mpmToolbox-copy_395b24fb-f32b-4588-b2f3-1f133bb879f7"/>
-                    <dynamics date="426240.0" volume="+"/>
-                    <dynamics date="428400.0" volume="+" transition.to="-" curvature="0.0" protraction="0.0" xml:id="d6ncvlv_mpmToolbox-copy_2c015fcd-e5ad-464c-a1a7-5ea9c188a615"/>
-                    <dynamics date="428400.0" volume="-" transition.to="-" curvature="0.0" protraction="0.0" xml:id="h1boc1s1_mpmToolbox-copy_ae4187f4-215d-4f31-97c2-07d28f8a8be5"/>
-                    <dynamics date="429840.0" volume="-" transition.to="+" curvature="0.0" protraction="0.0" xml:id="h13lia2i_mpmToolbox-copy_708d4d20-95a6-4b1d-b1e3-fe0f75aa58fe"/>
-                    <dynamics date="431280.0" volume="+" transition.to="f" curvature="0.0" protraction="0.0" xml:id="h1tt9ij9_mpmToolbox-copy_fe3fd79f-7912-4b6a-afd0-f9ba428b870d"/>
-                    <dynamics date="432720.0" volume="f"/>
+                    <dynamics date="424800.0" volume="f" transition.to="ff" xml:id="h1fsdybl_mpmToolbox-copy_395b24fb-f32b-4588-b2f3-1f133bb879f7"/>
+                    <dynamics date="426240.0" volume="ff" xml:id="mpmToolbox_49c54d66-e4e0-4dbd-86a0-d40c779305fa"/>
+                    <dynamics date="428400.0" volume="ff" transition.to="f" xml:id="d6ncvlv_mpmToolbox-copy_2c015fcd-e5ad-464c-a1a7-5ea9c188a615"/>
+                    <dynamics date="428400.0" volume="f" xml:id="h1boc1s1_mpmToolbox-copy_ae4187f4-215d-4f31-97c2-07d28f8a8be5"/>
+                    <dynamics date="429840.0" volume="f" transition.to="ff" xml:id="h13lia2i_mpmToolbox-copy_708d4d20-95a6-4b1d-b1e3-fe0f75aa58fe"/>
+                    <dynamics date="431280.0" volume="ff" transition.to="f" xml:id="h1tt9ij9_mpmToolbox-copy_fe3fd79f-7912-4b6a-afd0-f9ba428b870d"/>
+                    <dynamics date="432720.0" volume="f" xml:id="mpmToolbox_b0b2a391-c25c-4de7-b0fa-57590b64b483"/>
                     <dynamics date="460320.0" volume="f" xml:id="d1u0f828_mpmToolbox-copy_1f94f1a9-78a6-4da1-b86d-c43e1b8a9e0b"/>
-                    <dynamics date="460800.0" volume="-" transition.to="f" curvature="0.0" protraction="0.0" xml:id="h2ynuv9_mpmToolbox-copy_3054bc43-70d4-4bd0-a313-e0d72a45353a"/>
+                    <dynamics date="460800.0" volume="f" transition.to="ff" xml:id="h2ynuv9_mpmToolbox-copy_3054bc43-70d4-4bd0-a313-e0d72a45353a"/>
+                    <dynamics date="465600.0" volume="ff" xml:id="mpmToolbox_d92eaed7-f3ee-4688-9310-fa781bd7e6fe"/>
                     <dynamics date="465840.0" volume="f"/>
                     <dynamics date="468720.0" volume="f" xml:id="d1o40vmc_mpmToolbox-copy_d1efa381-8046-4399-ba52-082e4a1c06ed"/>
                     <dynamics date="469440.0" volume="f" transition.to="+" curvature="0.0" protraction="0.0" xml:id="h1316mqa_mpmToolbox-copy_ea2f56de-1b01-424d-8fc1-da02c739225d"/>
@@ -1490,7 +1487,7 @@
                     <articulation date="55080.0" name.ref="legatoStop" noteid="#n1pc6xhc" xml:id="sfxmkhr_meico_56acb935-d4c0-4fd5-813b-8feab1b214f0_mpmToolbox-copy_8103aafa-00eb-42d0-8ca2-966659c54371"/>
                     <articulation date="55440.0" name.ref="legato" noteid="#n14fefnm" xml:id="s1hbj8nn_meico_6175424b-b238-4994-a25c-411dfb1b6640_mpmToolbox-copy_7b3ce9a1-6f76-4e72-8429-b0f0f1a765aa"/>
                     <articulation date="55800.0" name.ref="legatoStop" noteid="#n1mqf0xv" xml:id="s48ozl_meico_c23b97ee-c634-4340-8252-324e25ba1e9f_mpmToolbox-copy_9edbff42-fb08-48a9-98e9-0a6e4f55b794"/>
-                    <articulation date="56160.0" name.ref="legato" noteid="#nutvzos" xml:id="s1hbj8nn_meico_46e72f09-b282-4e21-8d99-2593085a20a5_mpmToolbox-copy_de9b6b43-15d1-413d-a63b-2979c8fb4a03"/>
+                    <articulation date="55800.0" name.ref="legato" noteid="#n1mqf0xv" xml:id="s1hbj8nn_meico_9b46883b-999f-4ee4-8516-6e98d716c9a4_mpmToolbox-copy_3450d34b-0d45-45cc-b7d8-473b7a115ba0"/>
                     <articulation date="56520.0" name.ref="legatoStop" noteid="#npeuivt" xml:id="s1251gst_meico_38fedb9a-0f1b-4f1e-a7fa-526c6cd9fa93_mpmToolbox-copy_955ff776-391a-4b34-89bb-a823e18fb164"/>
                     <articulation date="56880.0" name.ref="legato" noteid="#nsr8cm8" xml:id="s1hbj8nn_meico_1cdb82bf-ef12-40dd-adf2-6d746889ae43_mpmToolbox-copy_cbfe49a4-e923-4c34-a7cf-313d13bc134a"/>
                     <articulation date="57240.0" name.ref="legatoStop" noteid="#nrmy2fp" xml:id="srv4f0k_meico_43211126-7a72-4eab-9c7e-c806f7212b63_mpmToolbox-copy_fce27055-aa70-4198-b603-864d7ea9ce86"/>
@@ -1538,7 +1535,7 @@
                     <articulation date="113760.0" name.ref="legato" noteid="#no4wdfj" xml:id="s1hbj8nn_meico_907e6b73-bf3b-4855-8459-150126d4d2d3_mpmToolbox-copy_5ea42b6d-2645-4cd2-834d-8ca06c06d8a9"/>
                     <articulation date="115200.0" name.ref="legato" noteid="#n16my51r" xml:id="s1hbj8nn_meico_75b4e3a0-1d16-40b9-9e62-ba200d1d1a66_mpmToolbox-copy_7cb2cdea-2d67-4049-9b6d-8bffaaa061af"/>
                     <articulation date="115920.0" name.ref="legatoStop" noteid="#n1uyc24y" xml:id="s1s9olqq_meico_a5850c19-6dba-4fcd-9200-49ef2fedfaf1_mpmToolbox-copy_80992ca2-0a98-4704-af8c-e4b9ba1018e2"/>
-                    <articulation date="116640.0" name.ref="legato" noteid="#n107476x" xml:id="s1hbj8nn_meico_9b46883b-999f-4ee4-8516-6e98d716c9a4_mpmToolbox-copy_3450d34b-0d45-45cc-b7d8-473b7a115ba0"/>
+                    <articulation date="56160.0" name.ref="legato" noteid="#nutvzos" xml:id="s1hbj8nn_meico_46e72f09-b282-4e21-8d99-2593085a20a5_mpmToolbox-copy_de9b6b43-15d1-413d-a63b-2979c8fb4a03"/>
                     <articulation date="117360.0" name.ref="legatoStop" noteid="#n1cvj8g5" xml:id="s1g7kr7a_meico_a0300b95-4751-4047-a6c7-6f2b5704452d_mpmToolbox-copy_525749b5-a0ba-4011-8423-1acf7bab26d4"/>
                     <articulation date="118080.0" name.ref="legato" noteid="#njhi94r" xml:id="s1hbj8nn_meico_816c3c64-9fd1-4e12-8b48-28e10d4f264d_mpmToolbox-copy_9cab4a9a-734f-4c88-b175-fc3e93ddc134"/>
                     <articulation date="118800.0" name.ref="legatoStop" noteid="#n1sgo3th" xml:id="sioobea_meico_4465ad71-f35e-4a13-ad8a-8d77e3b55dae_mpmToolbox-copy_e0f20dfd-bfb1-4fe2-8bef-c5aed40bfa2a"/>
