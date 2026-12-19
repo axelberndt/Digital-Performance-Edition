@@ -4015,6 +4015,8 @@
                      <slur xml:id="summn55" startid="#n1e1mvrf" endid="#nmu05tx" />
                      <tie xml:id="t1v7izry" startid="#n1e1mvrf" endid="#nuuzqsg" />
                      <hairpin xml:id="hlntefe" tstamp="2" tstamp2="0m+4.5" form="cres" />
+                     <tempo xml:id="u12b05bv1" label="rallando" tstamp="3" func="continuous"><rend xml:id="v14hd0tb1" fontstyle="italic" fontweight="normal">rall.</rend>
+                     </tempo>
                      <slur xml:id="sakuavq" startid="#n1hc6zop" endid="#nmiizzx" />
                   </measure>
                   <measure xml:id="ma1ovm4" n="352">
