@@ -1360,17 +1360,20 @@
                     <dynamics date="460320.0" volume="f" xml:id="d1u0f828_mpmToolbox-copy_1f94f1a9-78a6-4da1-b86d-c43e1b8a9e0b"/>
                     <dynamics date="460800.0" volume="f" transition.to="ff" xml:id="h2ynuv9_mpmToolbox-copy_3054bc43-70d4-4bd0-a313-e0d72a45353a"/>
                     <dynamics date="465600.0" volume="ff" xml:id="mpmToolbox_d92eaed7-f3ee-4688-9310-fa781bd7e6fe"/>
-                    <dynamics date="465840.0" volume="f"/>
+                    <dynamics date="465840.0" volume="f" xml:id="mpmToolbox_5e0d1f5c-8c26-40f4-b53f-02379d11a982"/>
                     <dynamics date="468720.0" volume="f" xml:id="d1o40vmc_mpmToolbox-copy_d1efa381-8046-4399-ba52-082e4a1c06ed"/>
-                    <dynamics date="469440.0" volume="f" transition.to="+" curvature="0.0" protraction="0.0" xml:id="h1316mqa_mpmToolbox-copy_ea2f56de-1b01-424d-8fc1-da02c739225d"/>
-                    <dynamics date="474240.0" volume="+"/>
-                    <dynamics date="476280.0" volume="+" transition.to="-" curvature="0.0" protraction="0.0" xml:id="s119tbn2_mpmToolbox-copy_cd597cd9-0d26-4a8f-bc1b-bb4994c27b41"/>
-                    <dynamics date="477360.0" volume="-"/>
-                    <dynamics date="490320.0" volume="-" transition.to="+" curvature="0.0" protraction="0.0" xml:id="hqgbff4_mpmToolbox-copy_2ba7d2ce-5c90-4997-aaf5-684a5a262283"/>
-                    <dynamics date="491760.0" volume="+"/>
-                    <dynamics date="496800.0" volume="+" transition.to="+" curvature="0.0" protraction="0.0" xml:id="h5581st_mpmToolbox-copy_7aac47ff-319a-494e-95b5-83d763a7f956"/>
-                    <dynamics date="497880.0" volume="+" transition.to="-" curvature="0.0" protraction="0.0" xml:id="h6ivv90_mpmToolbox-copy_719e2e39-d704-4620-a1ef-26ca6935d137"/>
-                    <dynamics date="498960.0" volume="-"/>
+                    <dynamics date="469440.0" volume="f" transition.to="ff" xml:id="h1316mqa_mpmToolbox-copy_ea2f56de-1b01-424d-8fc1-da02c739225d"/>
+                    <dynamics date="474000.0" volume="ff" xml:id="mpmToolbox_bc68f215-e09a-4d3a-a090-76828fc50992"/>
+                    <dynamics date="476280.0" volume="ff" transition.to="f" xml:id="s119tbn2_mpmToolbox-copy_cd597cd9-0d26-4a8f-bc1b-bb4994c27b41"/>
+                    <dynamics date="477360.0" volume="f" xml:id="mpmToolbox_2fae1262-8827-4e79-97cc-3105abd41b0f"/>
+                    <dynamics date="490320.0" volume="f" transition.to="ff" xml:id="hqgbff4_mpmToolbox-copy_2ba7d2ce-5c90-4997-aaf5-684a5a262283"/>
+                    <dynamics date="491760.0" volume="ff" xml:id="mpmToolbox_1ecb6f15-d758-46c2-aeb6-ed9b2cc751e8"/>
+                    <dynamics date="492480.0" volume="ff" transition.to="f" xml:id="h6ivv90_mpmToolbox-copy_719e2e39-d704-4620-a1ef-26ca6935d137"/>
+                    <dynamics date="494640.0" volume="f" xml:id="mpmToolbox_d70633f4-ed3e-4ca5-8bbd-10126c4ff297"/>
+                    <dynamics date="496800.0" volume="f" transition.to="ff" xml:id="mpmToolbox_bd1a9d6f-d6e3-4fbf-9608-3f9db99ec547"/>
+                    <dynamics date="497520.0" volume="ff" xml:id="mpmToolbox_0941ef04-c8ec-4eed-b3e3-63fc3bdc9527"/>
+                    <dynamics date="497880.0" volume="ff" transition.to="f" xml:id="mpmToolbox_e13c1aaa-ab9b-4dfc-8c3f-15fcdced6e08"/>
+                    <dynamics date="498600.0" volume="f" xml:id="mpmToolbox_0fbf2086-11e8-47b4-807a-6297fab031cc"/>
                     <dynamics date="509040.0" volume="-" transition.to="+" curvature="0.0" protraction="0.0" xml:id="h101cff4_mpmToolbox-copy_80f4a0dc-b7d3-4713-a19b-bb278400810f"/>
                     <dynamics date="509616.0" volume="+"/>
                     <dynamics date="509760.0" volume="+" transition.to="p" curvature="0.0" protraction="0.0" xml:id="vk0nrx_mpmToolbox-copy_13c7835b-9eea-4191-9d96-37ff2a89ea92"/>
@@ -1488,6 +1491,7 @@
                     <articulation date="55440.0" name.ref="legato" noteid="#n14fefnm" xml:id="s1hbj8nn_meico_6175424b-b238-4994-a25c-411dfb1b6640_mpmToolbox-copy_7b3ce9a1-6f76-4e72-8429-b0f0f1a765aa"/>
                     <articulation date="55800.0" name.ref="legatoStop" noteid="#n1mqf0xv" xml:id="s48ozl_meico_c23b97ee-c634-4340-8252-324e25ba1e9f_mpmToolbox-copy_9edbff42-fb08-48a9-98e9-0a6e4f55b794"/>
                     <articulation date="55800.0" name.ref="legato" noteid="#n1mqf0xv" xml:id="s1hbj8nn_meico_9b46883b-999f-4ee4-8516-6e98d716c9a4_mpmToolbox-copy_3450d34b-0d45-45cc-b7d8-473b7a115ba0"/>
+                    <articulation date="56160.0" name.ref="legato" noteid="#nutvzos" xml:id="s1hbj8nn_meico_46e72f09-b282-4e21-8d99-2593085a20a5_mpmToolbox-copy_de9b6b43-15d1-413d-a63b-2979c8fb4a03"/>
                     <articulation date="56520.0" name.ref="legatoStop" noteid="#npeuivt" xml:id="s1251gst_meico_38fedb9a-0f1b-4f1e-a7fa-526c6cd9fa93_mpmToolbox-copy_955ff776-391a-4b34-89bb-a823e18fb164"/>
                     <articulation date="56880.0" name.ref="legato" noteid="#nsr8cm8" xml:id="s1hbj8nn_meico_1cdb82bf-ef12-40dd-adf2-6d746889ae43_mpmToolbox-copy_cbfe49a4-e923-4c34-a7cf-313d13bc134a"/>
                     <articulation date="57240.0" name.ref="legatoStop" noteid="#nrmy2fp" xml:id="srv4f0k_meico_43211126-7a72-4eab-9c7e-c806f7212b63_mpmToolbox-copy_fce27055-aa70-4198-b603-864d7ea9ce86"/>
@@ -1535,7 +1539,6 @@
                     <articulation date="113760.0" name.ref="legato" noteid="#no4wdfj" xml:id="s1hbj8nn_meico_907e6b73-bf3b-4855-8459-150126d4d2d3_mpmToolbox-copy_5ea42b6d-2645-4cd2-834d-8ca06c06d8a9"/>
                     <articulation date="115200.0" name.ref="legato" noteid="#n16my51r" xml:id="s1hbj8nn_meico_75b4e3a0-1d16-40b9-9e62-ba200d1d1a66_mpmToolbox-copy_7cb2cdea-2d67-4049-9b6d-8bffaaa061af"/>
                     <articulation date="115920.0" name.ref="legatoStop" noteid="#n1uyc24y" xml:id="s1s9olqq_meico_a5850c19-6dba-4fcd-9200-49ef2fedfaf1_mpmToolbox-copy_80992ca2-0a98-4704-af8c-e4b9ba1018e2"/>
-                    <articulation date="56160.0" name.ref="legato" noteid="#nutvzos" xml:id="s1hbj8nn_meico_46e72f09-b282-4e21-8d99-2593085a20a5_mpmToolbox-copy_de9b6b43-15d1-413d-a63b-2979c8fb4a03"/>
                     <articulation date="117360.0" name.ref="legatoStop" noteid="#n1cvj8g5" xml:id="s1g7kr7a_meico_a0300b95-4751-4047-a6c7-6f2b5704452d_mpmToolbox-copy_525749b5-a0ba-4011-8423-1acf7bab26d4"/>
                     <articulation date="118080.0" name.ref="legato" noteid="#njhi94r" xml:id="s1hbj8nn_meico_816c3c64-9fd1-4e12-8b48-28e10d4f264d_mpmToolbox-copy_9cab4a9a-734f-4c88-b175-fc3e93ddc134"/>
                     <articulation date="118800.0" name.ref="legatoStop" noteid="#n1sgo3th" xml:id="sioobea_meico_4465ad71-f35e-4a13-ad8a-8d77e3b55dae_mpmToolbox-copy_e0f20dfd-bfb1-4fe2-8bef-c5aed40bfa2a"/>
