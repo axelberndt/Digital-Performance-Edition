@@ -1374,15 +1374,14 @@
                     <dynamics date="497520.0" volume="ff" xml:id="mpmToolbox_0941ef04-c8ec-4eed-b3e3-63fc3bdc9527"/>
                     <dynamics date="497880.0" volume="ff" transition.to="f" xml:id="mpmToolbox_e13c1aaa-ab9b-4dfc-8c3f-15fcdced6e08"/>
                     <dynamics date="498600.0" volume="f" xml:id="mpmToolbox_0fbf2086-11e8-47b4-807a-6297fab031cc"/>
-                    <dynamics date="509040.0" volume="-" transition.to="+" curvature="0.0" protraction="0.0" xml:id="h101cff4_mpmToolbox-copy_80f4a0dc-b7d3-4713-a19b-bb278400810f"/>
-                    <dynamics date="509616.0" volume="+"/>
-                    <dynamics date="509760.0" volume="+" transition.to="p" curvature="0.0" protraction="0.0" xml:id="vk0nrx_mpmToolbox-copy_13c7835b-9eea-4191-9d96-37ff2a89ea92"/>
-                    <dynamics date="511200.0" volume="p"/>
+                    <dynamics date="509040.0" volume="f" transition.to="ff" xml:id="h101cff4_mpmToolbox-copy_80f4a0dc-b7d3-4713-a19b-bb278400810f"/>
+                    <dynamics date="509760.0" volume="ff" transition.to="f" xml:id="vk0nrx_mpmToolbox-copy_13c7835b-9eea-4191-9d96-37ff2a89ea92"/>
+                    <dynamics date="511200.0" volume="f" xml:id="mpmToolbox_46e9b71b-8615-40b5-8e32-87beb8fddcc6"/>
                     <dynamics date="516240.0" volume="p" xml:id="dcagvdu_mpmToolbox-copy_209b908e-a1b6-4051-a22d-322bb1862efb"/>
-                    <dynamics date="522720.0" volume="p" transition.to="+" curvature="0.0" protraction="0.0" xml:id="h1kcmhqy_mpmToolbox-copy_c3d7ca99-4d20-4349-92aa-11d298d82c2b"/>
-                    <dynamics date="524880.0" volume="+"/>
-                    <dynamics date="531360.0" volume="+" transition.to="-" curvature="0.0" protraction="0.0" xml:id="h1r9gv5d_mpmToolbox-copy_b3d5583e-d75b-4231-864b-42db7178c406"/>
-                    <dynamics date="532800.0" volume="-"/> 
+                    <dynamics date="522720.0" volume="p" transition.to="mp" xml:id="h1kcmhqy_mpmToolbox-copy_c3d7ca99-4d20-4349-92aa-11d298d82c2b"/>
+                    <dynamics date="524640.0" volume="mp" xml:id="mpmToolbox_b96196a1-cd0d-4931-85af-061409115b53"/>
+                    <dynamics date="531360.0" volume="mp" transition.to="p" xml:id="h1r9gv5d_mpmToolbox-copy_b3d5583e-d75b-4231-864b-42db7178c406"/>
+                    <dynamics date="532800.0" volume="p" xml:id="mpmToolbox_2f407585-da41-4158-a8b0-352e6ec883b9"/> 
                 </dynamicsMap>
             </dated>
         </global>
