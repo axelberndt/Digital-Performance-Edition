@@ -51,6 +51,63 @@
                         <articulationDef name="acc" absoluteVelocityChange="25.0"/>
                     </styleDef>
                 </articulationStyles>
+                <rubatoStyles>
+                    <styleDef name="emphasising">
+                        <rubatoDef name="quarter" frameLength="720.0" intensity="0.7" lateStart="0.0" earlyEnd="1.0"/>
+                        <rubatoDef name="three quarters" frameLength="2160.0" intensity="0.7" lateStart="0.0" earlyEnd="1.0"/>
+                        <rubatoDef name="four quarters" frameLength="2880.0" intensity="0.7" lateStart="0.0" earlyEnd="1.0"/>
+                        <rubatoDef name="four quarters poco" frameLength="2880.0" intensity="0.85" lateStart="0.0" earlyEnd="1.0"/>
+                        <rubatoDef name="three quarters poco" frameLength="1.0" intensity="1.0" lateStart="0.0" earlyEnd="1.0"/>
+                    </styleDef>
+                </rubatoStyles>
+                <ornamentationStyles>
+                    <styleDef name="Default Ornamentation">
+                        <ornamentDef name="arpeggio">
+                            <dynamicsGradient transition.from="-1.0" transition.to="1.0"/>
+                            <temporalSpread frame.offset="-22.0ticks" frameLength="66.0ticks"/>
+                        </ornamentDef>
+                        <ornamentDef name="tremolo">
+                            <dynamicsGradient transition.from="1.0" transition.to="0.0"/>
+                            <temporalSpread frame.offset="0.0%" frameLength="100.0%" noteoff.shift="monophonic"/>
+                        </ornamentDef>
+                        <ornamentDef name="trill">
+                            <dynamicsGradient transition.from="-1.0" transition.to="1.0"/>
+                            <temporalSpread frame.offset="0.0%" frameLength="80.0%" intensity="0.9" noteoff.shift="monophonic"/>
+                        </ornamentDef>
+                        <ornamentDef name="grace unacc">
+                            <dynamicsGradient transition.from="1.0" transition.to="-1.0"/>
+                            <temporalSpread frame.offset="-90.0ticks" frameLength="90.0ticks" noteoff.shift="monophonic"/>
+                        </ornamentDef>
+                        <ornamentDef name="grace acc">
+                            <dynamicsGradient transition.from="1.0" transition.to="-1.0"/>
+                            <temporalSpread frame.offset="0.0ticks" frameLength="90.0ticks" noteoff.shift="monophonic"/>
+                        </ornamentDef>
+                        <ornamentDef name="upper mordent">
+                            <dynamicsGradient transition.from="1.0" transition.to="-1.0"/>
+                            <temporalSpread frame.offset="0.0ticks" frameLength="180.0ticks" intensity="0.9" noteoff.shift="monophonic"/>
+                        </ornamentDef>
+                        <ornamentDef name="lower mordent">
+                            <dynamicsGradient transition.from="1.0" transition.to="-1.0"/>
+                            <temporalSpread frame.offset="0.0ticks" frameLength="180.0ticks" intensity="0.9" noteoff.shift="monophonic"/>
+                        </ornamentDef>
+                        <ornamentDef name="upper turn">
+                            <dynamicsGradient transition.from="-1.0" transition.to="1.0"/>
+                            <temporalSpread frame.offset="0.0%" frameLength="80.0%" intensity="0.9" noteoff.shift="monophonic"/>
+                        </ornamentDef>
+                        <ornamentDef name="lower turn">
+                            <dynamicsGradient transition.from="-1.0" transition.to="1.0"/>
+                            <temporalSpread frame.offset="0.0%" frameLength="80.0%" intensity="0.9" noteoff.shift="monophonic"/>
+                        </ornamentDef>
+                        <ornamentDef name="upper turn delayed">
+                            <dynamicsGradient transition.from="1.0" transition.to="-1.0"/>
+                            <temporalSpread frame.offset="0.0%" frameLength="50.0%" noteoff.shift="monophonic" alignment="at end"/>
+                        </ornamentDef>
+                        <ornamentDef name="lower turn delayed">
+                            <dynamicsGradient transition.from="1.0" transition.to="-1.0"/>
+                            <temporalSpread frame.offset="0.0%" frameLength="50.0%" noteoff.shift="monophonic" alignment="at end"/>
+                        </ornamentDef>
+                    </styleDef>
+                </ornamentationStyles>
             </header>
             <dated>
                 <tempoMap>
@@ -1212,6 +1269,63 @@
                         <articulationDef name="acc" absoluteVelocityChange="25.0"/>
                     </styleDef>
                 </articulationStyles>
+                <rubatoStyles>
+                    <styleDef name="emphasising">
+                        <rubatoDef name="quarter" frameLength="720.0" intensity="0.7" lateStart="0.0" earlyEnd="1.0"/>
+                        <rubatoDef name="three quarters" frameLength="2160.0" intensity="0.7" lateStart="0.0" earlyEnd="1.0"/>
+                        <rubatoDef name="four quarters" frameLength="2880.0" intensity="0.7" lateStart="0.0" earlyEnd="1.0"/>
+                        <rubatoDef name="four quarters poco" frameLength="2880.0" intensity="0.85" lateStart="0.0" earlyEnd="1.0"/>
+                        <rubatoDef name="three quarters poco" frameLength="1.0" intensity="1.0" lateStart="0.0" earlyEnd="1.0"/>
+                    </styleDef>
+                </rubatoStyles>
+                <ornamentationStyles>
+                    <styleDef name="Default Ornamentation">
+                        <ornamentDef name="arpeggio">
+                            <dynamicsGradient transition.from="-1.0" transition.to="1.0"/>
+                            <temporalSpread frame.offset="-22.0ticks" frameLength="66.0ticks"/>
+                        </ornamentDef>
+                        <ornamentDef name="tremolo">
+                            <dynamicsGradient transition.from="1.0" transition.to="0.0"/>
+                            <temporalSpread frame.offset="0.0%" frameLength="100.0%" noteoff.shift="monophonic"/>
+                        </ornamentDef>
+                        <ornamentDef name="trill">
+                            <dynamicsGradient transition.from="-1.0" transition.to="1.0"/>
+                            <temporalSpread frame.offset="0.0%" frameLength="80.0%" intensity="0.9" noteoff.shift="monophonic"/>
+                        </ornamentDef>
+                        <ornamentDef name="grace unacc">
+                            <dynamicsGradient transition.from="1.0" transition.to="-1.0"/>
+                            <temporalSpread frame.offset="-90.0ticks" frameLength="90.0ticks" noteoff.shift="monophonic"/>
+                        </ornamentDef>
+                        <ornamentDef name="grace acc">
+                            <dynamicsGradient transition.from="1.0" transition.to="-1.0"/>
+                            <temporalSpread frame.offset="0.0ticks" frameLength="90.0ticks" noteoff.shift="monophonic"/>
+                        </ornamentDef>
+                        <ornamentDef name="upper mordent">
+                            <dynamicsGradient transition.from="1.0" transition.to="-1.0"/>
+                            <temporalSpread frame.offset="0.0ticks" frameLength="180.0ticks" intensity="0.9" noteoff.shift="monophonic"/>
+                        </ornamentDef>
+                        <ornamentDef name="lower mordent">
+                            <dynamicsGradient transition.from="1.0" transition.to="-1.0"/>
+                            <temporalSpread frame.offset="0.0ticks" frameLength="180.0ticks" intensity="0.9" noteoff.shift="monophonic"/>
+                        </ornamentDef>
+                        <ornamentDef name="upper turn">
+                            <dynamicsGradient transition.from="-1.0" transition.to="1.0"/>
+                            <temporalSpread frame.offset="0.0%" frameLength="80.0%" intensity="0.9" noteoff.shift="monophonic"/>
+                        </ornamentDef>
+                        <ornamentDef name="lower turn">
+                            <dynamicsGradient transition.from="-1.0" transition.to="1.0"/>
+                            <temporalSpread frame.offset="0.0%" frameLength="80.0%" intensity="0.9" noteoff.shift="monophonic"/>
+                        </ornamentDef>
+                        <ornamentDef name="upper turn delayed">
+                            <dynamicsGradient transition.from="1.0" transition.to="-1.0"/>
+                            <temporalSpread frame.offset="0.0%" frameLength="50.0%" noteoff.shift="monophonic" alignment="at end"/>
+                        </ornamentDef>
+                        <ornamentDef name="lower turn delayed">
+                            <dynamicsGradient transition.from="1.0" transition.to="-1.0"/>
+                            <temporalSpread frame.offset="0.0%" frameLength="50.0%" noteoff.shift="monophonic" alignment="at end"/>
+                        </ornamentDef>
+                    </styleDef>
+                </ornamentationStyles>
             </header>
             <dated>
                 <tempoMap>
@@ -1383,11 +1497,6 @@
                     <dynamics date="531360.0" volume="mp" transition.to="p" xml:id="h1r9gv5d_mpmToolbox-copy_b3d5583e-d75b-4231-864b-42db7178c406"/>
                     <dynamics date="532800.0" volume="p" xml:id="mpmToolbox_2f407585-da41-4158-a8b0-352e6ec883b9"/> 
                 </dynamicsMap>
-            </dated>
-        </global>
-        <part name="" number="1" midi.channel="0" midi.port="0">
-            <header/>
-            <dated>
                 <articulationMap>
                     <style date="0.0" name.ref="adapted MEI export" defaultArticulation="nonlegato"/>
                     <articulation date="12960.0" name.ref="legato" noteid="#n1xtr4qc" xml:id="s1gmx5tp_meico_7452638f-3efc-4103-87e1-88ac921c6453_mpmToolbox-copy_3c92df3f-82d6-4faf-b809-7c780418fa81"/>
@@ -2330,9 +2439,9 @@
                     <articulation date="533520.0" name.ref="legato" noteid="#nvf9g6b" xml:id="s1hbj8nn_meico_36f121eb-6e44-4128-be92-67d5561687e0_mpmToolbox-copy_a9f59f8b-123f-45a0-bb34-2e5582d92cd7"/>
                     <articulation date="533880.0" name.ref="legato" noteid="#ncgr9tk" xml:id="s1hbj8nn_meico_a8c1aeb9-a134-4144-b639-ef02393f4ebd_mpmToolbox-copy_e9222f4c-8160-4c5b-9931-a989fcded006"/>
                     <articulation date="534060.0" name.ref="legato" noteid="#n17gk002" xml:id="s1hbj8nn_meico_056add48-a10c-4e51-bcd8-f8dcd1f495c3_mpmToolbox-copy_4b28dced-6b65-478f-9851-ce2a86134448"/>
-                    <articulation date="534240.0" name.ref="legatoStop" noteid="#n10znn0f" xml:id="s1jxbbyk_meico_58a2b3f8-275f-4f51-9d8e-3560e23eed15_mpmToolbox-copy_78612b75-99b9-41bd-ad52-609f0b66a40f"/> 
+                    <articulation date="534240.0" name.ref="legatoStop" noteid="#n10znn0f" xml:id="s1jxbbyk_meico_58a2b3f8-275f-4f51-9d8e-3560e23eed15_mpmToolbox-copy_78612b75-99b9-41bd-ad52-609f0b66a40f"/>
                 </articulationMap>
             </dated>
-        </part>
+        </global> 
     </performance>
 </mpm>
